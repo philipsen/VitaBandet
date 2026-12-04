@@ -12,10 +12,10 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 |---|-------|-------------------|
 | **Priority 1–2** — ski (poles, skins prep) | 4 lines | ~€80–160 |
 | **Priority 3** — power & comms | 1 line left | ~€15–50 |
-| **Priority 4** — clothing, sleep & eyes | 4 lines | ~€270–410 |
+| **Priority 4** — clothing, sleep & eyes | 3 lines | ~€224–345 |
 | **Maps & admin** | Topo GPS tiles (prep) | — |
 | **Confirm / optional** | 5 lines | ~€0–120 |
-| **Total** | | **~€347–732** |
+| **Total** | | **~€301–667** |
 
 *Prices indicative · Jul 2026 · incl. VAT where noted.*
 
@@ -69,7 +69,7 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 | 🛒 | **Ski socks** | 4–5 | Heavy merino · over-calf | ~€60–100 | Bever · Woolpower · Falke | [socks/VBL](./gear-considerations-2027.md#socks--vbl) |
 | 🛒 | Camp socks | 1–2 | Thin merino | ~€15–30 | Same | For booties |
 | ✅ | **VBL liners** | 1 | Vapor-barrier sock | — | ✓ owned | trial on shakedown · [VBL](./gear-considerations-2027.md#vbl-liners) |
-| 🛒 | **Down booties** | 1 pair | **Rab Down Hut Slipper** | ~€46–65 | [Outdoorweb](https://www.outdoorweb.eu/Rab-Down-Hut-Slipper-black) · Rab EU | Size up one · [booties](./gear-considerations-2027.md#down-booties-camp) |
+| ✅ | **Down booties** | 1 pair | **Rab Down Hut Slipper** | — | ✓ owned | Tent / hut · ~198 g catalog · [booties](./gear-considerations-2027.md#down-booties-camp) |
 | ✅ | **Sunglasses** | 1 | **Julbo Shield** **Reactiv High Contrast 0–4** | — | ✓ owned | Cat **0–4** · goggles still for storm · [sunglasses](./gear-considerations-2027.md#sunglasses--goggles) |
 | ✅ | **Foam pad backup** | 1 | **Sirex PE Trekkingmat Everest 10** | — | ✓ owned | Main pulk · [foam](./gear-considerations-2027.md#foam-mat-backup--sirex-everest-10) |
 
@@ -165,7 +165,7 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 | **Calazo** 1:100k + 1:50k | ✅ Own · skip 1:100k #5–7 |
 | **Topo GPS** Sweden + Norway | ✅ Own · tiles still to download |
 | **Sirex Everest 10** foam | ✅ Own |
-| Hesta mittens · Rab down jacket · merino base | ✅ Own |
+| Hesta mittens · Rab down jacket · **Rab Down Hut Slipper** · merino base | ✅ Own |
 | DNT key · NKBV card | ✅ Own |
 | Fairbuds XL · Kindle | ✅ Own (user) |
 | **Food** | Buy **on trail** · [resupply](./resupply-2027.md) |
@@ -179,7 +179,7 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 | When | Do |
 |------|-----|
 | **Now–autumn 2026** | Poles ✓ · spare baskets ✓ · **VBL** ✓ · **Shield 0–4** ✓ · skin reglue (wax/glue ✓) · **Storm 500-R** ✓ · **Calazo** ✓ · **Topo GPS** packs ✓ · OsmAnd on Armor · sync Vertical 2 · **Nammatj** pitch practice |
-| **Autumn 2026** | Merino ski socks · camp socks · booties · **Sirex** ✓ · shakedowns (incl. VBL + Shield) · Suunto route practice |
+| **Autumn 2026** | Merino ski socks · camp socks · **booties** ✓ · **Sirex** ✓ · shakedowns (incl. VBL + Shield + booties) · Suunto route practice |
 | **Jan 2027** | inReach plan live · OsmAnd `2027.GPX` on Armor · **all** Suunto routes loaded **at home** · Topo GPS tiles + **66i → Topo GPS** shakedown |
 | **Feb 2027** | Alkylate fill · last gaps |
 

@@ -9,7 +9,7 @@ Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: 
 
 - [ ] **Long skins** — reglue or replace; short Åsnes ✓ · skin wax + glue tube ✓
 - [ ] **Ski poles** — **on order** · **Åsnes Breidablikk Pole 2-Section V2** + 2 spare **125 mm** baskets · own **Speed Trail** = training only · [poles](./gear-considerations-2027.md#ski-poles)
-- [ ] **Down booties** — **Rab Down Hut Slipper** (~€45–65) — [booties](./gear-considerations-2027.md#down-booties-camp)
+- [x] **Down booties** — **Rab Down Hut Slipper** ✓ — [booties](./gear-considerations-2027.md#down-booties-camp)
 - [ ] **Ski socks** — 4–5 new heavy merino + 1–2 camp
 - [ ] **VBL liners** — **on order** · trial on shakedown — [VBL](./gear-considerations-2027.md#vbl-liners)
 - [x] **Sunglasses** — **Julbo Shield Reactiv High Contrast 0–4** ✓ — [sunglasses](./gear-considerations-2027.md#sunglasses--goggles)
@@ -119,7 +119,7 @@ Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: 
 | 4–5    | **New** ski socks heavy                                                               |
 | 1–2    | Camp socks                                                                            |
 | 1      | **VBL liners** (**on order** — [socks/VBL](./gear-considerations-2027.md#vbl-liners)) |
-| 1 pair | **Down booties** (camp/hut)                                                           |
+| 1 pair | **Rab Down Hut Slipper** ✓ (camp/hut)                                                 |
 | 2      | Buff                                                                                  |
 | 1      | Mid fleece                                                                            |
 | 1      | **Rab down jacket** ✓ (insulation)                                                    |

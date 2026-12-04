@@ -97,7 +97,7 @@ Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](
 | Hat / balaclava / buff | 1+1 | 1+1 | ✓ | | |
 | Ski socks (heavy merino) | 1 | 3–4 | | **Buy** | [socks](./gear-considerations-2027.md#socks--vbl) |
 | Camp socks | — | 1–2 | | **Buy** | |
-| Down booties | — | 1 pair | | **Buy** | **Rab Down Hut Slipper** ~€45–65 · [booties](./gear-considerations-2027.md#down-booties-camp) |
+| Down booties | — | 1 pair | ✓ | | **Rab Down Hut Slipper** · ~198 g catalog · [booties](./gear-considerations-2027.md#down-booties-camp) |
 | VBL liners | 1 | — | ✓ | | in the boot · [VBL](./gear-considerations-2027.md#vbl-liners) |
 
 ### Cooking & fuel
@@ -239,7 +239,7 @@ Measure **g/day** on shakedown at **−15 °C**.
 1. **Long skins** — reglue or replace *(wax + glue tube ✓)*  
 2. **Ski poles** — **Breidablikk V2** ✓ + spare **125 mm** baskets ✓ (Speed Trail owned but max **140** + bent — training)  
 3. **Power / nav** — OsmAnd maps on **Armor 14 Pro** · Topo GPS **tiles** · inReach plan *(**Calazo** ✓ · **Topo GPS** packs ✓ · **Storm 500-R** ✓ · Suunto V2 ✓ · phone ✓ · 1× Zolo on trail ✓ · 100 W wall ✓ · C–C + micro-USB ✓)*  
-4. **New ski socks** (4–5) + **down booties** *(**VBL** ✓ · **Julbo Shield 0–4** ✓ · **Sirex Everest 10** ✓)*  
+4. **New ski socks** (4–5) + camp socks *(**down booties** ✓ · **VBL** ✓ · **Julbo Shield 0–4** ✓ · **Sirex Everest 10** ✓)*  
 5. Fill **2× 1 L** bottles (OmniLite service kit ✓ — in stove kit)  
 6. **Nammatj 3 GT** ✓ — pitch + weigh + 2–3 winter nights · Nallo spare — [tent](./gear-considerations-2027.md#tent--nammatj-3-gt)
 
@@ -270,7 +270,7 @@ Maps your usual Dutch winter kit to Bandet choices. Primary list is **Master inv
 | Skisokken | **Buy 4–5** |
 | Shell | ✅ Own |
 | Zonnebril / ski-bril | **Shield Reactiv 0–4** ✓ · goggles confirm |
-| Camp / sloffen | Dry base · **Rab down jacket** ✓ · **Hesta** ×2 ✓ · **down booties** buy |
+| Camp / sloffen | Dry base · **Rab down jacket** ✓ · **Hesta** ×2 ✓ · **Rab Down Hut Slipper** ✓ |
 
 ---
 

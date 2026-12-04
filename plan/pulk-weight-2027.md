@@ -48,7 +48,7 @@ Food pack is **6,963 g**, all on this pulk, including the **350 g** day-1 lunch 
 
 | Item | g ~est |
 |------|--------|
-| Spare clothes (Rab down, extra merino, spare socks / Hesta) | 2,200 |
+| Spare clothes (Rab down, **Down Hut** booties, extra merino, spare socks / Hesta) | 2,200 |
 | Toiletries (soap, TP, toothbrush) | 150 |
 | First aid | 200 |
 

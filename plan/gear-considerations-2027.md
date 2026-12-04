@@ -715,7 +715,7 @@ Without VBL: rotate **wet ski sock** to outside jacket or bag foot to thaw; **ne
 
 ## Down booties (camp)
 
-**Status:** **Need** — buy before Feb 2027.
+**Status:** **Owned** — **Rab Down Hut Slipper** ✓ (received 4 Dec 2026). ~198 g catalog until weighed.
 
 **Job:** Camp and hut footwear after long days in **Outback**; extra foot warmth in **Lowland K2** on cold tent nights. **Not** trail footwear — ski boots only while moving.
 
@@ -790,7 +790,7 @@ Checked **14 Jul 2026** — prices incl. VAT; stock changes quickly.
 
 **Shakedown:** one sub −15 °C tent night — boots off at camp, booties for cook + in bag; confirm sole grips Nammatj floor.
 
-**Verdict:** **Buy Rab Down Hut Slipper** (~**€46–52** on sale · **€65** RRP · checked Jul 2026) — best value, real sole, hut/tent default. **WM Expedition Booties** (~**€170**) if you want maximum warmth — **3× the price** for marginal gain on Bandet. Pair with **1–2 camp socks** from [socks](#socks--vbl).
+**Verdict:** **Rab Down Hut Slipper** ✓ owned — hut/tent default. Pair with **1–2 camp socks** from [socks](#socks--vbl).
 
 ---
 
