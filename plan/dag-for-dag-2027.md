@@ -12,7 +12,7 @@
 **First major shop:** **Storlien**.  
 **Elevation (↑/↓):** per-day ascent/descent from route GPX + EU-DEM 25 m (OpenTopoData); see [`day-elevation-2027.csv`](./day-elevation-2027.csv). Rough guide — DEM noise on flat ski tracks.
 **GPX (full route):** [`2027.GPX`](../tracks/2027.GPX) — maintained manually in BaseCamp and used as the route source of truth. Track provenance/context: [band-tracks-comparison.md](./band-tracks-comparison.md).  
-**Resupply:** [resupply-2027.md](./resupply-2027.md) · **§1 food:** [food-section1-2027.md](./food-section1-2027.md) · **D1 pulk:** [pulk-weight-2027.md](./pulk-weight-2027.md) · **Pulk packing:** [packing-pulk-2027.md](./packing-pulk-2027.md) · **Solo:** daily inReach
+**Resupply:** [resupply-2027.md](./resupply-2027.md) · **§1 food:** [food-section1-2027.md](./food-section1-2027.md) · **D1 pulk:** [pulk-weight-2027.md](./pulk-weight-2027.md) · **Pulk packing:** [packing-pulk-2027.md](./packing-pulk-2027.md) · **Moonlight:** [moonlight-2027.md](./moonlight-2027.md) · **Solo:** daily inReach
 
 ### Camping near huts & resupply (reference)
 
@@ -158,7 +158,7 @@ Per [regler](https://www.vitagronabandet.se/infor-turen/regler/) — six places;
 
 **Bailouts:** Tänndalen / Funäsdalen road on D4. Hamra Livs is a backup shop, not the plan. Storlien on D9. East to Vålådalen (~30 km) or into the closed stations is a storm exit, not the line.
 
-These days are 11–21 km. At about 3.5 km/h they fit February daylight. Exposure is the limit, not light.
+These days are 11–21 km. At about 3.5 km/h they fit February daylight. Exposure is the limit, not light. The moon is new until Storlien — [moonlight-2027.md](./moonlight-2027.md).
 
 #### Day 1 · Fri 05 Feb · 11 km (cum 11) · ↑212 m ↓266 m · Hävlingestugorna
 
