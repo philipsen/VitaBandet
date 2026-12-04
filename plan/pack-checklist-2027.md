@@ -29,7 +29,7 @@ Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: 
 - [x] **Calazo** — **1:100k** #1–4, #8–9 ✓ + owned **1:50k** (skip 1:100k #5–7) — [maps](./gear-considerations-2027.md#paper-maps-calazo-1100k)
 - [x] **Exped Ultra 7R** LW + pump + pad repair kit — primary pad in Sleeper
 - [x] **Sirex PE Trekkingmat Everest 10** — foam backup ✓ · main pulk
-- [ ] **Alkylate** — fill bottles at home; phone **Hemavan + Kvikkjokk** for stock · Hemavan→Kvikkjokk: **≥1** mid-leg wall (Ammarnäs / Vuoggatjålme / Adolfström / Jäckvik)
+- [ ] **Alkylate** — fill bottles at home; phone the **1 L list** ([resupply](./resupply-2027.md#1-l-alkylate--who-to-call)) — priority **Berglunds**, **Frostvikens**, **STF Kvikkjokk** · Hemavan→Kvikkjokk: **≥1** mid-leg wall (Ammarnäs / Vuoggatjålme / Adolfström / Jäckvik)
 
 ---
 

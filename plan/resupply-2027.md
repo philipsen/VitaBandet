@@ -100,9 +100,43 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 - [ ] At Abisko: optional **gas jet** + canister for Norway (Apr); or stay on liquid tins  
 - [x] Bottles: **2× 1 L** (no 0.3 L) — max carry **~2 L** liquid alkylate
 - [ ] Shakedown: measure **g/day** on **alkylate** at **−15 °C**  
-- [ ] **Phone Kvikkjokk + Hemavan** shops for **alkylbensin / Power Fuel** stock in Feb  
+- [ ] **Phone the 1 L alkylate list** below — priority **Berglunds Hemavan**, **Frostvikens Gäddede**, **STF Kvikkjokk**  
 - [ ] **T-sprit** = emergency only (swap jet, no silencer) — not your main fuel  
 - [ ] **DNT huts:** no fuel — carry from Abisko  
+
+### 1 L alkylate — who to call
+
+*Shelf stock is **not confirmed**. Ask: «Har ni **Aspen 4** på **1-litersflaska**? Inte **Aspen 2**. Annars **Primus Power Fuel**, 1 liter.» **Aspen 2** has 2-stroke oil in it — wrong fuel for the OmniLite. OKQ8 **Ultima** is usually a **5 L** can. Unmanned pumps do not sell bottles.*
+
+**Most likely**
+
+| Where | Shop | Phone | Why |
+|-------|------|-------|-----|
+| **Hemavan** (36) | **Berglunds Järnhandel** · Blå vägen 40 | **0954-300 21** | Hardware. Mon–Fri 07–17 · Sat 09–15. Best bet for Aspen 1 L |
+| **Hemavan** | **Fuel Hemavan** (skoter) · Älvstigen 5 | **0954-310 10** | Snowmobile shop — ask Aspen 4, 1 L |
+| **Gäddede** (24) | **Frostvikens El & Bygghandel** · Sagavägen 12 | **0672-100 86** | Hardware. Planned fuel stop |
+| **Funäsdalen** (~15 km off day 4) | **OKQ8** · Rörosvägen 47 | **0684-211 14** | Manned, shop ~07–21. Often 5 L Ultima rather than 1 L Aspen |
+| **Idre** (38 km south of Grövelsjön) | **Gulf** · Byvägen 24 | **0253-201 12** | Manned. Before the ski, not on the line |
+
+**Worth asking — on or near the track**
+
+| Where | Shop | Phone |
+|-------|------|-------|
+| **Storlien** (9) | **Colabitoil / Superpris** · Vintergatan 20 (manned) | **0647-700 54** |
+| **Storlien** | **Sportringen Outlet** · Stalltjärnsvägen 2 — ask Power Fuel | **0647-662 699** |
+| **Valsjöbyn** (20) | **Valsjöbua** — often canisters · jour if closed | **0645-320 05** · **072-193 38 33** |
+| **Stora Blåsjön** (35 km detour) | **ICA Nära Blåsjöfjäll** — snowmobile pump | **0672-210 27** |
+| **Saxnäs** (~24 km detour) | **Marsfjällshandlarn** — sells petrol | **0940-700 16** |
+| **Klimpfjäll** (29) | **Handlar'n** · Kultsjövägen 2 — shop lists fuel | **0940-710 90** |
+| **Hemavan** | **Sportringen Outlet** · Blåvägen 35 | **0954-400 450** |
+| **Hemavan** | **Cykel- och fiskecenter** | **0954-400 511** |
+| **Jäckvik** (optional) | **ICA Nära Jäckvik** — pump, usually canisters | **0961-210 50** |
+| **Kvikkjokk** (50) | **STF Kvikkjokk** — shop lists **bensin till utekök** (usually Primus 1 L, not Aspen) | **0971-210 22** |
+| **Årrenjarka** (17 km before Kvikkjokk on the road) | Pump is 95/98/diesel · small shop, ask for bottles | **0971-230 18** |
+| **Ritsem** (58) | **STF Ritsem** — 2025 standard list is gas + T-sprit. Pre-order Power Fuel | **010-190 24 50** |
+| **Abisko** (65) | **STF Fjällboden** — ask Power Fuel 1 L | **010-190 23 09** |
+
+**Pumps only — no bottles:** OKQ8 Gäddede and OKQ8 Hemavan (**020-65 65 65**) · INGO Tärnaby (**020-78 80 08**) · Skelleftebränslen Ammarnäs (**0910-375 77**) · Skoogs Abisko (**0911-745 00**).
 
 ---
 
@@ -573,5 +607,5 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days.
 - [ ] **DNT app** for hut payment / registration if required (not pantry)  
 - [ ] Confirm **ICA / STF winter opening** by phone for Feb–Mar stops — refresh [stf-openings-2027.md](./stf-openings-2027.md) (`python3 scripts/scrape_stf_openings.py`)  
 - [ ] Bottles filled with **alkylaatbenzine**; white-gas jet tested with silencer  
-- [ ] **Kvikkjokk + Hemavan** — alkylate stock confirmed by phone  
+- [ ] **1 L alkylate phones** — call **Berglunds 0954-300 21**, **Frostvikens 0672-100 86**, **STF Kvikkjokk 0971-210 22** (full list above)  
 - [x] Swedish cash for Pältsa; card usually OK at STF/ICA  
