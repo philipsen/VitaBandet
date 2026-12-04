@@ -49,8 +49,8 @@ Packed target is **~760 g** a meal, one shared dinner for two. The recipe lines 
 |-----|----|------|----------------|
 | **D1** | Your pulk | Pasta + bacon ([#2](./trail-meals-2027.md#2-snabb-pasta-aglio-e-olio--skinka-eller-bacon)) | Pasta, bacon or skinka, vitlök, olivolja, chiliflakes |
 | **D2** | Your pulk | Korv-stroganoff ([#7](./trail-meals-2027.md#7-korv-stroganoff-lätt)) | Grillkorv, lök, matlagningsgrädde, ketchup or tomatsås, rice |
-| **D3** | Companion | Köttfärssås ([#24](./trail-meals-2027.md#24-snabb-köttfärssås--pasta)) | Pasta, frozen köttfärs, krossade tomater, lök, vitlök, oregano |
-| **D4** | Companion | Kyckling-curry ([#22](./trail-meals-2027.md#22-kyckling-curry-med-ris)) | Frozen kycklingfilé, ris, kokosmjölk, currypasta, lök |
+| **D3** | Companion | Köttfärssås + omelett ([#23](./trail-meals-2027.md#23-snabb-köttfärssås--pasta)) | Pasta, frozen köttfärs, krossade tomater, lök, vitlök, oregano, **4 ägg**, smör |
+| **D4** | Companion | Kyckling-curry + omelett ([#21](./trail-meals-2027.md#21-kyckling-curry-med-ris)) | Frozen kycklingfilé, ris, kokosmjölk, currypasta, lök, **4 ägg**, smör |
 
 You buy D1 and D2. Companion buys D3 and D4, the same breakfast and lunches, and four freeze-dried dinners. Their drinks are theirs.
 

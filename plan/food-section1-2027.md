@@ -32,8 +32,8 @@
 |-----|------|------|-----------|-------|--------|
 | **1** | Fri 5 Feb | Hävlingen | Cruesli 120 g + powder | 350 g on body | Cooked for two — **your pulk** — pasta + bacon ([#2](./trail-meals-2027.md#2-snabb-pasta-aglio-e-olio--skinka-eller-bacon)) |
 | **2** | Sat 6 Feb | STF Rogen tent | Cruesli + powder | 350 g | Cooked for two — **your pulk** — korv-stroganoff (#7) |
-| **3** | Sun 7 Feb | Broktjärnskojan | Cruesli + powder | 350 g | Cooked for two — **companion’s pulk** — köttfärssås / frozen färs (#24) |
-| **4** | Mon 8 Feb | Trailangel · Tänndalen | Cruesli + powder | 350 g | Cooked for two — **companion’s pulk** — kyckling-curry ([#22](./trail-meals-2027.md#22-kyckling-curry-med-ris)) |
+| **3** | Sun 7 Feb | Broktjärnskojan | Cruesli + powder | 350 g | Cooked for two — **companion’s pulk** — köttfärssås / frozen färs + omelett (#23) |
+| **4** | Mon 8 Feb | Trailangel · Tänndalen | Cruesli + powder | 350 g | Cooked for two — **companion’s pulk** — kyckling-curry + omelett ([#21](./trail-meals-2027.md#21-kyckling-curry-med-ris)) |
 | **5** | Tue 9 Feb | Band track | Cruesli + powder | 350 g | Freeze-dried + 20 g oil |
 | **6** | Wed 10 Feb | 4 km past Fältjägaren | Cruesli + powder | 350 g | Freeze-dried + 20 g oil |
 | **7** | Thu 11 Feb | 10 km past Helags | Cruesli + powder | 350 g | Freeze-dried + 20 g oil |

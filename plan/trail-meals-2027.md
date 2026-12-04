@@ -1,4 +1,4 @@
-# Vita Bandet 2027 — trail meals (breakfast + 29 dinners)
+# Vita Bandet 2027 — trail meals (breakfast + 28 dinners)
 
 **Solo · pot + pan · fuel-conscious · shop along the route**
 
@@ -43,7 +43,7 @@ Related: [food-section1-2027.md](./food-section1-2027.md) · [pulk-weight-2027.m
 
 ## Breakfast
 
-Default **daily** breakfast; **pannkakor** as a treat **1–2 mornings per resupply leg** when you have fresh **ägg** + **smör** and are not on a low-fuel leg (skip Padjelanta).
+Default **daily** breakfast; **pannkakor** as a treat **1–2 mornings per resupply leg** from a **complete mix** (water only — no fresh **ägg**) plus **smör** in the pan, and not on a low-fuel leg (skip Padjelanta).
 
 ### Daily — crunchy müsli + mjölkpulver
 
@@ -67,13 +67,13 @@ Default **daily** breakfast; **pannkakor** as a treat **1–2 mornings per resup
 | | |
 |--|--|
 | **Fuel** | ★★☆ — pan preheat + 2–3 thin pannkakor (~10 min) |
-| **Shop** | **Pannkaksmix** (Kungsörnen / ICA / Felix) everywhere; **ägg** + **smör** from shop — fine for several days in cold |
+| **Shop** | **Complete pannkaksmix** (just add water — Kungsörnen / ICA / Felix) everywhere; **smör** from shop for the pan |
 
-**Ingredients:** **pannkaksmix** 100 g · **ägg** 1 · **mjölk** 250 ml (or mjölkpulver + water) · **smör** 1 msk per batch · **sylt** / lingon
+**Ingredients:** **pannkaksmix** 100 g · **water** per pack · **smör** 1 msk per batch · **sylt** / lingon
 
-**Method:** Mix batter thin. **Low simmer** on OmniLite — Ti heats fast. Generous **smör** in **panna** (~142 mm — one small pannkaka at a time). Flip when edges lift; first pancake often sticks (sacrificial). Cook on flat stone/sit pad in vestibule.
+**Method:** Mix batter thin with water only. **Low simmer** on OmniLite — Ti heats fast. Generous **smör** in **panna** (~142 mm — one small pannkaka at a time). Flip when edges lift; first pancake often sticks (sacrificial). Cook on flat stone/sit pad in vestibule.
 
-**When:** morning after Storlien, Valsjöbua, Gäddede, Hemavan, Ritsem, Abisko — not on Padjelanta fuel-critical days. **ägg** + **smör** keep well in the pulk in **Feb–Mar** cold.
+**When:** morning after Storlien, Valsjöbua, Gäddede, Hemavan, Ritsem, Abisko — not on Padjelanta fuel-critical days. Mix is shelf-stable; **smör** keeps in the pulk in **Feb–Mar** cold.
 
 ---
 
@@ -112,7 +112,7 @@ Swap bar days for **bröd + pålägg** when you want something savoury — espec
 
 **Per leg carry (if mixing):** 1 **Polarbröd** bag + **salami** stick (200–400 g) + **ost** block; knäcke pack lasts multiple legs.
 
-**Dinner use:** knäcke for **#11** shakshuka · **#20** grilled cheese · **#23** pytt — **#25** pannpizza uses **Polarbröd**; bröd bought for lunch can double for those nights.
+**Dinner use:** knäcke for **#19** grilled cheese · **#22** pytt — **#24** pannpizza uses **Polarbröd**; bröd bought for lunch can double for those nights.
 
 ---
 
@@ -134,7 +134,7 @@ Swap bar days for **bröd + pålägg** when you want something savoury — espec
 3. **Mid-leg top-ups** (Hamra D4, Valsjöbua D20, Klimpfjäll D28, Ammarnäs D39): re-buy frozen meat on long Storlien→Gäddede or Gäddede→Hemavan carries.
 4. **Pack:** frozen flat in **Box 1** (dinners), bottom of pulk — coldest spot. **Never** next to fuel bottles.
 
-**Recipes that shine with fresh/frozen:** **#2** bacon/skinka · **#4** ägg + korv · **#7** grillkorv · **#11–12** ägg/bacon · **#14** tortellini · **#21–25** köttfärs/korv/kyckling · **#26** renskav · **#27–28** köttfärs/korv.
+**Recipes that shine with fresh/frozen:** **#2** bacon/skinka · **#4** ägg + korv · **#7** grillkorv · **#11** ägg/bacon · **#13** tortellini · **#20–24** köttfärs/korv/kyckling · **#25** renskav · **#26–27** köttfärs/korv.
 
 **When to rely on tins:** Padjelanta (no shops, long carry) · village livs with thin stock · **Apr** legs if daytime temps go above ~+5 °C for several days.
 
@@ -146,7 +146,7 @@ Plain **canned chicken breast** is **not** standard in Swedish shops. Use these 
 
 | Product (shop label) | Type | Trail use |
 |----------------------|------|-----------|
-| **Corned beef** (Sevan 340 g) | Ambient tin | Fry in pan — couscous, hash (#21); best default meat tin |
+| **Corned beef** (Sevan 340 g) | Ambient tin | Fry in pan — couscous, hash (#20); best default meat tin |
 | **Skinka på burk** (ICA ~326 g) | Ambient tin | Dice into pasta, couscous |
 | **Bullens pilsnerkorv** (455 g) | Ambient tin | Slice, fry — pasta, breakfast |
 | **Felix köttbullar i gräddsås** (560 g) | Ready-meal tin | Heat in pot 5 min — zero fuss |
@@ -155,7 +155,7 @@ Plain **canned chicken breast** is **not** standard in Swedish shops. Use these 
 | **Makrill i tomatsås** | Fish tin | Recipe #10 — optional if you eat fish |
 | **Kronfågel ätklar kyckling** | Chilled | Good **3–5 days** in cold; or buy **frozen kycklingfilé** for longer carry |
 
-**Norrland (chilled / dried):** **rökt ren**, **rökt lax** (#17), **Tärna Vilt** chark (D34), **Adolfström** dried reindeer (D39, phone ahead).
+**Norrland (chilled / dried):** **rökt ren**, **rökt lax** (#16), **Tärna Vilt** chark (D34), **Adolfström** dried reindeer (D39, phone ahead).
 
 **Prefer fresh/frozen from shop when cold** — see [Fresh & frozen meat](#fresh--frozen-meat-cold-trail) above. Tins are **backup**, not the default at every major **D**.
 
@@ -172,7 +172,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-## The 29 dinners
+## The 28 dinners
 
 ### 1. Couscous med corned beef & lök
 
@@ -304,20 +304,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 11. Shakshuka-light (ägg i tomatsås)
-
-| | |
-|--|--|
-| **Fuel** | ★★☆ |
-| **Shop** | Everywhere |
-
-**Ingredients:** **krossade tomater** 1 burk · ägg 2 · lök · paprikapulver · **knäckebröd**
-
-**Method:** Fräs lök i panna, tillsätt tomater, sjud 5 min. Gör gropor, knäck ägg, **lock** (panna som lock) 5–8 min tills vitor stannat. Doppa knäcke.
-
----
-
-### 12. Bacon & ägg-nudlar (carbonara-stil)
+### 11. Bacon & ägg-nudlar (carbonara-stil)
 
 | | |
 |--|--|
@@ -330,7 +317,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 13. Bönor & ris mexikanskt
+### 12. Bönor & ris mexikanskt
 
 | | |
 |--|--|
@@ -343,7 +330,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 14. Snabb tortellini med smör & salvia
+### 13. Snabb tortellini med smör & salvia
 
 | | |
 |--|--|
@@ -356,7 +343,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 15. Frystorkat + butik-boost
+### 14. Frystorkat + butik-boost
 
 | | |
 |--|--|
@@ -369,7 +356,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 16. Jordnötssås-nudlar
+### 15. Jordnötssås-nudlar
 
 | | |
 |--|--|
@@ -382,7 +369,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 17. Lax- eller ren-skivor på varm couscous
+### 16. Lax- eller ren-skivor på varm couscous
 
 | | |
 |--|--|
@@ -395,7 +382,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 18. Grönsaksgryta med kokos & nudlar
+### 17. Grönsaksgryta med kokos & nudlar
 
 | | |
 |--|--|
@@ -408,7 +395,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 19. Purjolökssoppa med bulgur
+### 18. Purjolökssoppa med bulgur
 
 | | |
 |--|--|
@@ -421,7 +408,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 20. Knäcke-chilla i panna + tomatsoppa
+### 19. Knäcke-chilla i panna + tomatsoppa
 
 | | |
 |--|--|
@@ -434,7 +421,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 21. Corned beef hash med bulgur
+### 20. Corned beef hash med bulgur
 
 | | |
 |--|--|
@@ -447,20 +434,20 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 22. Kyckling-curry med ris
+### 21. Kyckling-curry med ris
 
 | | |
 |--|--|
 | **Fuel** | ★★☆ — ris + kort simmer |
 | **Shop** | Everywhere (**fryst kycklingfilé**, kokosmjölk, currypasta) |
 
-**Ingredients:** **kycklingfilé** 150 g (fryst/tärnad) · ris 80 g · **kokosmjölk** 200 ml · **currypasta** 1 msk · lök · olivolja
+**Ingredients:** **kycklingfilé** 150 g (fryst/tärnad) · ris 80 g · **kokosmjölk** 200 ml · **currypasta** 1 msk · lök · olivolja · **ägg** 2 · smör
 
-**Method:** Blöt ris i gryta. Stek tärnad kyckling + lök i **panna** 4 min. Flytta till gryta med kokosmjölk + curry + lite vatten. Tillsätt ris, simma 12–15 min med lock. En gryta om du skippar panna-deglaze.
+**Method:** Blöt ris i gryta. Stek tärnad kyckling + lök i **panna** 4 min. Flytta till gryta med kokosmjölk + curry + lite vatten. Tillsätt ris, simma 12–15 min med lock. Under simmern: **omelett** i **panna** med smör, låg värme — servera vid sidan. En gryta om du skippar panna-deglaze; omeletten ändå i pannan.
 
 ---
 
-### 23. Pytt i panna med ägg
+### 22. Pytt i panna med ägg
 
 | | |
 |--|--|
@@ -473,20 +460,20 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 24. Snabb köttfärssås & pasta
+### 23. Snabb köttfärssås & pasta
 
 | | |
 |--|--|
 | **Fuel** | ★★☆ |
 | **Shop** | Everywhere (**köttfärs**, **krossade tomater**) |
 
-**Ingredients:** pasta 90 g · **köttfärs** 150 g **or** **corned beef** smulor · **krossade tomater** 1 burk · lök · vitlök · oregano · riven ost
+**Ingredients:** pasta 90 g · **köttfärs** 150 g **or** **corned beef** smulor · **krossade tomater** 1 burk · lök · vitlök · oregano · riven ost · **ägg** 2 · smör
 
-**Method:** Blöt pasta. Bruna färs + lök i **panna**, tillsätt tomater, sjud 5 min. Koka pasta i **gryta** 3–4 min. Blanda pasta i såsen, ost sist.
+**Method:** Blöt pasta. **Omelett** först i **panna** (smör, låg värme), ta upp. Bruna färs + lök i **panna**, tillsätt tomater, sjud 5 min. Koka pasta i **gryta** 3–4 min. Blanda pasta i såsen, ost sist. Omelett vid sidan.
 
 ---
 
-### 25. Pannpizza på Polarbröd
+### 24. Pannpizza på Polarbröd
 
 | | |
 |--|--|
@@ -499,7 +486,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 26. Renskav på varm bulgur
+### 25. Renskav på varm bulgur
 
 | | |
 |--|--|
@@ -512,7 +499,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 27. Chili con carne lätt
+### 26. Chili con carne lätt
 
 | | |
 |--|--|
@@ -525,7 +512,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 28. Korv- & linsgryta
+### 27. Korv- & linsgryta
 
 | | |
 |--|--|
@@ -538,7 +525,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 ---
 
-### 29. Havregrynsgröt kväll (+ nötter)
+### 28. Havregrynsgröt kväll (+ nötter)
 
 | | |
 |--|--|
@@ -557,14 +544,14 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 |-----------|------------|
 | **Daily breakfast** | **Müsli + mjölkpulver** — zero fuss; pack in Box 2 |
 | **Daily lunch (skiing)** | **4 bars = 200 g** + **150 g** nötter/torkad frukt (Box 3) · [§1](./food-section1-2027.md) |
-| **Treat breakfast** | **Pannkakor** 1–2× per leg after big shop (ägg + smör) — skip Padjelanta |
-| **First half of leg (cold)** | **Frozen/fresh meat** — korv, bacon, kyckling, köttfärs (7, 11–12, 14, 21–25, 27–28) |
-| **Second half / mild Apr** | **Burk**, **torkat**, **bulgur/couscous** (1, 5, 9, 10, 15, 21, 27 with corned beef) |
-| **Small village livs** | 2, 4, 6, 7, 10, 13, 20, 21, 28, 29 — shelf-stable |
-| **After 10 h skiing** | 4, 15, 10, **26**, **29** — minimal fuss |
-| **Low fuel leg** (Padjelanta) | **1, 9, 10, 15, 17, 26, 29** (★☆☆); müsli breakfast |
-| **Norrland bonus** | **#17** lax/ren · **#26** renskav (Hemavan → Kvikkjokk) |
-| **Polarbröd at dinner** | **#25** pannpizza — bröd/salami bought for lunch can cover this too |
+| **Treat breakfast** | **Pannkakor** 1–2× per leg after big shop (complete mix + smör, no fresh ägg) — skip Padjelanta |
+| **First half of leg (cold)** | **Frozen/fresh meat** — korv, bacon, kyckling, köttfärs (7, 11, 13, 20–24, 26–27) |
+| **Second half / mild Apr** | **Burk**, **torkat**, **bulgur/couscous** (1, 5, 9, 10, 14, 20, 26 with corned beef) |
+| **Small village livs** | 2, 4, 6, 7, 10, 12, 19, 20, 27, 28 — shelf-stable |
+| **After 10 h skiing** | 4, 14, 10, **25**, **28** — minimal fuss |
+| **Low fuel leg** (Padjelanta) | **1, 9, 10, 14, 16, 25, 28** (★☆☆); müsli breakfast |
+| **Norrland bonus** | **#16** lax/ren · **#25** renskav (Hemavan → Kvikkjokk) |
+| **Polarbröd at dinner** | **#24** pannpizza — bröd/salami bought for lunch can cover this too |
 
 Rotate **protein** (**frozen/fresh meat** / meat tin / beans / egg / frystorkat / ren) — no default fish.
 
