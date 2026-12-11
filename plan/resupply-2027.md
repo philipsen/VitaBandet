@@ -68,18 +68,18 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **29** | **Klimpfjäll** (Handlar'n) | **Unlikely** | Village livs — small selection | Food top-up only; don't count on alkylate |
 | **33** | **Gränssjö Camping** | **No** | **[Gränssjöarna](https://granssjoarna.se/)** kiosk — snacks, drinks, hygiene only | Planned night · tent **200 kr** · **phone 073-068 03 41** in March |
 | **35** | **Tärna Vilt** (shop only, ~170 m off track) | **No** | **[Tärna Vilt](https://boka.hemavan.nu/tarna-vilt)** — vilt/chark, snacks · **no camp** | Optional early on D35 · **0954-320 00** |
-| **36** | **Hemavan / Tärnaby** ★ | **Maybe** | ICA + **Sportringen / Cykel & Fiske** (call ahead) | **Halfway ★** — **max fill** before Kvikkjokk |
+| **37** | **Hemavan / Tärnaby** ★ | **Maybe** | ICA + **Sportringen / Cykel & Fiske** | **Halfway ★** — **max fill** before Kvikkjokk |
 | **42** | **Ammarnäs** (Handlar'n) | **Unlikely** | ICA Nära / Handlar'n village livs | Kungsleden top-up; **wall / el** (one of several mid-leg charge stops) |
-| **45** | **Adolfström** (Handelsbod) | **No** | Handelsbod — dried foods, bread, reindeer; **by arrangement** outside v.14–15 | Phone-ahead Kungsleden classic |
+| **46** | **Adolfström** (Handelsbod) | **No** | Handelsbod — dried foods, bread, reindeer; **by arrangement** outside v.14–15 | Phone-ahead Kungsleden classic |
 | **44** | **Vuoggatjålme** (Fjällhotell) | **Ask** | Hotel + restaurant on Silvervägen — small shop possible | **H** option; restaurant Feb–Apr Wed–Sat 12–20 |
-| **47** | **Jäckvik** (väster om · optional **D**) | **Unlikely** | ICA — canisters only | **Skip fuel** unless emergency; liquid from Hemavan |
-| **50** | **Kvikkjokk** | **⚠️ Often NO** | STF shop lists **T-sprit + Primus gas** — **no canisters** | **Critical:** max **liquid** fill from **Hemavan** for Kvikkjokk → Ritsem |
-| **51–57** | **Kvikkjokk → Ritsem** (Padjelanta-west) | **None** | — | **6–7 days** on trail; carry **2× 1 L** full from Kvikkjokk/Hemavan |
-| **58** | **Ritsem** ★ | **Yes** | **Primus Power Fuel** + sprit | Shop has it. **Buy very little** — Ritsem → Abisko cooking is in the hut kitchens |
+| **47** | **Jäckvik** ★ (väster om · shop detour) | **Unlikely** | **ICA Nära** — good supermarket · canisters only | **Food until Ritsem.** Skip fuel; liquid from Hemavan |
+| **51** | **Kvikkjokk** | **⚠️ Often NO** | STF shop lists **T-sprit + Primus gas** — **no canisters** | **Critical:** max **liquid** fill from **Hemavan** for Kvikkjokk → Ritsem |
+| **53–57** | **Kvikkjokk → Ritsem** (Padjelanta-west) | **None** | — | **6–7 days** on trail; carry **2× 1 L** full from Kvikkjokk/Hemavan |
+| **58** | **Ritsem** ★ | **Do not count on it** | 2025 shop list is gas + T-sprit. Power Fuel only if a call confirms it | Cooking to Abisko is in the hut kitchens |
 | **59–64** | **KL huts** | **Rare** | Huts sometimes **gas cans** — **do not use** | **Cook in the hut kitchens.** Stove fuel for this stretch is only a backup |
 | **65** | **Abisko** ★ | **Yes** | **STF Fjällboden** — **Power Fuel** tins + **canisters OK from here** | **Max liquid fill** (~2 L); optional gas jet + canister for Norway |
 | **66–71** | **DNT huts** | **None** | — | Cook on bottles from Abisko |
-| **72** | **Pältsa** | **No** | Hut **closed** 18 Apr | D72 (17 Apr) **closed** — tent, not a food stop |
+| **73** | **Pältsa** | **No** | Hut season ends **18 Apr** | D73 (18 Apr) is a **tent**. Not a food stop |
 
 **Summary — plan alkylate buys**
 
@@ -88,9 +88,9 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **Before Day 1** | **3 L from NL** — 2× 1 L bottles + 1 L tin (hardware/outdoor **alkylaatbenzine**) |
 | **Storlien (9)** | **Buy 2 L** alkylate for §2 |
 | **Gäddede (24)** | **Buy 2 L** at Frostvikens **if needed**. Blåsjöfjäll only if Frostvikens has no alkylate |
-| **Hemavan (36)** | **Max fill** both 1 L bottles |
-| **Kvikkjokk (50)** | Confirm alkylate stock; else **Padjelanta on Hemavan fill only** |
-| **Ritsem (58)** | Power Fuel is in the shop. **Buy very little** — cooking to Abisko is in the huts |
+| **Hemavan (37)** | **Max fill** both 1 L bottles |
+| **Kvikkjokk (51)** | Confirm alkylate stock; else **Padjelanta on Hemavan fill only** |
+| **Ritsem (58)** | **Do not count on fuel** unless a call confirms Power Fuel. Cooking to Abisko is in the huts |
 | **Abisko (65)** | **Last big liquid fill** + **canisters allowed from here** if desired |
 
 **Practical plan**
@@ -99,8 +99,8 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 - [x] **No gas canisters** before Abisko — liquid bottles only  
 - [ ] At Abisko: optional **gas jet** + canister for Norway (Apr); or stay on liquid tins  
 - [x] Bottles: **2× 1 L** (no 0.3 L) — max carry **~2 L** liquid alkylate
-- [ ] Shakedown: measure **g/day** on **alkylate** at **−15 °C**  
-- [ ] **Phone the 1 L alkylate list** below — priority **Berglunds Hemavan**, **Frostvikens Gäddede**, **STF Kvikkjokk**  
+- [x] Shakedown — **not doing one**
+- [x] **1 L alkylate phones** — **not calling ahead**. The list below is only if a shop is closed or empty when you arrive  
 - [ ] **T-sprit** = emergency only (swap jet, no silencer) — not your main fuel  
 - [ ] **DNT huts:** no fuel — carry from Abisko  
 
@@ -130,7 +130,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **Klimpfjäll** (29) | **Handlar'n** · Kultsjövägen 2 — shop lists fuel | **0940-710 90** |
 | **Hemavan** | **Sportringen Outlet** · Blåvägen 35 | **0954-400 450** |
 | **Hemavan** | **Cykel- och fiskecenter** | **0954-400 511** |
-| **Jäckvik** (optional) | **ICA Nära Jäckvik** — pump, usually canisters | **0961-210 50** |
+| **Jäckvik** (47) | **ICA Nära Jäckvik** — pump, usually canisters | **0961-210 50** |
 | **Kvikkjokk** (50) | **STF Kvikkjokk** — shop lists **bensin till utekök** (usually Primus 1 L, not Aspen) | **0971-210 22** |
 | **Årrenjarka** (17 km before Kvikkjokk on the road) | Pump is 95/98/diesel · small shop, ask for bottles | **0971-230 18** |
 | **Ritsem** (58) | **STF Ritsem** — 2025 standard list is gas + T-sprit. Pre-order Power Fuel | **010-190 24 50** |
@@ -369,11 +369,11 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 
 ---
 
-### Day 36 — Hemavan / Tärnaby · **D** ★ halfway
+### Day 37 — Hemavan / Tärnaby · **D** ★ halfway
 
 | Where | Food | Fuel | Depot? |
 |-------|------|------|--------|
-| **ICA Nära Fjällboden Hemavan** · Blå Vägen 35 · 0954 30003 | **Freeze-dried, breakfast, and lunch** for Hemavan → Abisko — [food-hemavan-abisko](./food-hemavan-abisko-2027.md). **250 g** coffee on the pulk. **Post 250 g coffee** with the Kvikkjokk food | **Liquid alkylate** — Sportringen / Cykel & Fiske (call ahead); **no canisters** | Post some of that food to **STF Kvikkjokk** (includes **250 g** coffee) and **STF Ritsem** |
+| **ICA Nära Fjällboden Hemavan** · Blå Vägen 35 · 0954 30003 | **Freeze-dried, breakfast, and lunch** for Hemavan → **Jäckvik** only — [food-hemavan-abisko](./food-hemavan-abisko-2027.md). **250 g** coffee on the pulk | **Liquid alkylate** — Sportringen / Cykel & Fiske (call ahead); **no canisters** | **No food parcels.** Next food shop is **ICA Jäckvik** |
 | **STF Hemavan** shop | Basics: maps, Compeed, myggmedel | **Liquid only** if stocked (small shop) | Depot accepted free |
 | **Anders Bistro** (Hemavan centrum) | French classics; vinter + sommar | — | Sit-down dinner |
 | **Barobro** (centrumbacken Hemavan) | Grilled mackor + warm food; vintersäsong | — | Lighter food |
@@ -381,7 +381,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **Restaurang Montagna** (Tärnaby) | Italian — pizza, pasta, à la carte | — | New Tärnaby option |
 | **Café Tärningen** (Ingemarliften foot) | 10–16 daily during Sportlov 2026 | — | Day-time fika |
 
-**Halfway food buy** — freeze-dried meals, breakfast, and lunch through **Abisko**. Carry the share to Kvikkjokk. The rest is posted to **Kvikkjokk** and **Ritsem**. Padjelanta fuel from here if Kvikkjokk has no alkylate. Optional food top-up at **Ammarnäs Handlar'n** (day 43).
+**Halfway food buy** — freeze-dried meals, breakfast, and lunch through **Jäckvik** (~9 days, D39–D47). Nothing is posted. The next food shop is **ICA Jäckvik**, which covers the trip until **Ritsem**. Padjelanta fuel from here if Kvikkjokk has no alkylate. Optional food top-up at **Ammarnäs Handlar'n** (day 43) before that shop.
 
 **Eat well:** longest sit-down menu options of the whole trip. **D38** is a rest day in Hemavan before Viterskalet.
 
@@ -397,11 +397,11 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **STF Ammarnäs Wärdshus** | Restaurant, hut beds | — | **H** option · wall outlet for **Zolo + phone** |
 | **Ammarnäs Fritidscenter** | — | — | Tent **150 kr** / pitch **300 kr** **incl. el** — [power plan](./power-plan-2027.md) mid-leg options |
 
-**Use it as:** food top-up between **Hemavan (D37)** and **Kvikkjokk (D51)** — splits 12 days into ~5 + ~7. **One of several wall stops** on this leg (also Vuoggatjålme · Adolfström · Jäckvik) — [power plan](./power-plan-2027.md). Bandet classic; sits right on the Kungsleden corridor. Phone for winter hours.
+**Use it as:** optional food top-up between **Hemavan (D37)** and **Jäckvik (D47)**. **One of several wall stops** on this leg (also Vuoggatjålme · Adolfström · Jäckvik) — [power plan](./power-plan-2027.md). Bandet classic; sits right on the Kungsleden corridor. Phone for winter hours.
 
 ---
 
-### Day 45 — Adolfström · **D** (optional, **call ahead**)
+### Day 46 — Adolfström · **D** (optional, **call ahead**)
 
 *Kungsleden village ~66.10°N, 16.34°E — ~30 km north of Ammarnäs via Aigertstugan / Rävfallet, just before Pieljekaise NP.*
 
@@ -440,13 +440,13 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 
 ---
 
-### Day 46 — Jäckvik · **W** (optional **D**)
+### Day 47 — Jäckvik · **D** ★ food until Ritsem
 
-*Village ~66.38°N, 16.97°E — Band track passes **väster om**; ICA is an east detour.*
+*Village ~66.38°N, 16.97°E — Band track passes **väster om**; **ICA Nära** is a planned east detour. Good supermarket.*
 
 | Where | Food | Fuel | Depot / shipping |
 |-------|------|------|------------------|
-| **ICA Nära Jäckvik** | Well stocked village ICA | **Gasol canisters** only — **skip for OmniLite**; liquid from Hemavan | **Bussgods + Bring + DHL + DSV ombud** · **not** listed as PostNord ombud |
+| **ICA Nära Jäckvik** | **Full resupply** for Jäckvik → **Ritsem** (~11 days, through Kvikkjokk). Freeze-dried, breakfast, lunch, **250 g** coffee, oil | **Gasol canisters** only — **skip for OmniLite**; liquid from Hemavan | **Bussgods + Bring + DHL + DSV ombud** · **not** listed as PostNord ombud |
 | **Kyrkans Fjällgård Jäckvik** | Kitchen only (cook your own) · korv/pizza at ICA | Via ICA | **Free depot** — send to **ICA Jäckvik**, marked name + ETA |
 | **Jäckvik Fjällcenter** (Bussgods dest.) | — | — | Bussgods delivers to **ICA Nära Jäckvik** ([list](https://bussgods.se/privat/vara-tjanster/skicka-till-fjallstationer/)) |
 
@@ -465,19 +465,19 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 4. **Fee:** Kyrkans Fjällgård — **free** storage; ICA — confirm hold policy when you call (**0961-210 50**). ICA **does not auto-return** unclaimed boxes — you must arrange return if you bail.
 5. Bussgods tip (VGB general): needs a **070** SMS number for avisering — use your own mobile.
 
-**Shipping verdict for Jäckvik:** **Best mid-leg depot option** on Hemavan→Kvikkjokk if you need one — ship to **ICA**, optionally sleep/cook at **Kyrkans Fjällgård**. Still prefer **buy at ICA** for food; depot only for non-shop items.
+**Shipping verdict for Jäckvik:** food is **bought at ICA**, not posted. A depot box is only for something the shop does not sell — ship to **ICA**, optionally sleep/cook at **Kyrkans Fjällgård**.
 
-**VGB:** väster om only — village entry not required. Skip shop if Hemavan / Ammarnäs stock is enough.
+**Use it as:** the food shop for the trip **until Ritsem**. Carry that food through **Kvikkjokk** (D51–D52). Kvikkjokk is fuel and a hut, not this resupply. **VGB:** the Band track stays **väster om**; the shop is the east detour, then back to the track.
 
 ---
 
-### Day 50 — Kvikkjokk · **D**
+### Day 51 — Kvikkjokk · **D**
 
 | Where | Food | Fuel | Depot? |
 |-------|------|------|--------|
-| **STF Kvikkjokk** shop | Frystorkat, tins, pasta, snacks, bread, some chilled, hygien | **Liquid alkylate if stocked** — often **T-sprit + gas only** (**no canisters**) | Max **liquid** from **Hemavan** if no alkylate here |
+| **STF Kvikkjokk** shop | Snacks and a top-up only. Food until **Ritsem** is already on the pulk from **Jäckvik** | **Liquid alkylate if stocked** — often **T-sprit + gas only** (**no canisters**) | Max **liquid** from **Hemavan** if no alkylate here. **No food parcel** to collect |
 
-**Restaurant/café** — book dinner. Last big STF shop before **Padjelanta**.
+**Restaurant/café** — book dinner. Last hut before **Padjelanta**. The shop is not the resupply.
 
 ---
 
@@ -485,18 +485,18 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 
 | Where | Food | Fuel | Depot? |
 |-------|------|------|--------|
-| Trail only | — | — | **No shops** until Ritsem — carry from Kvikkjokk |
+| Trail only | — | — | **No shops** until Ritsem — food is the **Jäckvik** buy |
 | STF huts (if passing) | Winter pantry often **empty** | Unreliable | Do not count on huts |
 
 ---
 
-### Day 58 — Ritsem · **D** ★ best shop
+### Day 58 — Ritsem · **D** · companions bring the food
 
 | Where | Food | Fuel | Depot? |
 |-------|------|------|--------|
-| **STF Ritsem** (Large+) | Chilled: eggs, butter, korv, pizza, frozen meals; tins, pasta, snacks, fruit (season); outdoor gear | **Primus Power Fuel** is stocked. **Buy very little** — hut kitchens do the cooking to Abisko | **Not** a max fill |
+| **STF Ritsem** (Large+) | Chilled: eggs, butter, korv, pizza, frozen meals; tins, pasta, snacks, fruit (season); outdoor gear | **Do not count on Power Fuel.** The 2025 list is gas + T-sprit. Buy only if it is actually on the shelf | **Not** a max fill |
 
-**10 % Bandet discount** in shop. WiFi / Telia. **Ritsem → Abisko food is the Hemavan parcel**, not a Ritsem shop. **Very little alkylate**: every night has a hut kitchen.
+**10 % Bandet discount** in shop. WiFi / Telia. **Ritsem → Abisko food arrives with the two companions** on **3 Apr**. They shop before the bus and bring it, including yours. Do not post a box here, and do not count on the Ritsem shop for that leg. **Very little alkylate**: every night has a hut kitchen.
 
 ---
 
@@ -513,8 +513,8 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 
 | Where | Food | Fuel | Depot? |
 |-------|------|------|--------|
-| **STF Abisko Fjällboden** | Limited food + outdoor | **Power Fuel / alkylbensin** ★ liquid tins · **canisters OK from here** | Decant **~2 L** for Norway leg · **XLite pad depot** |
-| **Godisfabriken Supermarket** Abisko Östra (~2 km) | **Large grocery** — buy **7–8 days** here | Check store | Depot to STF with “utkörning till företag” · **XLite pad** |
+| **STF Abisko Fjällboden** | Limited food + outdoor | **Power Fuel / alkylbensin** ★ liquid tins · **canisters OK from here** | Decant **~2 L** for Norway leg |
+| **Godisfabriken Supermarket** Abisko Östra (~2 km) | **Large grocery** — buy **7–8 days** here | Check store | Depot to STF with “utkörning till företag” |
 
 **Load for Norway leg:** all food Abisko → Pältsa; **~2 L alkylate**; DNT huts = shelter only.
 
@@ -530,15 +530,15 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **Altevasshytta** | **None** | **None** | **H** day 68 |
 | **Gaskash / Rostah** | — | — | Off main **Ola** line — only if you detour |
 
-**At Abisko (day 65):** stock **7–8 days food** + **~2 L alkylate** for Abisko → **Treriksröset**. **Pältsa is closed** on D72 (17 Apr) but is not the finish resupply.
+**At Abisko (day 65):** stock **7–8 days food** + **~2 L alkylate** for Abisko → **Treriksröset**. **Pältsa** on D73 (18 Apr) is a tent. It is not the finish resupply.
 
 ---
 
-### Day 72–73 — Pältsa → Treriksröset
+### Day 73–74 — Pältsa → Treriksröset
 
 | Where | Food | Fuel | Notes |
 |-------|------|------|--------|
-| **STF Pältsa** | Winter **19 Mar – 18 Apr 2027** — **closed** on D72 (17 Apr) | — | **T** · not a shop stop · load Abisko for the finish · [openings](./stf-openings-2027.md) |
+| **STF Pältsa** | Winter **19 Mar – 18 Apr 2027** — season ends **18 Apr** | — | **T** on D73 · not a shop stop · load Abisko for the finish · [openings](./stf-openings-2027.md) |
 | Treriksröset | **Nothing** | — | Finish line |
 
 ---
@@ -569,9 +569,9 @@ Useful as **storm refuge, emergency resupply, or transport options** if you need
 | Kolåsen (via Storlien leg) | Optional extra depot — not the §2 box |
 | **Storlien → Gäddede** | Surplus **§2 food** if the pulk is too heavy — [food-section2](./food-section2-2027.md). Collect **28 Feb** |
 | **Grövelsjön → Gäddede** | **§3 food box** from NL — [food-section3-2027.md](./food-section3-2027.md). Post before the ski. Collect **28 Feb–1 Mar** |
-| **Hemavan → STF Kvikkjokk** | Part of the Hemavan → Abisko food, plus **250 g** coffee. Collect **26–27 Mar** |
-| **Hemavan → STF Ritsem** | **All food for Ritsem → Abisko.** Posted from Hemavan. Collect **3 Apr** |
-| STF Abisko | Catch-up before Norway leg if running low · **NeoAir XLite** pad (optional late-leg switch) |
+| STF Abisko | Catch-up before Norway leg if running low |
+
+**No food boxes from Hemavan.** **Jäckvik ICA** is the shop for the trip until **Ritsem**. The two companions shop and bring the **Ritsem → Abisko** food.
 
 **vitagronabandet advice:** prefer buying locally; depots stress small businesses’ storage.
 
@@ -586,9 +586,9 @@ Useful as **storm refuge, emergency resupply, or transport options** if you need
 | Grövelsjön → Storlien | 9 | **NL** before Day 1 | **[§1 menu](./food-section1-2027.md)** · **~6.6 kg** on pulk (your food only) · Hamra **backup** | [pulk-weight](./pulk-weight-2027.md) **~29.9 kg** loaded |
 | → Gäddede | 14 | NL box + **Storlien** shop + companion leftovers | [§2](./food-section2-2027.md) · box **~7.7 kg** plus the shop | Heaviest early load |
 | → Hemavan | 11 | NL box at **Gäddede** + ICA **5 fresh meals** and extra breakfast and lunch | [§3](./food-section3-2027.md) · companion brings more only if two people need it | |
-| → Kvikkjokk | 12 | **Hemavan** ICA | Freeze-dried, breakfast, lunch to Abisko · carry only to Kvikkjokk · [plan](./food-hemavan-abisko-2027.md) | Parcels take the rest |
-| → Ritsem | 6–7 | Hemavan parcel at Kvikkjokk | Collect **26–27 Mar** | |
-| → Abisko | 7 | Hemavan parcel at Ritsem | Collect **3 Apr** | |
+| → Jäckvik | ~9 | **Hemavan** ICA | Freeze-dried, breakfast, lunch until **Jäckvik** · [plan](./food-hemavan-abisko-2027.md) | No parcels |
+| → Ritsem | ~11 | **ICA Jäckvik** ★ | Full shop **23 Mar** — carry through **Kvikkjokk** · **~14–16 kg** | Kvikkjokk is not a food stop |
+| → Abisko | 7 | Companions at **Ritsem** | They shop and bring it · **3 Apr** | Includes your food |
 | → Treriksröset | 6 | Day 66 Abisko ★ | **7–8 d** · **~9–12 kg** | DNT huts sell **no** food |
 
 **Trip total (buy on the way):** **~65–70 days** × **1.3–1.5 kg** ≈ **~85–105 kg** of groceries, bought in those chunks — never all at once. Restaurant nights (Hemavan, STF) shave a kilo or two.
@@ -607,5 +607,5 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days.
 - [ ] **DNT app** for hut payment / registration if required (not pantry)  
 - [ ] Confirm **ICA / STF winter opening** by phone for Feb–Mar stops — refresh [stf-openings-2027.md](./stf-openings-2027.md) (`python3 scripts/scrape_stf_openings.py`)  
 - [ ] Bottles filled with **alkylaatbenzine**; white-gas jet tested with silencer  
-- [ ] **1 L alkylate phones** — call **Berglunds 0954-300 21**, **Frostvikens 0672-100 86**, **STF Kvikkjokk 0971-210 22** (full list above)  
+- [x] **1 L alkylate phones** — not calling ahead. List is above if a shop is empty  
 - [x] Swedish cash for Pältsa; card usually OK at STF/ICA  

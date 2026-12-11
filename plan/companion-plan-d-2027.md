@@ -84,7 +84,7 @@ Huts have mattresses and duvets, and a kitchen. Hut shops are snacks and staples
 
 Each person packs the list below (translated sheet, checked lines). No tent and no stove. The summer bag, liner, and pad are the sleep kit; the liner also covers the hut bed.
 
-The sheet left these **unchecked**: house key, driver’s licence, debit card, phone, charging cable, e-reader, GPS. No pulk and no pack on the sheet.
+The sheet left these **unchecked**: house key, driver’s licence, debit card, phone, charging cable, e-reader, GPS. No pulk and no pack on the sheet. My inReach on this leg is the loaned **Mini 2**. The **GPSMAP 66i** stays home. Maps for me are the Suunto and the paper sheets.
 
 ### Documents
 
@@ -137,7 +137,7 @@ The sheet left these **unchecked**: house key, driver’s licence, debit card, p
 
 ### Food — each person
 
-Cook in the hut kitchens. This is their food. The Hemavan parcel at Ritsem is yours — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md).
+Cook in the hut kitchens. They shop before the Falcks bus and **bring the Ritsem → Abisko food**, theirs and yours. No parcel is waiting at the station — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md).
 
 - [ ] Muesli, 1 kg
 - [ ] Milk, 4 packs

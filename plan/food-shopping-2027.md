@@ -13,8 +13,9 @@ Menus: [§1](./food-section1-2027.md) · [§2](./food-section2-2027.md) · [§3]
 | **§1** Grövelsjön → Storlien | **NL**, on your pulk | 9 mornings · ~28 g coffee/morning |
 | **§2** Storlien → Gäddede | **NL box** to Storlien | 14 days · ~18 g/day |
 | **§3** Gäddede → Hemavan | **NL box** to Gäddede | 10 days · ~25 g/day |
-| **Hemavan → Kvikkjokk** | **ICA Hemavan**, on the pulk | ~13 days · ~19 g/day |
-| **Kvikkjokk → Abisko** | **ICA Hemavan**, posted to **STF Kvikkjokk** | ~14 days · ~18 g/day |
+| **Hemavan → Jäckvik** | **ICA Hemavan**, on the pulk | ~9 days · ~28 g/day |
+| **Jäckvik → Ritsem** | **ICA Jäckvik**, on the pulk | ~11 days · ~23 g/day |
+| **Ritsem → Abisko** | Companions bring it to **Ritsem** | ~7 days · ~35 g/day |
 | **Abisko → Treriksröset** | **Abisko** | 7–8 days · ~30 g/day |
 
 ---
@@ -81,12 +82,23 @@ The §3 box already has ~8 breakfasts, 10 days of bars and dried fruit, 5 freeze
 
 ### Hemavan — ICA Nära Fjällboden (12–13 Mar)
 
-One shop for Hemavan → Abisko. Post part to **STF Kvikkjokk** and the Ritsem → Abisko food to **STF Ritsem**. Carry only Hemavan → Kvikkjokk.
+Food for Hemavan → **Jäckvik** only. Nothing is posted.
 
-- **250 g** ground coffee on the pulk, **20+** tea bags, one dried-vegetable pouch (**48 g**) — Hemavan → Kvikkjokk
-- **250 g** ground coffee and one dried-vegetable pouch (**48 g**) in the **STF Kvikkjokk** parcel — collect **26–27 Mar**. Not on the pulk out of Hemavan
-- **Olivolja, 20 g per dinner** — on the pulk to Kvikkjokk, in the Kvikkjokk parcel, and in the Ritsem parcel
-- **Freeze-dried dinners, breakfast, and lunch** for the leg — meal counts not set yet
+- **250 g** ground coffee, **20+** tea bags, one dried-vegetable pouch (**48 g**)
+- **Olivolja, 20 g per dinner** on this carry
+- **Freeze-dried dinners, breakfast, and lunch** until Jäckvik (~9 days) — meal counts not set yet
+
+### Jäckvik — ICA Nära (23 Mar)
+
+The shop for the trip **until Ritsem**. Carry it through Kvikkjokk.
+
+- **250 g** ground coffee, **20+** tea bags, one dried-vegetable pouch (**48 g**)
+- **Olivolja, 20 g per dinner** on this carry
+- **Freeze-dried dinners, breakfast, and lunch** for ~11 days — meal counts not set yet
+
+### Ritsem (3 Apr)
+
+The two companions shop before the bus and bring the **Ritsem → Abisko** food, including yours. Coffee, tea, one vegetable pouch, and oil for that leg come with them. Meal counts not set yet.
 
 ### Abisko (day 65)
 

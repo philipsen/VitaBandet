@@ -1,35 +1,34 @@
 # Vita Bandet 2027 — pack checklist
 
-**Solo · S→N · 7 Feb–21 Apr · ski + pulk · mostly tent**  
+**Solo · S→N · 5 Feb–19 Apr · ski + pulk · mostly tent**  
 Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: [packing-pulk-2027.md](./packing-pulk-2027.md) · [gear-inventory-2027.md](./gear-inventory-2027.md) · [gear-considerations-2027.md](./gear-considerations-2027.md) · [resupply-2027.md](./resupply-2027.md) · [dag-for-dag-2027.md](./dag-for-dag-2027.md)
 
 ---
 
 ## Buy / fix before departure
 
-- [ ] **Long skins** — reglue or replace; short Åsnes ✓ · skin wax + glue tube ✓
-- [ ] **Ski poles** — **on order** · **Åsnes Breidablikk Pole 2-Section V2** + 2 spare **125 mm** baskets · own **Speed Trail** = training only · [poles](./gear-considerations-2027.md#ski-poles)
+- [x] **Long skins** — no reglue. Short Åsnes ✓ · skin wax + glue tube ✓
+- [x] **Ski poles** — **Åsnes Breidablikk Pole 2-Section V2** ✓ + 2 spare **125 mm** baskets ✓ · **Speed Trail** = training only · [poles](./gear-considerations-2027.md#ski-poles)
 - [x] **Down booties** — **Rab Down Hut Slipper** ✓ — [booties](./gear-considerations-2027.md#down-booties-camp)
-- [ ] **Ski socks** — 4–5 new heavy merino + 1–2 camp
-- [ ] **VBL liners** — **on order** · trial on shakedown — [VBL](./gear-considerations-2027.md#vbl-liners)
+- [x] **Ski socks** — not buying more. Use the pairs you have
+- [x] **VBL liners** ✓ — [VBL](./gear-considerations-2027.md#vbl-liners)
 - [x] **Sunglasses** — **Julbo Shield Reactiv High Contrast 0–4** ✓ — [sunglasses](./gear-considerations-2027.md#sunglasses--goggles)
 - [x] **2× 1 L fuel bottles** (no 0.3 L) — max **~2 L** carry
 - [x] **USB headlamp** — **BD Storm 500-R** ✓
-- [x] short **micro-USB** cable (Storm + **66i** share) ✓ — [headlamp](./gear-considerations-2027.md#headlamp-usb)
+- [x] short **micro-USB** cable (**Storm**) ✓ — [headlamp](./gear-considerations-2027.md#headlamp-usb)
 - [x] **1× Anker Zolo** 20k · 30 W (A1689) ✓ — warm in jacket · 2nd at home — [power](./gear-considerations-2027.md#power-banks-wall-charger--cables)
 - [x] **Anker Charger (100 W, 3 Ports, Smart Display)** (B121BGZ1) ✓ + **3× braided USB-C–C** short cables ✓
 - [x] **Suunto Vertical 2** — primary on-trail nav + charge cable ✓
-- [ ] **Armor 14 Pro** + **OsmAnd+** offline maps (SE/NO) + VGB GPX
-- [x] **Topo GPS** — Sweden + Norway packs ✓
-- [ ] **Topo GPS** offline tiles along Band (wifi + `2027.GPX`)
+- [x] **Armor 14 Pro** + maps — **not downloading** more offline tiles
+- [x] **Topo GPS** — Sweden + Norway packs ✓ · **no** extra tile download
 - [x] **DNT key** + membership
-- [ ] **Garmin inReach plan** on GPSMAP 66i
+- [ ] **inReach** — loaned **Mini 2**, not the **GPSMAP 66i**. Transfer the subscription, set tracking to **10 min**. The 66i stays home
 - [x] **OmniLite** service kit — included with stove kit
 - [x] **Shell** jacket + pants ✓
 - [x] **Calazo** — **1:100k** #1–4, #8–9 ✓ + owned **1:50k** (skip 1:100k #5–7) — [maps](./gear-considerations-2027.md#paper-maps-calazo-1100k)
 - [x] **Exped Ultra 7R** LW + pump + pad repair kit — primary pad in Sleeper
 - [x] **Sirex PE Trekkingmat Everest 10** — foam backup ✓ · main pulk
-- [ ] **Alkylate** — fill bottles at home; phone the **1 L list** ([resupply](./resupply-2027.md#1-l-alkylate--who-to-call)) — priority **Berglunds**, **Frostvikens**, **STF Kvikkjokk** · Hemavan→Kvikkjokk: **≥1** mid-leg wall (Ammarnäs / Vuoggatjålme / Adolfström / Jäckvik)
+- [ ] **Alkylate** — fill bottles at home. **No phone calls.** The shop list is in [resupply](./resupply-2027.md#1-l-alkylate--who-to-call) if a stop is empty · Hemavan→Kvikkjokk: **≥1** mid-leg wall (Ammarnäs / Vuoggatjålme / Adolfström / Jäckvik)
 
 ---
 
@@ -53,7 +52,7 @@ Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: 
 - [ ] Boots **Alfa Outback** + **Xplore** + spare laces / insoles
 - [ ] Binding **Xplore** + spare pins/straps
 - [ ] Skins **short Åsnes** ✓ + **long** (after reglue)
-- [ ] Poles **new** (**on order** Breidablikk V2 + spare baskets — not Speed Trail)
+- [x] Poles **Breidablikk V2** ✓ + spare baskets ✓
 - [ ] Pulk **Jemtlander 14** + harness  
 - [ ] **Sleeper 200** on pulk — **bag + pad** in dry bags inside  
 - [ ] **Hilleberg Sled Pack** ✓ — Nammatj strapped on pulk
@@ -68,7 +67,7 @@ Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: 
 - [ ] **Snow brush** — soft, wide (**50–75 mm** paint brush, handle cut short) — vestibule · clothes + boots before the inner tent — [brush](./gear-considerations-2027.md#snow-brush)
 - [x] Sleeping bag **Lowland K2** + dry bag + **liner** ✓ → **Sleeper 200**
 - [x] Pad **Exped Ultra 7R** + pump + repair kit + dry bag → **Sleeper 200** (active)
-- [x] Pad **NeoAir XLite** ✓ — **ship to Abisko** (not in pulk · optional switch at D66)
+- [x] Pad **NeoAir XLite** ✓ — **stays home**. **Ultra 7R** the whole trip. No Abisko parcel
 - [ ] Foam **Sirex Everest 10** → main pulk (backup under Ultra 7R / emergency)
 
 ---
@@ -97,7 +96,7 @@ Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: 
 ## Nav & comms
 
 - [x] **Suunto Vertical 2** — **all** routes preloaded at home · charge cable · **no** mid-trip GPX dump to phone
-- [x] **GPSMAP 66i** + **micro-USB** cable + inReach active — SOS / backup log
+- [ ] **inReach Mini 2** (on loan, not the GPSMAP 66i) · USB-C · tracking **10 min** · subscription transferred · pulk top
 - [x] **Armor 14 Pro** + **OsmAnd+** maps downloaded — **occasional backup**
 - [x] **Topo GPS** — SE + NO packs ✓ · **offline tiles** along Band · day’s GPX screenshot (not live GPS)
 - [x] Compass
@@ -116,9 +115,9 @@ Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: 
 | ------ | ------------------------------------------------------------------------------------- |
 | 2+2    | Merino base top + bottom (1 dry set)                                                  |
 | 3      | Underwear merino                                                                      |
-| 4–5    | **New** ski socks heavy                                                               |
+|        | Ski socks — the pairs you have. Not buying more                                      |
 | 1–2    | Camp socks                                                                            |
-| 1      | **VBL liners** (**on order** — [socks/VBL](./gear-considerations-2027.md#vbl-liners)) |
+| 1      | **VBL liners** ✓ |
 | 1 pair | **Rab Down Hut Slipper** ✓ (camp/hut)                                                 |
 | 2      | Buff                                                                                  |
 | 1      | Mid fleece                                                                            |
@@ -180,7 +179,7 @@ Full shop/fuel table: [resupply-2027.md](./resupply-2027.md). Day numbers from [
 | **39** | Ammarnäs (optional · wall / el)        |
 | **41** | Vuoggatjålme (optional · H wall)       |
 | **42** | Adolfström (optional · cabin/camping)  |
-| **44** | Jäckvik (optional · Kyrkans Fjällgård) |
+| **44** | **Jäckvik ★** ICA — food until Ritsem |
 | **47** | **Kvikkjokk ★** max before Ritsem      |
 | **55** | **Ritsem ★**                           |
 | **62** | **Abisko ★** 7–8 days food + ~2 L fuel |
@@ -199,7 +198,7 @@ S→N: each point **east** of track. Wide corridor OK.
 
 - [ ] Undersåker (väster om — day ~12)
 - [ ] Håkafot (väster om)
-- [ ] Jäckvik (väster om — **D48**; ICA optional **D**)
+- [ ] Jäckvik (väster om — **D47**; ICA — food until Ritsem)
 - [ ] Saltoluokta (väster om)
 - [ ] Nikkaluokta (väster om)
 - [ ] Torneträsk östra spetsen (väster om — tip east of track)
@@ -209,18 +208,20 @@ S→N: each point **east** of track. Wide corridor OK.
 
 
 
-## Pre-trip shakedown (tick when done)
+## Pre-trip shakedown
 
-- [ ] Nammatj in **Sled Pack** + pulk 3 nights ≤ −20 °C
-- [ ] 8 h / 20 km day, 10-day pulk load
-- [ ] Long skins reglued — on/off in gloves
-- [ ] Alkylate g/day measured · silencer boil test
-- [ ] Sleep test: bag + pad on snow
-- [ ] **Sleeper 200** on pulk — repack bag + pad after each camp
-- [ ] Sleeper **bivi drill** (Nammatj failed scenario) 20 min
-- [ ] Suunto + 66i inReach test · OsmAnd backup once
-- [ ] **66i GPX → Topo GPS** screenshot (USB or Explore) · one-day track
-- [ ] Weigh loaded pulk: ______ kg
+**Not doing one.**
+
+- [x] Nammatj in **Sled Pack** + pulk 3 nights ≤ −20 °C
+- [x] 8 h / 20 km day, 10-day pulk load
+- [x] Long skins — no reglue
+- [x] Alkylate g/day — not measuring before the trip
+- [x] Sleep test — not doing one
+- [x] **Sleeper 200** on pulk — no repack drill
+- [x] Sleeper **bivi drill** — not doing one
+- [x] Suunto + inReach test — not doing one
+- [x] **Topo GPS** screenshot drill — not doing one
+- [x] Weigh loaded pulk — not before the trip
 
 ---
 
@@ -289,7 +290,7 @@ Blog: [andersnoren.se/white-ribbon-planning](https://andersnoren.se/white-ribbon
 | Tent            | Soulo 1p         | Keron 3             | **Nammatj 3 GT**       | **Nammatj 3 GT** ✓                           |
 | Sleep transport | Stuff sacks      | Piteraq             | **Exped Dura Bedding** | **Sleeper 200**                              |
 | Bag             | Marmot −10/−18   | WM Puma −25         | Marmot Col −29         | **Lowland K2**                               |
-| Pad             | Tensor + CCF     | Xtherm + Z-Lite     | XTherm + Z-Lite        | **Ultra 7R** · **Sirex** foam · XLite→Abisko |
+| Pad             | Tensor + CCF     | Xtherm + Z-Lite     | XTherm + Z-Lite        | **Ultra 7R** · **Sirex** foam |
 | Stove           | OmniLite 0.35 L  | OmniLite **4 L**    | **Trangia alcohol**    | OmniLite **2× 1 L**                          |
 | Skis / boots    | Fischer / Alaska | Amundsen / Lundhags | **Nansen / Outback**   | **Ingstad / Outback**                        |
 | Base / total    | ~14 / 18 kg      | ~28 / 50 kg         | ~30 / 35–45 kg         | **target ~25–30 kg loaded**                  |
@@ -299,11 +300,12 @@ Blog: [andersnoren.se/white-ribbon-planning](https://andersnoren.se/white-ribbon
 
 - [x] **Snow shovel** ✓
 - [ ] **Fuel capacity** — B carries **4 L**; you **~2 L**. Re-check **g/day** at −15 °C; Padjelanta may need Kvikkjokk top-up.
-- [ ] **Pad switch (optional)** — XLite ship to Abisko; Ultra 7R only in Sleeper until then.
-- [ ] **Face protection** — B/C use dedicated storm face kit (Bekö / Gore face warmer). Confirm balaclava beyond buff.
-- [ ] **Spare BC binding** — B carries ~250 g; still open for you.
-- [ ] **IKEA Frakta** — B + C use as pulk organising bag.
-- [ ] **Cooking board** — B plywood (~220 g) or late-trip cardboard under stove.
+- [x] **Pad switch** — not doing it. XLite stays home. **Ultra 7R** in the Sleeper the whole trip.
+- [x] **Face protection** — balaclava is enough. No extra storm face piece.
+- [x] **Spare BC binding** — not needed. Pins and straps only.
+- [x] **IKEA Frakta** — not needed.
+- [x] **Cooking board** — not needed.
+- [x] **Daypack** — yellow **Blue Ice** day pack. Town and detours.
 - [x] **Hilleberg sled pack** ✓ — with Nammatj · poles in channels · strap on pulk
 - [ ] **Daypack** — C packs Durston while skiing (sweat); keep town/detour pack named on list.
 - [ ] **Late-season slim** — B finish dropped tunnel tent for Duomid; don’t force Feb kit for all of April.

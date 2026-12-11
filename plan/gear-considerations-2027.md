@@ -160,7 +160,7 @@ With pulk, often **+5 cm** vs free-ski.
 | **Role** | Sleep transport on pulk · emergency **bivi shell** if Nammatj fails |
 | **Material** | ~1000 mm WC — **dry bags inside** still required |
 
-**Packing:** bag + **Ultra 7R** in dry bags in Sleeper only. **XLite** stays **off the pulk** — ship ahead to Abisko for optional late-leg switch.
+**Packing:** bag + **Ultra 7R** in dry bags in Sleeper only. **XLite** stays home. No Abisko parcel.
 
 **If Nammatj fails:** pad + bag in Sleeper, zip up — **no stove inside** (CO); practice once on shakedown. **Nallo 3GT** stays at home as spare.
 
@@ -184,51 +184,35 @@ Solid for solo melt + one-pot meals with OmniLite + silencer in vestibule.
 
 | Device | Role |
 |--------|------|
-| **GPSMAP 66i** (owned) | inReach · SOS · **track only** — **pulk top** · consider **→ Mini 2** |
-| **inReach Mini 2** | **Consider buy** — lighter · less Wh · same SOS/track job — see [66i → Mini 2](#inreach--66i-vs-mini-2--consider-replace) |
+| **inReach Mini 2** (on loan) | The inReach unit · SOS · **track 10 min** — **pulk top** · see [Mini 2](#inreach--loaned-mini-2) |
+| **GPSMAP 66i** (owned) | Not the inReach. Stays home. Subscription moves to the Mini 2 |
 | **Phone** | **Ulefone Power Armor 14 Pro** · OsmAnd+ backup · GPX · occasional camp nav |
 | **Suunto Vertical 2** | ✓ — **Primary on-trail nav** · offline route · GPS while skiing · **no offline GPX to phone** |
 | **1× 20k power bank** | Primary recharge — **always warm on body** · full at every ★ |
 | **USB headlamp** | ✓ **BD Storm 500-R** — see [headlamp](#headlamp-usb) |
 
-### inReach — 66i vs Mini 2 (consider replace)
+### inReach — loaned Mini 2
 
-**Use on Bandet:** **Track only** (LiveTrack / send interval) + **SOS** · **not** primary GPS · Suunto does maps. Messaging optional/rare.
+**Decided:** the inReach is a **loaned Mini 2**. The owned **GPSMAP 66i** is not the inReach unit and stays home. Do not buy a Mini 3.
 
-**Status:** Own **GPSMAP 66i** · **consider replacing with Mini 2** for power + weight. **Mini 3** ≈ same battery class as Mini 2 — not worth the upgrade for track-only.
+**Use on Bandet:** **Track only** (a point every **10 min**) + **SOS**. It is not the map. The Suunto does that. Messages are rare.
 
-| | **Mini 2** | **Mini 3** | **66i** (owned) |
-|--|------------|------------|-----------------|
-| Cell | **1250 mAh** (~4.6 Wh) | **1800 mAh** (~6.7 Wh) | **3100 mAh** (~11.5 Wh) |
-| **10 min** track (claim) | **~14 d** (336 h) | **~14.5 d** (350 h) | **~1.5 d** (35 h)* |
-| **30 min** track (claim) | **~30 d** (720 h) | **~30 d**** | **~8 d** (200 h expedition) |
-| Est. Wh/day (track-only · 30 min) | **~0.1–0.25** | **~0.15–0.3** | **~0.5–0.9** |
-| Zolo top-up (≤7–8 d legs) | Often **★ only** | Same | Every **4–6** nights |
-| Weight | **~100 g** | **~122 g** | **~241 g** |
-| Port | USB-C | USB-C | **micro-USB** |
-| Bandet fit | **Best** if buying | Skip vs Mini 2 | **Keep OK** — hungrier · heavier |
+The 66i at a 10-minute send is only about a day and a half, and it charges on micro-USB. The Mini 2 is claimed at about **14 days** on the same interval, USB-C, about **100 g**. One subscription, moved onto the Mini 2 before February.
 
-\*Without expedition · \*\*retailer claim; Garmin Mini 3 table leads with 10 min @ 350 h.
-
-**Settings (any unit):** send **30 min** · activity **standard** / not high-detail · BT **off** unless messaging · **66i:** **Expedition** · screen off · don’t open maps.
-
-**If keep 66i:** usable on current [power plan](./power-plan-2027.md) — accept mid-leg micro-USB charges.  
-**If buy Mini 2:** drop ~**140 g** · cut sat Wh ~**2–4×** · USB-C · leave 66i at home (one inReach subscription).  
-**Skip Mini 3** for this trip — colour screen, no meaningful endurance win for track-only.
+**Settings on the Mini 2:** send **10 min** · detail **standard** · Bluetooth **off** except to sync or send a message (~0.3–0.4 Wh/day). Charge at every ★. A bank top-up only if the next wall is **>10 days**.
 
 ### Sat device — carry rule
 
-**66i lives on the pulk** — bag **top**, not under food. SOS is one unzip. Do **not** bury it.
+**Mini 2 lives on the pulk** — bag **top**, not under food. SOS is one unzip. Do **not** bury it.
 
 | Rule | Why |
 |------|-----|
 | **Pulk bag top** | Reachable without dumping the load |
 | **inReach plan active** before Feb | Satellite tracking + SOS |
 | **One subscription** | Single active inReach unit |
-| **66i:** expedition · **micro-USB** | Claimed **~200 h** / **30 min** |
-| **Mini 2:** track **30 min** · USB-C | Claimed **~30 d** / **30 min** |
+| **Mini 2:** track **10 min** · USB-C | Claimed **~14 d** / **10 min** · on loan, not the GPSMAP 66i |
 
-Confirm **inReach plan** before departure. Shakedown: ski one day with 66i in the **pulk top** — time how long to reach SOS.
+Confirm **inReach plan** before departure. Shakedown: ski one day with the Mini 2 in the **pulk top** — time how long to reach SOS.
 
 ### Suunto Vertical 2 — no offline track dump
 
@@ -240,7 +224,7 @@ Charge cable is **power only**. The watch does **not** appear as a USB disk. GPX
 | **Activity → phone GPX** | **No** | Export from app or suunto.com after sync |
 | **Watch log** | Stays on the watch until a later sync | Archive optional — not operational |
 
-**Bandet rule:** load **all forward routes at home** (section or day legs, thinned). Do **not** plan to push a new GPX mid-leg. OsmAnd already has [`tracks/2027.GPX`](../tracks/2027.GPX) on its own — that is the phone copy. **66i** is the off-watch GPX for camp (Instagram).
+**Bandet rule:** load **all forward routes at home** (section or day legs, thinned). Do **not** plan to push a new GPX mid-leg. OsmAnd already has [`tracks/2027.GPX`](../tracks/2027.GPX) on its own — that is the phone copy. The **Mini 2** track (a point every **10 min**) is the off-watch line for camp (Instagram).
 
 ### Instagram — day’s track in Topo GPS
 
@@ -250,16 +234,16 @@ Charge cable is **power only**. The watch does **not** appear as a USB disk. GPX
 
 | When | File | Notes |
 |------|------|-------|
-| **Tent / no wifi** | **66i** saved track | Expedition log is **sparse** but a day’s ski still reads as a line on 1:50k. Wake 66i (expedition kills BT). |
-| **★ / hut wifi** | **Suunto** export | Denser, prettier — use this when you have internet |
+| **Tent / no wifi** | **Mini 2** track | Points every **10 min**. Turn Bluetooth on, sync in **Garmin Explore**, share the GPX to Topo GPS, then Bluetooth off. |
+| **★ / hut wifi** | **Suunto** export | Denser — use this when you have internet |
 
-**66i → Armor (test on shakedown — pick one that works):**
+**Mini 2 → Armor (test on shakedown):**
 
-1. **USB** — C→micro into Armor as **OTG host** · copy `Garmin/GPX/` · open in Topo GPS. Many Androids fail Garmin MTP — prove it at home.  
-2. **Garmin Explore** — leave expedition · BT sync · share track as GPX · Topo GPS.  
+1. **Garmin Explore** — BT sync · share the day's track as GPX · Topo GPS.  
+2. **USB-C** — if Bluetooth fails, copy the track over the cable.  
 3. **Fail** — save the screenshot at the next ★ from Suunto or MapShare; gallery holds the rest.
 
-**Each morning:** start a **new 66i track** (or save/reset the old one) so the GPX is **one day**, not the whole Band.
+**Each evening:** sync so the GPX is **one day**, not the whole Band.
 
 **Camp (~10 min, airplane, GPS off):** import GPX → zoom the day → screenshot → **gallery**. Write the caption in **Notes**. **Post IG when you have signal** (Storlien, villages, huts). Tent weeks = queue in the camera roll.
 
@@ -292,7 +276,7 @@ Source of truth is still **screenshot + Notes**, not the IG draft.
 | **Calazo 1:100k** ★ | **Owned** — skip #5–7 (1:50k) · whiteout / battery death |
 | **Gaia / Avenza** | Skip as primary for full route |
 
-**Hierarchy:** **Suunto** (skiing · primary map) → **OsmAnd** (occasional backup · camp) → **66i or Mini 2** (inReach track · SOS) → **Calazo + compass**.
+**Hierarchy:** **Suunto** (skiing · primary map) → **OsmAnd** (occasional backup · camp) → **Mini 2** (inReach track **10 min** · SOS) → **Calazo + compass**.
 
 ### Paper maps — Calazo 1:100k + owned 1:50k
 
@@ -332,7 +316,7 @@ Source of truth is still **screenshot + Notes**, not the IG draft.
 | **Anker 100 W · 3 ports · Smart Display** | 1 ✓ | Resupply — bank + phone overnight |
 | USB-C cables (braided) | **3** ✓ | Armor · bank · Fairbuds / CO / Kindle |
 | **USB headlamp** | **1** | ✓ **Storm 500-R** — see [headlamp](#headlamp-usb) |
-| **micro-USB cable** | **1** ✓ | **66i** + Storm share |
+| **micro-USB cable** | **1** ✓ | **Storm** |
 
 Charge at every **★** resupply; sleep with phone + one bank in bag foot on cold tent nights. **Daily plan:** [power-plan-2027.md](./power-plan-2027.md).
 
@@ -342,7 +326,7 @@ Charge at every **★** resupply; sleep with phone + one bank in bag foot on col
 
 **Status:** **Owned** — **1× Anker Zolo 20k · 30 W** (A1689) on trail ✓ · **2nd Zolo at home** · **Anker 100 W · 3 Ports · Smart Display** (B121BGZ1) ✓ · **3× USB-C cables** ✓ · short **micro-USB** ✓ · **Armor 14 Pro** ✓ · **Storm 500-R** ✓. **Still need:** inReach plan. **No Fairphone for 2027.**
 
-**Job:** Keep **GPSMAP 66i**, **Armor 14 Pro**, and **USB headlamp** alive between shops (**~8–10 days** typical; Padjelanta longer).
+**Job:** Keep the **Mini 2**, **Armor 14 Pro**, and **USB headlamp** alive between shops (**~8–10 days** typical; Padjelanta longer). The Mini 2 sends every **10 min**.
 
 **Ops (Wh/day, charge calendar, long legs):** [power-plan-2027.md](./power-plan-2027.md) · weights: [gear-inventory-2027.md](./gear-inventory-2027.md).
 
@@ -351,7 +335,7 @@ Charge at every **★** resupply; sleep with phone + one bank in bag foot on col
 | **Zolo 20k** | A1689 · **353 g** · **~72 Wh** · 30 W PD | Warm in jacket · recall SN checked · [anker.com/rc2506](https://www.anker.com/rc2506) |
 | **Wall charger** | B121BGZ1 · **100 W** · 3 ports + display | Resupply / hut only · 1.5 m C–C in box |
 | **USB-C cables** | Braided **30–60 cm** ×3 | Armor · phone · bank · optional spare in repair pouch |
-| **micro-USB** | Short C→micro | **66i** + Storm share ✓ |
+| **micro-USB** | Short C→micro | **Storm** ✓ · Mini 2 is USB-C |
 
 **On trip:** bank warm on body · ★ shops refill bank overnight · legs **>7 days** need mid-leg hut/★ ([power plan](./power-plan-2027.md) — **Ammarnäs D39** on Hemavan→Kvikkjokk).
 
@@ -390,7 +374,7 @@ Indicative — check retailer before buying; sales move fast.
 
 *Low = manufacturer ANSI lowest white mode (room-temp). Cold cuts real burn time.*
 
-**Cable note:** Storm + **66i** share **1× short micro-USB** (or C→micro) ✓ — not in the C–C kit.
+**Cable note:** Storm uses **1× short micro-USB** (or C→micro) ✓ — not in the C–C kit. The Mini 2 uses USB-C.
 
 **Skip:** proprietary dock-only lamps (hard to charge in hut).
 
@@ -398,7 +382,7 @@ Indicative — check retailer before buying; sales move fast.
 
 | Task | Light |
 |------|-------|
-| Skiing / track | **66i** screen or no light |
+| Skiing / track | No lamp · Suunto on the wrist |
 | Tent pitch, stove, melt | **Headlamp** medium |
 | Inside tent / hut | **Red** or lowest white |
 | Recharge | From warm power bank (correct cable); full top-up at **★** resupply |
@@ -496,13 +480,11 @@ Stuff sack stays at home for travel; **Sled Pack is the trail bag**.
 
 | Phase | Days | Pad in Sleeper |
 |-------|------|----------------|
-| **Start → Abisko** | 1–62 | **Exped Ultra 7R** |
-| **Late (optional)** | 63–70 | **NeoAir XLite** — pick up at Abisko; saves ~450 g if April mild |
-| **No switch** | 1–70 | **Ultra 7R** — safest |
+| **Whole trip** | 1–74 | **Exped Ultra 7R** |
 
-**Logistics:** **XLite not in pulk** — ship to **STF Abisko** ahead of day 62 (same depot route as resupply boxes — “utkörning till företag” via Fjällboden). At Abisko: repack Sleeper with XLite if switching; ship **Ultra 7R** home via post/Bussgods or keep as backup.
+**XLite** stays home. No parcel to Abisko, and no swap.
 
-**Shakedown:** Ultra 7R + bag at **−15 °C** on snow; test XLite once for April decision.
+**Shakedown:** Ultra 7R + bag at **−15 °C** on snow.
 
 ### Foam mat backup — Sirex Everest 10
 
@@ -518,7 +500,7 @@ Stuff sack stays at home for travel; **Sled Pack is the trail bag**.
 |---------------------|----------------|
 | One air pad for **62 days** — single point of failure | Foam in main pulk — sleepable floor even if air pad fails |
 | Repair kit + duct tape = hope in −25 °C | Foam **cannot puncture** — fold under hips or use alone in hut |
-| Ship **XLite** to Abisko only helps **after D62** | Foam with you from **day 1** covers Feb–Mar when cold is worst |
+| A second air pad at home does not help a puncture in February | Foam with you from **day 1** covers the cold months |
 
 #### Chosen
 
@@ -546,9 +528,9 @@ Stuff sack stays at home for travel; **Sled Pack is the trail bag**.
 
 | Item | Where | When |
 |------|-------|------|
-| **Ultra 7R** | Dry bag → **Sleeper** | D1–62 (or full trip) |
-| **Sirex Everest 10** | Flat **main pulk bottom** or roll in main bag | **Day 1 → end** — not Abisko depot |
-| **XLite** | Ship to **Abisko** | Optional D62+ switch only |
+| **Ultra 7R** | Dry bag → **Sleeper** | Whole trip |
+| **Sirex Everest 10** | Flat **main pulk bottom** or roll in main bag | **Day 1 → end** |
+| **XLite** | Stays home | Not on the trip |
 
 **Shakedown:** bag + Ultra 7R + Sirex under hips at **−15 °C**; then air pad deflated — confirm sleep + pack size.
 
@@ -592,7 +574,7 @@ Explorer 2.0 Reactiv **2–4** was the earlier pick — Shield **0–4** is wide
 
 ### Goggles (still needed)
 
-Sunglasses do **not** replace goggles. Spindrift, storm, and hard wind need a **ski goggle** (cat 2–3, or photochromic). Confirm you already own a winter pair; if not, buy a simple alpine goggle — not a second glacier glass.
+Sunglasses do **not** replace goggles. Spindrift, storm, and hard wind need a **ski goggle**. Winter goggles are **owned**.
 
 **Shakedown:** one bright snow day + one grey/whiteout day. Confirm 0–4 clears enough in trees and still goes cat 4 on open snow.
 
@@ -600,7 +582,7 @@ Sunglasses do **not** replace goggles. Spindrift, storm, and hard wind need a **
 
 ## Socks & VBL
 
-**Buy 4–5 new heavy merino ski socks** (over-calf, medium–heavy) + **1–2 camp** pairs. **VBL socks on order** — fit-test in **Outback** before Feb with and without.
+**Ski socks and camp socks:** not buying more. Use the pairs you have. **VBL liners** are owned.
 
 ### Ski socks
 
@@ -709,7 +691,7 @@ Without VBL: rotate **wet ski sock** to outside jacket or bag foot to thaw; **ne
 3. If testing purchased VBL: **8 h day, −10…−20 °C**, full sock stack — any heel/toe hot spots?  
 4. Confirm **Outback volume** — VBL adds ~1 mm; too tight = cold toes.
 
-**Verdict:** **VBL socks on order** (**1 pair**). Default still **4–5 merino + booties + aggressive boot drying**; use VBL on cold tent legs if the shakedown stack works. Same pair every ski day, washed feet nightly. If it blisters or feet run hot, leave it in the pulk.
+**Verdict:** **VBL liners owned** (**1 pair**). Same pair every ski day. If they blister or feet run hot, leave them in the pulk.
 
 ---
 

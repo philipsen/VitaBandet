@@ -2,7 +2,7 @@
 
 **Trip:** solo · S→N · Feb–Apr · ski + **pulk** · ~65 days · mostly **tent**
 
-**Core kit:** Hilleberg **Nammatj 3 GT** ✓ + **Sled Pack** ✓ · Åsnes **Ingstad** · Alfa **Outback** + **Xplore** · **Lowland K2** ✓ · **Exped Ultra 7R** ✓ · **NeoAir XLite** ✓ · **OmniLite Ti** + silencer · **2× 1 L** fuel · **Jemtlander 14** + **Sleeper 200** · **TOAKS 1600 ml** ✓ · **GPSMAP 66i** · **OsmAnd+**
+**Core kit:** Hilleberg **Nammatj 3 GT** ✓ + **Sled Pack** ✓ · Åsnes **Ingstad** · Alfa **Outback** + **Xplore** · **Lowland K2** ✓ · **Exped Ultra 7R** ✓ · **NeoAir XLite** ✓ · **OmniLite Ti** + silencer · **2× 1 L** fuel · **Jemtlander 14** + **Sleeper 200** · **TOAKS 1600 ml** ✓ · **inReach Mini 2** (on loan, not the GPSMAP 66i) · **OsmAnd+**
 
 Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). **D1 pulk grams:** [pulk-weight-2027.md](./pulk-weight-2027.md). **§1 food:** [food-section1-2027.md](./food-section1-2027.md). **Comparisons:** [gear-considerations-2027.md](./gear-considerations-2027.md). **Packing:** [packing-pulk-2027.md](./packing-pulk-2027.md). **Print list:** [pack-checklist-2027.md](./pack-checklist-2027.md).
 
@@ -18,9 +18,9 @@ Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](
 | Pulk | **Jemtlander 14** + **Sleeper 200** + **Sled Pack** ✓ | Sleep kit + tent on sled — [packing](./packing-pulk-2027.md) |
 | Tent | **Nammatj 3 GT** ✓ | [tent](./gear-considerations-2027.md#tent--nammatj-3-gt) · Nallo 3GT spare |
 | Bag | **Lowland K2** ✓ | −35 °C comfort · ~2 kg |
-| Pad | **Ultra 7R** D1–62 · **XLite** optional D63+ (ship to Abisko) · **Sirex Everest 10** foam backup ✓ | [pad plan](./gear-considerations-2027.md#sleeping-pad--xlite--exped) |
+| Pad | **Ultra 7R** the whole trip · **XLite** stays home · **Sirex Everest 10** foam backup ✓ | [pad plan](./gear-considerations-2027.md#sleeping-pad--xlite--exped) |
 | Stove / pot | **OmniLite** + silencer · **TOAKS 1600 ml** ✓ | **2 L** max alkylate · [cooking](./gear-considerations-2027.md#cooking--toaks-ti-1600-ml) |
-| Nav / comms | **Suunto V2** · **66i** · **OsmAnd+** · **Topo GPS** SE+NO ✓ · **Calazo 1:100k** | [comms](./gear-considerations-2027.md#navigation-comms--power) · [power plan](./power-plan-2027.md) |
+| Nav / comms | **Suunto V2** · **Mini 2** (on loan, not the GPSMAP 66i, **10 min**) · **OsmAnd+** · **Topo GPS** SE+NO ✓ · **Calazo 1:100k** | [comms](./gear-considerations-2027.md#navigation-comms--power) · [power plan](./power-plan-2027.md) |
 | Food | Buy on trail ~**8–10 days** | §1 from **NL**: [food-section1-2027.md](./food-section1-2027.md) · **~6.6 kg** · [shopping](./food-shopping-2027.md) · [pulk-weight](./pulk-weight-2027.md) |
 
 **Columns in master list below:** **Own** · **Need** · **Test**
@@ -79,8 +79,8 @@ Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](
 |------|--------------|-----|------------|-----|------|-------|
 | Sleeping bag | **Lowland K2** Expedition | 1 | ~1995 | ✓ | | −35 °C comfort · 1250 g 95% down |
 | Liner bag | silk / synth | 1 | | ✓ | | Huts |
-| Sleeping pad | **Exped Ultra 7R** LW | 1 | ~855 | ✓ | | D1–62 in Sleeper · pump + repair kit |
-| Sleeping pad | **NeoAir XLite** | 1 | ~400 | ✓ | | Ship to Abisko · optional switch D62+ |
+| Sleeping pad | **Exped Ultra 7R** LW | 1 | ~855 | ✓ | | Whole trip, in the Sleeper · pump + repair kit |
+| Sleeping pad | **NeoAir XLite** | 1 | ~400 | ✓ | | Stays home. No Abisko parcel |
 | Foam backup | **Sirex PE Trekkingmat Everest 10** | 1 | ~275 | ✓ | | Main pulk · [foam](./gear-considerations-2027.md#foam-mat-backup--sirex-everest-10) |
 
 ### Clothing
@@ -89,14 +89,15 @@ Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](
 |------|------|------|-----|------|-------|
 | Merino base top / bottom | 1+1 | 1+1 | ✓ | | Dry set on the pulk |
 | Underwear merino | 1 | 2 | ✓ | | |
-| Mid fleece | — | 1 | | ? | |
+| Mid fleece | — | 1 | ✓ | | Owned |
 | Insulation jacket | — | 1 | ✓ | | **Rab down jacket** · breaks + camp |
 | Shell jacket + pants | 1+1 | — | ✓ | | |
-| Softshell / touring pants | — | 1 | | ? | |
+| Softshell / touring pants | — | 1 | ✓ | | Owned |
 | Mittens **Hesta** | 1 set | 1 set | ✓ | | Spare set on the pulk |
 | Hat / balaclava / buff | 1+1 | 1+1 | ✓ | | |
-| Ski socks (heavy merino) | 1 | 3–4 | | **Buy** | [socks](./gear-considerations-2027.md#socks--vbl) |
-| Camp socks | — | 1–2 | | **Buy** | |
+| Daypack | — | 1 | ✓ | | Yellow **Blue Ice**. Town and detours |
+| Ski socks (heavy merino) | 1 | 3–4 | ✓ | | Not buying more |
+| Camp socks | — | 1–2 | ✓ | | Not buying more |
 | Down booties | — | 1 pair | ✓ | | **Rab Down Hut Slipper** · ~198 g catalog · [booties](./gear-considerations-2027.md#down-booties-camp) |
 | VBL liners | 1 | — | ✓ | | in the boot · [VBL](./gear-considerations-2027.md#vbl-liners) |
 
@@ -119,7 +120,7 @@ Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](
 
 | Item | Model / spec | Qty | Unit (g) | Total (g) | Own | Need | Notes |
 |------|--------------|-----|----------|-----------|-----|------|-------|
-| GPS + inReach | **GPSMAP 66i** | 1 | **241** | **241** | ✓ | **? Mini 2** | Track-only · **micro-USB** · **pulk top** · consider **Mini 2** (−140 g) · [compare](./gear-considerations-2027.md#inreach--66i-vs-mini-2--consider-replace) |
+| inReach | **Mini 2** (on loan) | 1 | **100** | **100** | | **Transfer subscription** | The inReach unit. Send **10 min**. **GPSMAP 66i** stays home |
 | Watch / nav | **Suunto Vertical 2** | 1 | **87** | **87** | ✓ | | Steel **87** · Ti **74** · primary on-trail nav · weigh yours |
 | Suunto charge cable | USB-C magnetic | 1 | **~25** | **~25** | | **w/ watch** | In box · pulk/resupply |
 | Phone | **Ulefone Power Armor 14 Pro** | 1 | **358** | **358** | ✓ | | OsmAnd backup · **Topo GPS** SE+NO ✓ · 10k mAh (~37 Wh) · **18 W** · ★/hut charge · [power](./power-plan-2027.md) |
@@ -127,12 +128,12 @@ Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](
 | Wall charger | **Anker 100 W · Smart Display** (B121BGZ1) | 1 | **212** | **212** | ✓ | | Resupply only · [Amazon.nl](https://www.amazon.nl/dp/B0FG745LNB) |
 | Wall cable (in box) | USB-C **1.5 m** | 1 | **~35** | **~35** | ✓ | | With wall charger |
 | USB-C cables | braided **30–60 cm** | 3 | **~15** | **~45** | ✓ | | Armor · bank / wall · Fairbuds |
-| micro-USB cable | short **C→micro** | 1 | **~10** | **~10** | ✓ | | **66i** + **Storm 500-R** |
+| micro-USB cable | short **C→micro** | 1 | **~10** | **~10** | ✓ | | **Storm 500-R** |
 | USB-C cable spare | braided **30–60 cm** | 1 | **~15** | **~15** | | ? | Repair / nav pouch — optional |
 | Headlamp | **BD Storm 500-R** (micro-USB) | 1 | **120** | **120** | ✓ | | 500 lm · 2400 mAh · IP67 · [BD](https://eu.blackdiamondequipment.com/products/storm-500-r-rechargeable-headlamp) |
 | Compass | baseplate (e.g. Silva Ranger) | 1 | **33** | **33** | ✓ | | Weigh yours on shakedown |
 | Paper maps | **Calazo 1:100k** + **1:50k** | mix | **~400** | **~400** | ✓ | | Skip 1:100k #5–7 · [maps](./gear-considerations-2027.md#paper-maps-calazo-1100k) |
-| **Nav / comms subtotal** | | | | **~1 924** | | | Confirm **66i** + compass on shakedown |
+| **Nav / comms subtotal** | | | | **~1 783** | | | Confirm **Mini 2** + compass on shakedown |
 
 **Weights checked 17 Jul 2026** — manufacturer / retailer specs unless noted **~**.
 
@@ -140,8 +141,8 @@ Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](
 |-------|--------|-----|
 | **On body (ski day)** | Suunto **87** + Armor **358** + Zolo **353** + Storm **120** + compass **33** | **~951** |
 | **On body (minimal)** | Suunto + Zolo (phone off · no headlamp · no compass) | **~440** |
-| **Pulk / resupply** | **66i 241** + wall **212** + box cable **35** + C–C **45** + micro **10** + spare **15** + Suunto cable **25** + maps **390** | **~973** |
-| **Full nav/comms kit** | All rows above | **~1 924** |
+| **Pulk / resupply** | **Mini 2 100** + wall **212** + box cable **35** + C–C **45** + micro **10** + spare **15** + Suunto cable **25** + maps **390** | **~832** |
+| **Full nav/comms kit** | All rows above | **~1 783** |
 
 ### Safety & repair
 
@@ -173,15 +174,14 @@ Use for shakedowns, weight audit, and packing. **Buy list:** [buy-list-2027.md](
 |------|-------|
 | **Lowland K2** | Dry bag → Sleeper |
 | **Ultra 7R** | Dry bag → Sleeper |
-| **XLite** | **Not in pulk** — ship to Abisko (D62); optional switch into Sleeper |
+| **XLite** | Stays home |
 | **Sirex Everest 10** | Flat main pulk bottom or roll in main bag |
 
 ### Pad schedule
 
 | Days | Pad in Sleeper |
 |------|----------------|
-| **1–62** | **Exped Ultra 7R** |
-| **63–70** (optional) | **NeoAir XLite** — pick up at Abisko; swap into Sleeper |
+| **1–74** | **Exped Ultra 7R** |
 
 ### Fuel carry by leg
 
@@ -211,7 +211,7 @@ Measure **g/day** on shakedown at **−15 °C**.
 | Food §1 on pulk | **6.6 kg** | |
 | Fuel 3 L + bottles | **~2.8 kg** | |
 | Tent (Nammatj 3 GT + pack) | 4.3 kg | |
-| Sleep (bag + Ultra 7R in Sleeper) | 2.85 kg spec | XLite **not in pulk** |
+| Sleep (bag + Ultra 7R in Sleeper) | 2.85 kg spec | XLite stays home |
 | Clothing spare + toiletries + first aid + misc | ~est in pulk-weight | |
 | **Cargo + rig D1** | **~29.9 kg** | |
 | On body | electronics **0.95 kg** + lunch 0.35 kg | |
@@ -225,7 +225,7 @@ Measure **g/day** on shakedown at **−15 °C**.
 | 1 | 3 nights **Nammatj 3 GT** in **Sled Pack** sub −20 °C, pulk in vestibule | |
 | 2 | **J14 + Sleeper + Sled Pack** — 8 h, 18–22 km, 10-day load | |
 | 3 | **Skins** — short ✓ + long after reglue; fishscale; pulk on hill | |
-| 4 | **Suunto** ski day + **66i** inReach; **OsmAnd** backup test | |
+| 4 | **Suunto** ski day + **Mini 2** inReach at **10 min**; **OsmAnd** backup test | |
 | 5 | **OmniLite** + silencer on alkylate at −20 °C — **g/day** | |
 | 6 | Sleep: **Lowland K2 + Ultra 7R** at −15 °C | |
 | 7 | **New poles** — loaded pulk, baskets drill | |
@@ -258,10 +258,10 @@ Maps your usual Dutch winter kit to Bandet choices. Primary list is **Master inv
 | Schoenen | **Alfa Outback + Xplore** ✓ |
 | Vellen | Short **Åsnes** ✓ + long — **reglue** |
 | Stokken | Own **Speed Trail** (bent) · Breidablikk V2 + baskets ✓ — [poles](./gear-considerations-2027.md#ski-poles) |
-| GPS + kaarten | **GPSMAP 66i** ✓ · **OsmAnd+** · **Topo GPS** SE+NO ✓ · **Calazo** 1:100k + 1:50k ✓ |
+| GPS + kaarten | **inReach Mini 2** (on loan, **10 min**) · **GPSMAP 66i** stays home · **OsmAnd+** · **Topo GPS** SE+NO ✓ · **Calazo** 1:100k + 1:50k ✓ |
 | Telefoon | **Armor 14 Pro** + offline maps |
 | Tent | **Nammatj 3 GT** ✓ · Nallo 3GT spare ✓ |
-| Slaapmat | **Ultra 7R** ✓ in pulk · **Sirex** ✓ · **XLite** ✓ ship to Abisko |
+| Slaapmat | **Ultra 7R** ✓ in pulk · **Sirex** ✓ · **XLite** stays home |
 | Winterslaapzak | **Lowland K2** ✓ |
 | Brander + benzine | **OmniLite** ✓ · **2× 1 L alkylate** |
 | Pan | **TOAKS Ti 1600 ml** ✓ |
@@ -269,7 +269,7 @@ Maps your usual Dutch winter kit to Bandet choices. Primary list is **Master inv
 | Base kleding | **2+2** merino ✓ |
 | Skisokken | **Buy 4–5** |
 | Shell | ✅ Own |
-| Zonnebril / ski-bril | **Shield Reactiv 0–4** ✓ · goggles confirm |
+| Zonnebril / ski-bril | **Shield Reactiv 0–4** ✓ · winter goggles ✓ |
 | Camp / sloffen | Dry base · **Rab down jacket** ✓ · **Hesta** ×2 ✓ · **Rab Down Hut Slipper** ✓ |
 
 ---

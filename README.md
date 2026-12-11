@@ -31,7 +31,7 @@ Planning document for a winter expedition on [Fjällfararnas Vita Bandet](https:
 | Travel | Ski + **pulk** |
 | Accommodation | **Mostly tent** (~75–85%); hut at resupply / weather (~12–15 nights) |
 | Solo / group | **Solo** |
-| Registration with vitagronabandet.se | |
+| Registration with vitagronabandet.se | **Done** |
 
 **Personal why:**  
 *(Why this trip, what “success” means beyond finishing)*
@@ -47,7 +47,7 @@ Planning document for a winter expedition on [Fjällfararnas Vita Bandet](https:
 |------|-----------|
 | 2025–2026 | Confirm route variant (direction: **S → N** ✓) · gear trials · training |
 | **Autumn 2026** | Long skins reglue / ski fixes · shakedowns · sync Vertical 2 routes |
-| **Jan–Feb 2027** | Register route; notify contacts; last equipment check |
+| **Jan–Feb 2027** | Ribbon registered · notify contacts · last equipment check |
 | **Expedition** | **5 Feb – 19 Apr 2027** |
 
 ---
@@ -124,7 +124,7 @@ Planning document for a winter expedition on [Fjällfararnas Vita Bandet](https:
 
 ### Buy / test next
 
-**Long skins: reglue/replace**, **new merino ski socks** (4–5), **OsmAnd+** maps + GPX on **Armor 14 Pro**, Topo GPS **tiles**, **inReach plan** (66i), **2× 1 L fuel bottles** *(ski poles + spare baskets **📦**; **VBL socks** 📦; **Julbo Shield Reactiv 0–4** ✓; short Åsnes ✓; skin wax + glue ✓; shell ✓; **Ultra 7R** ✓; **DNT key** ✓; **OmniLite** + silencer + **service kit** ✓; **1× Zolo + 100 W wall + cables** ✓; **Armor 14 Pro** ✓; **Suunto Vertical 2** ✓; **Storm 500-R** ✓; **Calazo** ✓; **Topo GPS** SE+NO ✓; merino base + 2× **Hesta** owned; **no Fairphone for 2027)***.
+**Long skins: reglue/replace**, **new merino ski socks** (4–5), **OsmAnd+** maps + GPX on **Armor 14 Pro**, Topo GPS **tiles**, **inReach plan** (loaned **Mini 2**, not the GPSMAP 66i, send **10 min**), **2× 1 L fuel bottles** *(ski poles + spare baskets **📦**; **VBL socks** 📦; **Julbo Shield Reactiv 0–4** ✓; short Åsnes ✓; skin wax + glue ✓; shell ✓; **Ultra 7R** ✓; **DNT key** ✓; **OmniLite** + silencer + **service kit** ✓; **1× Zolo + 100 W wall + cables** ✓; **Armor 14 Pro** ✓; **Suunto Vertical 2** ✓; **Storm 500-R** ✓; **Calazo** ✓; **Topo GPS** SE+NO ✓; merino base + 2× **Hesta** owned; **no Fairphone for 2027)***.
 
 ### Shakedown trips
 | Date | Location | Duration | Lessons learned |
@@ -137,7 +137,7 @@ Planning document for a winter expedition on [Fjällfararnas Vita Bandet](https:
 
 - **Calories per day (target):** ~3,500–4,000 on §1 ([food-section1-2027.md](plan/food-section1-2027.md)) · ~4,000–5,000 later legs  
 - **Water strategy:** snow melt · morning stove = **coffee + warm water** (milk powder mixed **cold**)  
-- **Resupply detail:** [resupply-2027.md](plan/resupply-2027.md) — **§1 all from NL**; **§2** NL box shipped Grövelsjön → Storlien, rest bought there, plus companion leftovers; **§3** NL box shipped Grövelsjön → Gäddede; **Hemavan** buys freeze-dried, breakfast, and lunch through Abisko and posts some to Kvikkjokk and Ritsem; Hamra backup  
+- **Resupply detail:** [resupply-2027.md](plan/resupply-2027.md) — **§1 all from NL**; **§2** NL box shipped Grövelsjön → Storlien, rest bought there, plus companion leftovers; **§3** NL box shipped Grövelsjön → Gäddede; **Hemavan** buys freeze-dried, breakfast, and lunch until **Jäckvik**; **ICA Jäckvik** covers the trip until **Ritsem**; the companions bring the Ritsem → Abisko food; Hamra backup  
 - **D1 loaded pulk:** **~29.9 kg** — [pulk-weight-2027.md](plan/pulk-weight-2027.md)  
 - **Fuel:** **3 L** alkylate from **NL** (§1, two people); **buy 2 L in Storlien** for §2; **buy 2 L in Gäddede if needed**; **no canisters** until Abisko  
 
@@ -147,7 +147,7 @@ Planning document for a winter expedition on [Fjällfararnas Vita Bandet](https:
 
 - **Emergency contacts:** *(name, phone, relationship × 2)*  
 - **Check‑in schedule:** fixed times (e.g. daily 20:00) + missed-check-in protocol for contacts  
-- **Satellite / nav:** **Suunto Vertical 2** ✓ primary on-trail · **GPSMAP 66i** on pulk **top** (inReach + SOS) · **Armor 14 Pro** + **OsmAnd** occasional backup · **Topo GPS** SE+NO ✓ (IG) · **Calazo** 1:100k + 1:50k ✓ (skip #5–7) · **1× Zolo + 100 W wall** ✓ · **BD Storm 500-R** ✓  
+- **Satellite / nav:** **Suunto Vertical 2** ✓ primary on-trail · **inReach Mini 2** (on loan) on pulk **top** (track **10 min** + SOS) · **GPSMAP 66i** stays home · **Armor 14 Pro** + **OsmAnd** occasional backup · **Topo GPS** SE+NO ✓ (IG) · **Calazo** 1:100k + 1:50k ✓ (skip #5–7) · **1× Zolo + 100 W wall** ✓ · **BD Storm 500-R** ✓  
 - **Turnaround rules:** weather, injury, pace — decide alone before departure  
 - **Insurance:** incl. search & rescue / evacuation  
 - **Share live track** with trusted contact for full expedition  
@@ -171,7 +171,7 @@ Planning document for a winter expedition on [Fjällfararnas Vita Bandet](https:
 ## Admin & official
 
 - [ ] Read current rules on [vitagronabandet.se](https://www.vitagronabandet.se/)  
-- [ ] Register expedition when route and dates are firm  
+- [x] Ribbon registered  
 - [ ] Document completion criteria for chosen variant  
 
 ---

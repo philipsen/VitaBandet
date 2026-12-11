@@ -6,11 +6,11 @@
 
 **§1 split, half the weight on each pulk:** tent, stove (OmniLite + silencer + pot), **3 L** fuel, and the evening meals. The other pulk carries the matching half. After Storlien the full kit is on this pulk.
 
-**On this pulk (named):** spare **clothes**, **toiletries**, **first aid**, **short skins** (on the skis only when in use), and at the bag **top**: **phone**, **Zolo**, **headlamp**, **GPSMAP 66i**, **compass**, and **D1 lunch**. Worn shell / mittens / hat stay on you. **Suunto** stays on the wrist.
+**On this pulk (named):** spare **clothes**, **toiletries**, **first aid**, **short skins** (on the skis only when in use), and at the bag **top**: **phone**, **Zolo**, **headlamp**, **inReach Mini 2**, **compass**, and **D1 lunch**. Worn shell / mittens / hat stay on you. **Suunto** stays on the wrist.
 
 **g** = manufacturer / inventory gram. **g ~est** = typical winter kit, replace on a scale.
 
-**Working total: ~27.9 kg** (22.7 kg spec + 5.3 kg ~est).
+**Working total: ~27.8 kg** (22.5 kg spec + 5.3 kg ~est).
 
 ---
 
@@ -28,7 +28,7 @@
 | CO detector | 58 |
 | Fuel share, **1.5 L** of **3 L** (bottles **400** + tin **150** + alkylate **2,220**, half) | 1,385 |
 | Short skins, Åsnes (on the skis only when in use) | ~200 |
-| **GPSMAP 66i** (pulk **top**) | 241 |
+| **inReach Mini 2** (on loan, not the GPSMAP 66i, pulk **top**) | 100 |
 | Phone, Armor 14 Pro (pulk **top**) | 358 |
 | Power bank, Zolo (pulk **top**) | 353 |
 | Headlamp, Storm 500-R (pulk **top**) | 120 |
@@ -38,7 +38,7 @@
 | Calazo maps (pulk) | 400 |
 | **Sirex Everest 10** foam | 275 |
 | Food on pulk ([§1 menu](./food-section1-2027.md), including D1 lunch) | 6,963 |
-| **Spec subtotal** | **22,673** (~22.7 kg) |
+| **Spec subtotal** | **22,532** (~22.5 kg) |
 
 Food pack is **6,963 g**, all on this pulk, including the **350 g** day-1 lunch and my evening meals (**2,160 g**: two cooked meals for two, four freeze-dried, oil). The companion’s two cooked meals for two and four freeze-dried dinners are the same weight. Coffee is **250 g**. Tea bags **~50 g** until weighed. The dried-vegetable pouch is **48 g**. Tent half is **2,050 g** until fly, inner, and poles are weighed apart.
 
@@ -75,15 +75,15 @@ Food pack is **6,963 g**, all on this pulk, including the **350 g** day-1 lunch 
 
 | | kg |
 |--|-----|
-| Spec (incl. **66i** + **Sirex** + pulk-top electronics + short skins + shared half) | **22.7** |
+| Spec (incl. **Mini 2** + **Sirex** + pulk-top electronics + short skins + shared half) | **22.5** |
 | ~Est (clothes, toiletries, first aid, rest) | **5.3** |
-| **Loaded pulk** | **~27.9** |
+| **Loaded pulk** | **~27.8** |
 | Weighed on snow (pulk + Sleeper) | |
 | On body (Suunto 87) | 0.09 |
 | Skis / boots / poles / worn clothes | weigh on you — not sled |
 
 Companion’s pulk carries the other half of the tent, stove, **1.5 L** fuel, stakes, and their evening meals (~**6.0 kg** of that shared kit), plus their own breakfast and lunch. **3 L** alkylate from **NL** is the shared total. Grövelsjön is often canisters only. In Storlien, buy **2 L** for §2. After Storlien this pulk carries the full tent, stove, and fuel.
 
-**66i:** pulk **top** so SOS is one unzip, not a dig. Do not bury it under food.
+**Mini 2:** pulk **top** so SOS is one unzip, not a dig. Do not bury it under food. Send interval **10 min**.
 
 Weigh **loaded pulk + Sleeper** on the snow before D1. Nammatj packed weight is the first spec to confirm (~4.1 kg). Spare clothes / toiletries / first aid are the first ~est lines to put on a scale.

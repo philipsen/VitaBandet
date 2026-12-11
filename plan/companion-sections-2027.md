@@ -4,7 +4,7 @@ Index of companion legs with **public transport at start and finish**. Each leg 
 
 | Option | Plan | Leg | Days | km | Sleep |
 |--------|------|-----|------|----|-------|
-| **A ★ working** | [companion-plan-2027.md](./companion-plan-2027.md) | Grövelsjön → Storlien | D1–D10 · 15–24 Feb | ~162 | **Tent** (Jämtland STF closed) · recovers the **Mora car** |
+| **A ★ working** | [companion-plan-2027.md](./companion-plan-2027.md) | Grövelsjön → Storlien | D1–D9 · **5–13 Feb** | ~156 | **Tent** (Jämtland STF closed) · drives the **Grövelsjön car** home |
 | **B ★ camp** | [companion-plan-b-2027.md](./companion-plan-b-2027.md) | Lapplandsleden · Gäddede → Hemavan | D24–D38 · **28 Feb–14 Mar** | ~237 | **Tent** · unlocked Länsstyrelsen backup · rests at Klimpfjäll and Hemavan |
 | **C ★ Klaartje** | [companion-plan-c-2027.md](./companion-plan-c-2027.md) | Hemavan → Kvikkjokk | D38–D51 · **14–27 Mar** | ~237 (~70 to Ammarnäs) | Huts to Ammarnäs, then **tent** |
 | **D ★ hut** | [companion-plan-d-2027.md](./companion-plan-d-2027.md) | Ritsem → Abisko | leave **4 Apr** · rest latest **11 Apr** | ~121 | **Staffed KL huts** · two people · spare day floats |
@@ -19,10 +19,10 @@ Hut openings: [stf-openings-2027.md](./stf-openings-2027.md) · day camps: [dag-
 
 ## How this interacts with the car
 
-| Companion does | Mora car |
-|----------------|----------|
-| **A** as planned | They drive it **home ~25–27 Feb** ★ |
-| **B, C, or D** instead of A | Car still in Mora unless someone else collects — treat as transport **Case 2** (park through **end Apr**) |
+| Companion does | Car at Grövelsjön |
+|----------------|---------------------|
+| **A** as planned | They drive it **home ~14–16 Feb** ★ |
+| **B, C, or D** instead of A | Car still at Grövelsjön unless someone else collects — it stays until **end Apr** |
 | A **plus Klaartje on C** (or another later friend on **B** or **D**) | First companion still takes the car; Klaartje is train/bus only |
 
 ---

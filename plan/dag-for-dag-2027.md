@@ -20,7 +20,7 @@ Commercial **campings / ställplatser** and **STF tält + serviceavgift** (membe
 
 | Days | Near (hut / **D**) | Commercial camping / ställplats | STF tält / notes |
 |------|-------------------|--------------------------------|------------------|
-| **1** | **STF Grövelsjön** · **D** | **[Sjöstugan](https://www.sjostugan.nu/husvagnscamping/)** — year-round pitches + tent; el, sauna, kitchen · book ahead | STF tent ≥100 m · service fee for kitchen/shower · **sauna closed winter 2027** (renovation) |
+| **1** | **STF Grövelsjön** · **D** | **[Sjöstugan](https://www.sjostugan.nu/husvagnscamping/)** — year-round pitches + tent; el, sauna, kitchen · **no reservation** | STF tent ≥100 m · service fee for kitchen/shower · **sauna closed winter 2027** (renovation) |
 | **2** | **STF Rogen** fjällstuga | — | **Tent sites ~100 m from hut** (already in plan) |
 | **4** | Tänndalen · **Trailangel** | **Tänndalsvallen** ~1 km west of the pin — see Day 4 | — |
 | **5–8** | **Band line** (Helags / Sylarna väster om) | **[Vålågårdens](https://www.valagarden.se/)** + **STF Vålådalen** only on **east detour** (~30 km off Band track) | **STF Helags / Sylarna** east of line — tent + service fee if weather forces **H**; plan camps on track west of stations |
@@ -60,7 +60,7 @@ Per [regler](https://www.vitagronabandet.se/infor-turen/regler/) — six places;
 |-------|----------------------------|
 | **Undersåker** | Bridge over **Indalsälven** on your **east** |
 | **Håkafot** | Point **east** of track |
-| **Jäckvik** | Village ~**66.38°N, 16.97°E** — optional **D** on **D47** (Section 4) · pass **väster om** on Band track |
+| **Jäckvik** | Village ~**66.38°N, 16.97°E** — **D** on **D47** · **ICA** food until **Ritsem** · pass **väster om** on the Band track, then the shop detour |
 | **Saltoluokta** | STF / station **east** of track — pass **väster om** |
 | **Nikkaluokta** | Village **east** of track — pass **väster om** |
 | **Torneträsk** | Östra spetsen **east** of track — pass **väster om** |
@@ -91,7 +91,7 @@ Per [regler](https://www.vitagronabandet.se/infor-turen/regler/) — six places;
 | 18 | 22 Feb | Jänsmässholmen | 16 | 298 | 398 | 96 |
 | 19 | 23 Feb | Flatrun | 19 | 317 | 69 | 86 |
 | 20 | 24 Feb | Skogberget · D · ★ Bandet hero | 17 | 334 | 247 | 391 |
-| 21 | 25 Feb | Hotagsfjällen · D · ★ Bandet hero | 20 | 354 | 549 | 214 |
+| 21 | 25 Feb | Hotagsfjällen | 20 | 354 | 549 | 214 |
 | 22 | 26 Feb | Munsvattnet | 21 | 375 | 419 | 677 |
 | 23 | 27 Feb | Gäddede väster om | 23 | 398 | 84 | 351 |
 | 24 | 28 Feb | Gäddede · D | 11 | 409 | 276 | 260 |
@@ -117,7 +117,7 @@ Per [regler](https://www.vitagronabandet.se/infor-turen/regler/) — six places;
 | 44 | 20 Mar | past Vindelåforsen | 11 | 727 | 96 | 7 |
 | 45 | 21 Mar | past Hobacken | 21 | 748 | 501 | 263 |
 | 46 | 22 Mar | Adolfström · D | 21 | 769 | 124 | 384 |
-| 47 | 23 Mar | Jäckvik · W | 21 | 790 | 444 | 475 |
+| 47 | 23 Mar | Jäckvik · D | 21 | 790 | 444 | 475 |
 | 48 | 24 Mar | Rapadalen west | 24 | 814 | 312 | 176 |
 | 49 | 25 Mar | Approach Kvikjock · D | 22 | 836 | 292 | 199 |
 | 50 | 26 Mar | Barkajahka | 22 | 858 | 233 | 280 |
@@ -162,7 +162,7 @@ These days are 11–21 km. At about 3.5 km/h they fit February daylight. Exposur
 
 #### Day 1 · Fri 05 Feb · 11 km (cum 11) · ↑212 m ↓266 m · Hävlingestugorna
 
-**D** at **STF Grövelsjön** (register Vita Bandet, final pulk check) — then leave on **Södra Kungsleden** north toward **Långfjället** and **Hävlingen**. **Winter 2027:** station **open**, **restaurant + sauna closed** (renovation) — eat **Sjöstugan / Storsätern**; shop **Fjällbua**. See [stf-openings-2027.md](./stf-openings-2027.md).  
+**D** at **STF Grövelsjön** (Ribbon already registered, final pulk check) — then leave on **Södra Kungsleden** north toward **Långfjället** and **Hävlingen**. **Winter 2027:** station **open**, **restaurant + sauna closed** (renovation) — eat **Sjöstugan / Storsätern**; shop **Fjällbua**. See [stf-openings-2027.md](./stf-openings-2027.md).  
 **Camping (night before / after):** **Sjöstugan** or STF Grövelsjön tent + service fee — see [camping reference](#camping-near-huts--resupply-reference).
 
 Camp near **Hävlingestugorna** (**62.185°N, 12.390°E** · Länsstyrelsen · five 4-bed cabins + one 6-bed · stugvärd mid-Feb–end Apr · sauna · book via Länsstyrelsen). **Your food:** full carry from **NL** to Storlien — [food-section1-2027.md](./food-section1-2027.md) · pulk **~29.9 kg** — [pulk-weight-2027.md](./pulk-weight-2027.md). Companion food is the same breakfast and lunch, plus D3 and D4 cooked for two and four freeze-dried dinners, on their sled.
@@ -503,7 +503,7 @@ From **Atostugan** over **Joesjöfjället** / road section — optional early **
 
 #### Day 37 · Sat 13 Mar · 23 km (cum 646) · ↑527 m ↓467 m · Hemavan · **D**
 
-Into **Hemavan** — **halfway** sign (~65.815°N, 15.085°E). **ICA Nära Fjällboden** (Blå Vägen 35, 0954 30003) + STF shop. Buy **freeze-dried meals, breakfast, and lunch** through **Abisko**. Carry **250 g** coffee to Kvikkjokk, and post another **250 g** with the food to **Kvikkjokk**. Post the Ritsem food to **Ritsem** — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md). Ask alkylate.  
+Into **Hemavan** — **halfway** sign (~65.815°N, 15.085°E). **ICA Nära Fjällboden** (Blå Vägen 35, 0954 30003) + STF shop. Buy **freeze-dried meals, breakfast, and lunch** through **Jäckvik** only. **250 g** coffee on the pulk. Nothing is posted — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md). Ask alkylate.  
 **Camping:** **Hemavan Fjällcenter** ställplatser · **Umfors Camping** (~15 km) · **STF Hemavan**. Restaurant cluster: **Anders Bistro**, **Barobro**, **Tärnaby Fjällhotell** (~15 km W). Rest tomorrow. The companion arrives Sunday on the early bus. Ski to **Viterskalet** on Monday. See [resupply](./resupply-2027.md).
 
 | Acc | Notes |
@@ -525,7 +525,7 @@ Rest in **Hemavan**. The shop is done. The companion arrives on the early **bus 
 ## Section 4 — Viterskalet → Kvikkjokk (236 km · days 39–51)
 
 *Kungsleden west · Tärnasjö · Vindelälven · Pieljekaise · Hornavan ice · Rapadalen · Kaitum.*  
-**Camp waypoints (D39–D51):** on track in [`2027.GPX`](../tracks/2027.GPX); **H** at Viterskalet, Syter, Tärnasjö, Serve, Ammarnäs. **Adolfström** is **D46**. Optional **D** at Jäckvik (**D47**) and Kvikkjokk (**D51**).
+**Camp waypoints (D39–D51):** on track in [`2027.GPX`](../tracks/2027.GPX); **H** at Viterskalet, Syter, Tärnasjö, Serve, Ammarnäs. **Adolfström** is **D46**. **D** at Jäckvik (**D47**, food until Ritsem) and Kvikkjokk (**D51**, fuel, food already aboard).
 
 #### Day 39 · Mon 15 Mar · 7 km (cum 653) · ↑140 m ↓148 m · Viterskalet Fjallstuga
 
@@ -592,13 +592,13 @@ Pass **Hobacken** and camp **12 km** further, still before the **Hornavan** ice 
 |-----|-------|
 | **H** / **T** | **Adolfström** · call ahead |
 
-#### Day 47 · Tue 23 Mar · 21 km (cum 790) · ↑444 m ↓475 m · Jäckvik · **W**
+#### Day 47 · Tue 23 Mar · 21 km (cum 790) · ↑444 m ↓475 m · Jäckvik · **D**
 
-Pass **Pieljekaisestugan** — day room open, not a night — and continue to **Jäckvik**. **VGB waypoint** — pass **väster om** (~66.38°N, 16.97°E). Optional **ICA Jäckvik** detour east for food only (**skip fuel** — canisters); liquid alkylate from Hemavan. Skip shop if stock is enough. See [resupply](./resupply-2027.md).
+Pass **Pieljekaisestugan** — day room open, not a night — and continue to **Jäckvik**. **VGB waypoint** — pass **väster om** (~66.38°N, 16.97°E), then the east detour to **ICA Nära**. Good supermarket. Buy the food for the trip **until Ritsem** (~11 days, through Kvikkjokk). **Skip fuel** — canisters only; liquid alkylate from Hemavan. See [resupply](./resupply-2027.md).
 
 | Acc | Notes |
 |-----|-------|
-| **T** | On track · optional ICA **D** |
+| **T** | **D** · ICA until Ritsem · skip fuel |
 
 #### Day 48 · Wed 24 Mar · 24 km (cum 814) · ↑312 m ↓176 m · Rapadalen west
 
@@ -621,7 +621,7 @@ Near STF network.
 #### Day 50 · Fri 26 Mar · 22 km (cum 858) · ↑233 m ↓280 m · Barkajahka
 
 Penultimate day — descend tendencies toward **Kvikkjokk** valley.  
-Prepare depot sorting list mentally.
+Food for Ritsem is already on the pulk from Jäckvik.
 
 | Acc | Notes |
 |-----|-------|
@@ -629,12 +629,12 @@ Prepare depot sorting list mentally.
 
 #### Day 51 · Sat 27 Mar · 24 km (cum 882) · ↑446 m ↓756 m · Kvikkjokk · **D**
 
-Arrive **STF Kvikkjokk**. Collect the food posted from Hemavan, including **250 g** coffee — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md). **Liquid alkylate if in stock** (often sprit only — see resupply doc). **Liquid alkylate in bottles** until Abisko (see [resupply](./resupply-2027.md)).  
+Arrive **STF Kvikkjokk**. No food parcel — the Jäckvik shop covers the trip until Ritsem. **Liquid alkylate if in stock** (often sprit only — see resupply doc). **Liquid alkylate in bottles** until Abisko (see [resupply](./resupply-2027.md)).  
 **Camping:** **no STF tent field** — wild **T** nearby; shower **~70 kr** (reception). Load pulk for **Padjelanta-west** to Ritsem (~6–7 days on trail) then **KL** to Sälka — see Section 5.
 
 | Acc | Notes |
 |-----|-------|
-| **H** | **D** max stock · wild **T** + paid shower |
+| **H** | **D** · fuel · food already from Jäckvik · wild **T** + paid shower |
 
 ---
 
@@ -695,18 +695,18 @@ First hint of Ritsem infrastructure.
 |-----|-------|
 | **T** | |
 
-#### Day 58 · Sat 03 Apr · 26 km (cum 1007) · ↑78 m ↓296 m · Ritsem approach
+#### Day 58 · Sat 03 Apr · 26 km (cum 1007) · ↑78 m ↓296 m · STF Ritsem · **D**
 
-Descend toward **Ritsem** village / STF. Collect the **Ritsem → Abisko** food at the station. Leave for Sitasjaure in the morning.  
-Camp near the road only if late — no night skiing on the dam.
+Descend to **STF Ritsem**. The two companions are there with the **Ritsem → Abisko** food, including yours. They shopped before the bus. Sleep at the station with them. Leave for Sitasjaure in the morning.  
+No tent field. Camp near the road only if you arrive too late for the station.
 
 | Acc | Notes |
 |-----|-------|
-| **T** | |
+| **H** | **STF Ritsem** · companions arrive the same day |
 
 #### Day 59 · Sun 04 Apr · 22 km (cum 1029) · ↑338 m ↓157 m · Sitasjaure
 
-Leave **STF Ritsem** for **STF Sitasjaure**, 22 km north on the winter trail. The food for this leg was collected at Ritsem.  
+Leave **STF Ritsem** for **STF Sitasjaure**, 22 km north on the winter trail. The food for this leg came in with the companions.  
 One rest day can be taken on this stretch. If it is still unused, it is **11 Apr** in Abisko. A stop here moves every later night by one day.  
 **H** Sitasjaure — optional hut food top-up. Winter 2027 **26 Feb – 25 Apr**.
 
@@ -768,7 +768,7 @@ Almost through the mountains.
 #### Day 65 · Sat 10 Apr · 13 km (cum 1128) · ↑24 m ↓144 m · Abisko turiststation · **D**
 
 Ski into **Abisko** turiststation. **Fjällboden** + **Godisfabriken** (2 km). **Major resupply:** pack **7–8 days food** + fuel for Abisko → Pältsa — DNT huts have **no pantry**.  
-**Pad (optional):** **XLite** shipped ahead to Abisko — not in pulk. At Abisko swap **Exped Ultra 7R → NeoAir XLite** in Sleeper for final ~8 days (~450 g lighter) if April ground is warm enough — ship Ultra home via post/Bussgods or keep as backup. See [gear-inventory](./gear-inventory-2027.md).  
+**Pad:** **Ultra 7R** stays in the Sleeper the whole trip. **XLite** stays home — no parcel to Abisko.  
 **Stay** at **STF Abisko Turiststation**. Tent site in the national park is the backup (service fee; winter showers **Keron** ~400 m). **No RV** — **[Björkliden Camping](https://bjorkliden.com/)** ~10 km (pre-book winter).
 
 | Acc | Notes |
@@ -885,7 +885,7 @@ See **[resupply-2027.md](./resupply-2027.md)** for food, **alkylaatbenzine** res
 
 - [ ] **Undersåker** (väster om corridor — ~day 17, not a camp at the bridge)
 - [ ] **Håkafot** (väster om)
-- [ ] **Jäckvik** (väster om — optional detour Section 4, day 47)
+- [ ] **Jäckvik** (väster om — ICA detour Section 4, day 47, food until Ritsem)
 - [ ] **Saltoluokta** (väster om)
 - [ ] **Nikkaluokta** (väster om)
 - [ ] **Torneträsk östra spetsen** (väster om — tip east of track)

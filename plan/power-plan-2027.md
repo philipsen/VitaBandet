@@ -5,7 +5,7 @@
 
 **Planning assumption:** **1× Anker Zolo 20k** (~72 Wh nominal) · **~7–8 days max** between wall power on tent legs · bank **always warm on body** · **~30% cold margin** · long legs need **mid-leg ★ / hut** top-up (see [long legs](#long-legs--7-days)).
 
-**Nav hierarchy:** **Suunto** (skiing · primary map) → **OsmAnd** (occasional backup · camp) → **66i or Mini 2** (inReach track · SOS) → **Calazo + compass**.
+**Nav hierarchy:** **Suunto** (skiing · primary map) → **OsmAnd** (occasional backup · camp) → **inReach Mini 2** (on loan · track · SOS) → **Calazo + compass**. The **GPSMAP 66i** is not the inReach and stays home.
 
 **Phone:** **Ulefone Power Armor 14 Pro** (owned) — **no Fairphone** for 2027. Large cell → **★ / hut charge only**; do **not** sip from Zolo mid-leg.
 
@@ -15,7 +15,7 @@
 
 | Device | Role | Daily use (your answers) | Charge port |
 |--------|------|--------------------------|-------------|
-| **GPSMAP 66i** | inReach · SOS · **track only** | Expedition · screen **off** · **30 min** tracking · **not** primary map · [consider Mini 2](./gear-considerations-2027.md#inreach--66i-vs-mini-2--consider-replace) | **micro-USB** |
+| **inReach Mini 2** | inReach · SOS · **track only** | On loan · not the GPSMAP 66i · send **10 min** · BT **off** · **not** primary map · [Mini 2](./gear-considerations-2027.md#inreach--loaned-mini-2) | **USB-C** |
 | **Armor 14 Pro** | **Occasional** nav backup · photos · messages | **Off/airplane** skiing · tent **~8–20 min** max · **not** daily driver | USB-C · **18 W** |
 | **BD Storm 500-R** | Tent · cook · melt | **~1 h/night** — mostly low/mid, some red/RGB | **micro-USB** |
 | **Suunto Vertical 2** | **Primary on-trail nav** · HR · time | **GPS + route on** while skiing (~8 h) · offline map · wrist-raise | Proprietary USB (pack cable) |
@@ -33,7 +33,7 @@
 
 | Device | Ski day (~8 h) | Camp / hut night | Sleep | Active time / day | Est. drain / day | **% of total** | Charge rhythm |
 |--------|----------------|------------------|-------|-------------------|------------------|----------------|---------------|
-| **GPSMAP 66i** | On · **expedition** · track + inReach **30 min** · screen **off** · msgs at camp | On · inReach · **no** routine map use | Pulk **top** · stays on | **~8 h** log + **~2 min** screen | **~4–8%** (~0.5–0.9 Wh) | **~22%** | Every **4–6 nights** |
+| **inReach Mini 2** | On · track **10 min** · BT **off** · msgs at camp | On · inReach | Pulk **top** · stays on | **~8 h** tracking | **~7–9%** (~0.3–0.4 Wh) | **~15%** | **★ / hut** · bank if next wall **>10 days** |
 | **Armor · ski day** | **Airplane** (or off) · jacket · **no routine nav** · rare Suunto-fail glance | — | — | **~0–5 min** screen (most days **0**) | **~0.3–0.8%** (~0.1–0.3 Wh) | **~9%** | — |
 | **Armor · tent** | — | Short OsmAnd / photos / msgs · **~8–20 min** screen (not every night) | Airplane · **bag foot** | **~0.15–0.35 h** | **~1.2–1.6%** (~0.45–0.6 Wh) | **~24%** | **★ / hut only** (skip Zolo) |
 | **BD Storm 500-R** | Off (in pack/pulk) | Tent pitch · cook · melt · chores · **~1 h** low/mid + red in tent | Off | **~1 h** | **~4–6%** (~0.4 Wh) | **~18%** | Every **7–10 nights** |
@@ -44,8 +44,8 @@
 | **Zolo** (only bank) | **Warm in jacket** all ski hours | Charge window · **one device** at a time | **Bag foot** when idle | — | **~8–18%**/charge night | — | **Full at every ★ / hut** |
 
 **Armor total:** ~**0.55–0.9 Wh/day** (~**30%** of budget) — same screen-time Wh as prior Fairphone plan; **% of phone cell** is tiny (~**1.5–2.5%/day** of ~37 Wh).  
-**Typical day total:** ~**2.3–3.0 Wh** · **Suunto is the priority charge** (small cell · every 2 nights) · **one device** charged per camp night from the warm bank.  
-*% of total* = share of mid-day demand (~**2.5 Wh**); device **%** in drain column = share of that device’s own battery.
+**Typical day total:** ~**2.0–2.6 Wh** · **Suunto is the priority charge** (small cell · every 2 nights) · **one device** charged per camp night from the warm bank. **Mini 2** at **10 min** is claimed **~14 days** (~4.6 Wh cell).  
+*% of total* = share of mid-day demand (~**2.3 Wh**); device **%** in drain column = share of that device’s own battery.
 
 ---
 
@@ -55,9 +55,9 @@
 
 | Time | Action |
 |------|--------|
-| **Morning** | **Suunto** — start **Ski/Expedition** activity · load today’s leg · **Endurance** or **Tour** GPS mode · 66i on expedition · **new 66i track** (one GPX per day) · inReach **30 min** · phone **airplane** |
-| **Pack** | **Zolo** warm in jacket · **66i in pulk top** · **Suunto on wrist** (nav) · Armor in jacket (off) |
-| **On trail** | **Suunto map + track** · glance wrist · 66i screen off · **phone stays off** · Armor only if Suunto fails |
+| **Morning** | **Suunto** — start **Ski/Expedition** activity · load today’s leg · **Endurance** or **Tour** GPS mode · **Mini 2** tracking **10 min** · BT **off** · phone **airplane** |
+| **Pack** | **Zolo** warm in jacket · **Mini 2 in pulk top** · **Suunto on wrist** (nav) · Armor in jacket (off) |
+| **On trail** | **Suunto map + track** · glance wrist · **phone stays off** · Armor only if Suunto fails |
 | inReach | **Track** at set interval · SOS always · msgs rare | Batch any msgs at camp — track-only default |
 
 ### Camp / hut night
@@ -69,9 +69,9 @@
 | 3 | Dinner + camp chores | Storm as needed · Suunto stays on wrist |
 | 3b | Stove out · vestibule aired | **CO detector OFF** |
 | 4 | **Charge window** (~45–90 min) | See [charge calendar](#charge-calendar-7-day-leg) — **one device** from **warm Zolo** |
-| 5 | Phone — **Topo GPS screenshot** (import 66i GPX) / short OsmAnd / photos | Armor **~10–20 min** · GPS **off** · skip screenshot only if wrecked |
+| 5 | Phone — **Topo GPS screenshot** (Mini 2 track via Explore, or Suunto at ★ wifi) / short OsmAnd / photos | Armor **~10–20 min** · GPS **off** · skip screenshot only if wrecked |
 | 6 | Reading | Kindle (no charge) · Fairbuds if wanted |
-| 7 | Pre-sleep | Phone **airplane mode** · Storm off · **phone + Zolo** in **bag foot** · 66i stays in **pulk top** |
+| 7 | Pre-sleep | Phone **airplane mode** · Storm off · **phone + Zolo** in **bag foot** · **Mini 2** stays in **pulk top** |
 
 ### Hut night (power available)
 
@@ -79,7 +79,7 @@
 
 1. **Zolo bank** (empty → full first — restores trail autonomy)
 2. **Armor 14 Pro** (full — **18 W**, overnight OK)
-3. **66i** (full)
+3. **Mini 2** (full)
 4. **Suunto Vertical 2**
 5. **Storm** · **Fairbuds** · **CO detector**
 6. **Kindle** (if due)
@@ -90,16 +90,18 @@ Use **your Anker 100 W** brick — hut USB ports are often weak / shared.
 
 ## Recommended device settings
 
-### GPSMAP 66i
+### inReach Mini 2
+
+On loan. This is the inReach. The **GPSMAP 66i** stays home. Transfer the subscription onto the Mini 2 before February.
 
 | Setting | Value | Why |
 |---------|-------|-----|
-| Mode | **Expedition** (auto or prompted) | Long runtime with inReach · denser GPS is Suunto’s job |
-| inReach tracking | **30 min** | SOS still works · track points every **½ h** · less drain than **10 min** |
-| Screen | **Off while skiing** | Expedition dims + fewer track points |
-| Map | **Not primary** — Suunto on wrist | 66i = inReach + backup track only |
-| Messages | **Rare / none** — track-only | Typing on device in −20 °C costs power + patience |
-| Charge target | **Top up every 4–6 days** | Claimed **~200 h** expedition / **30 min** · hungrier than Mini 2 · **micro-USB** |
+| Tracking | **10 min** | A point every 10 minutes for the whole trip |
+| Detail | **Standard** | High-detail spends the cell on a line the Suunto already draws |
+| Bluetooth | **Off** except to sync or send a message | |
+| Map | **Not primary** — Suunto on wrist | Mini 2 = inReach + SOS |
+| Messages | **Rare / none** — track-only | Typing in −20 °C costs power + patience |
+| Charge target | **Full at every ★ / hut** | Claimed **~14 days** at **10 min** · ~4.6 Wh · USB-C. Bank top-up if the next wall is **>10 days** |
 
 ### Ulefone Power Armor 14 Pro
 
@@ -162,7 +164,7 @@ Use **your Anker 100 W** brick — hut USB ports are often weak / shared.
 | Power | **ON melt/cook only** · **OFF** all other times | ~18 h active runtime spec — vestibule use is **~1 h/night** |
 | Mount | **Magnetic** on pole/pot/stove · **face height** in Nammatj GT vestibule | OmniLite + silencer in vestibule — [packing](./packing-pulk-2027.md) |
 | Screen | Let auto-dim / sleep if equipped | Saves battery between checks |
-| Temp/RH | Bonus glance only — not primary weather kit | Suunto + 66i barometer cover nav |
+| Temp/RH | Bonus glance only — not primary weather kit | Suunto covers nav |
 | Charge target | **Full at every ★ / hut** · mid-leg sip only if &lt;20% before long cook stretch | Drain is tiny if you **power off** after stove |
 
 **Note:** Portable CO monitor for **camp cooking** — not a certified fixed-home alarm. If alarm sounds: **stove off · vent vestibule · exit tent if CO persists**.
@@ -175,7 +177,7 @@ Use **your Anker 100 W** brick — hut USB ports are often weak / shared.
 
 | Device | Battery (≈) | Daily drain (your use) | Wh/day | **% of total** |
 |--------|-------------|------------------------|--------|----------------|
-| **66i** | **~11.5 Wh** (3100 mAh) | Expedition + **30 min** track + msgs · **micro-USB** | **~0.5–0.9** | **~22%** |
+| **Mini 2** | **~4.6 Wh** (1250 mAh) | Track **10 min** · BT off · USB-C | **~0.3–0.4** | **~15%** |
 | **Armor · ski day** | ~37 Wh | Airplane / off · rare OsmAnd glance | **~0.1–0.3** | **~9%** |
 | **Armor · tent** | *(same cell)* | Short OsmAnd · photos · msgs · **~8–20 min** | **~0.45–0.6** | **~24%** |
 | **Storm 500-R** | ~9 Wh (2400 mAh) | ~1 h low/mid | **~0.4** | **~18%** |
@@ -183,7 +185,7 @@ Use **your Anker 100 W** brick — hut USB ports are often weak / shared.
 | **Fairbuds XL** | ~3 Wh | 30–60 min camp | **~0.15** | **~6%** |
 | **Kindle** | ~2 Wh | Reading only | **~0.05** | **~2%** |
 | **CO detector** | ~3 Wh | ~1 h/night cook · off otherwise | **~0.1–0.2** | **~6%** |
-| **Total** | | | **~2.3–3.0 Wh/day** | **100%** |
+| **Total** | | | **~2.0–2.6 Wh/day** | **100%** |
 
 *Armor combined:* **~0.55–0.9 Wh/day** (~**30%**) — ≈ **2–3×** ski-day · **no mid-leg Zolo sips**.
 
@@ -204,14 +206,14 @@ Use **your Anker 100 W** brick — hut USB ports are often weak / shared.
 | **D1** | **Suunto** → ~65% | After first **8 h GPS** ski day |
 | **D2** | — | Rest bank if Suunto OK |
 | **D3** | **Suunto** → ~65% | |
-| **D4** | **66i** → full | First 66i top-up (**micro-USB**) |
+| **D4** | — | **Mini 2** only if the next wall is **>10 days** |
 | **D5** | **Suunto** → ~60% | |
 | **D6** | **Storm** or **Fairbuds** | Or rest bank — **not** Armor |
 | **D7** | **Suunto** partial · enter **★** next day | Bank should be **~25–35%** — refill tonight |
 
-**When bank hits ~30%:** **Suunto first** — then 66i if low. **No Armor top-up** from Zolo. **No second device** same night unless hut wall power.
+**When bank hits ~30%:** **Suunto first**. **No Armor top-up** from Zolo. **No second device** same night unless hut wall power.
 
-**Suunto:** every **2 nights** on tent legs. **66i:** every **4–6 nights** (**30 min** track). **Armor:** **★ / hut only**.
+**Suunto:** every **2 nights** on tent legs. **Mini 2:** **★ / hut** (**10 min** track · claimed **~14 days**). **Armor:** **★ / hut only**.
 
 ---
 
@@ -236,7 +238,7 @@ Use **your Anker 100 W** brick — hut USB ports are often weak / shared.
 | **Chest / jacket** | **Zolo (warm)** · Armor (off) |
 | **Wrist** | Suunto Vertical 2 |
 | **Head** | Storm (evening only) |
-| **Pulk top** | **66i** · wall charger · spare cables · Kindle · **CO detector** (off) |
+| **Pulk top** | **Mini 2** · wall charger · spare cables · Kindle · **CO detector** (off) |
 | **Bag foot (sleep)** | Phone + Zolo when not charging |
 
 **Overnight tent:** Phone + bank in sleeping bag foot — **never** charge a cold bank below **−10 °C** without warming first. **Second Zolo stays home** — not packed.
@@ -252,7 +254,7 @@ You were unsure — default to **conservative**:
 | **0 to −10 °C** | Warm bank 10 min in jacket before use |
 | **−10 to −20 °C** | Warm bank **15–20 min** · charge **one device at a time** |
 | **Below −20 °C** | Banks live in jacket or bag foot · **no wall charging outside** · assume banks deliver **~65–70%** of rated Wh |
-| **All temps** | Dry **66i** port cap before every plug |
+| **All temps** | Dry the **Mini 2** port cover before every plug |
 
 **Skip heated Summit bank** unless shakedown shows Zolo won’t charge devices after warming — you carry **1× Zolo only**; no cold reserve in pulk.
 
@@ -264,7 +266,7 @@ At every shop stop (**Storlien · Gäddede · Hemavan · Kvikkjokk · Ritsem · 
 
 - [ ] Wall → **Zolo** full
 - [ ] **Armor 14 Pro** full (**18 W** — overnight)
-- [ ] **66i** full
+- [ ] **Mini 2** full
 - [ ] **Suunto** full
 - [ ] **Storm** full
 - [ ] **CO detector** full
@@ -282,7 +284,7 @@ At every shop stop (**Storlien · Gäddede · Hemavan · Kvikkjokk · Ritsem · 
 | Cable | For |
 |-------|-----|
 | **3× short braided USB-C ↔ C** | Armor · Fairbuds / **CO detector** / Kindle / bank↔wall |
-| **1× short micro-USB** (or C→micro) | **GPSMAP 66i** + **Storm 500-R** (share) |
+| **1× short micro-USB** (or C→micro) | **Storm 500-R** |
 | **1× spare C–C** | Repair pouch |
 | **1× Suunto Vertical 2 charge cable** | Watch — proprietary |
 | **Wall box 1.5 m C–C** | Hut / hotel overnight only |
@@ -293,7 +295,7 @@ At every shop stop (**Storlien · Gäddede · Hemavan · Kvikkjokk · Ritsem · 
 
 Log **start % / end %** each day for one **3-night −15 °C** tent test:
 
-1. **Day 1:** Ski 6–8 h · **Suunto GPS route** · Endurance mode · 66i expedition · phone airplane  
+1. **Day 1:** Ski 6–8 h · **Suunto GPS route** · Endurance mode · **Mini 2** tracking **10 min** · phone airplane  
 2. **Day 2:** Repeat · charge **Suunto** from warm bank · note bank % drop  
 3. **Day 3:** **OsmAnd backup** 15 min at camp · inReach **3 messages** · compare to table  
 
@@ -304,18 +306,19 @@ Log **start % / end %** each day for one **3-night −15 °C** tent test:
 ## Quick reference card (print / phone note)
 
 ```
-NAV         Suunto GPS route on trail · Armor OsmAnd occasional · 66i inReach/SOS
-SKI DAY     Suunto activity ON · 66i expedition · inReach 30 min · phone AIRPLANE · Zolo in jacket
+NAV         Suunto GPS route on trail · Armor OsmAnd occasional · Mini 2 inReach/SOS
+SKI DAY     Suunto activity ON · Mini 2 send 10 min · phone AIRPLANE · Zolo in jacket
 CAMP        End Suunto activity · Storm · CO ON during cook · phone tent ~8–20 min
-CHARGE      Suunto every 2 nights · 66i every 4–6 nights · Armor ★/hut ONLY (no Zolo sip)
+CHARGE      Suunto every 2 nights · Mini 2 at ★ (bank if next wall >10 days)
+            Armor ★/hut ONLY (no Zolo sip)
             ONE device per night · bank FULL at every ★ · ≥1 mid-leg wall on Hemavan→Kvikkjokk
             (Ammarnäs / Vuoggatjålme / Adolfström / Jäckvik) · other legs >7 days same idea
             Storm + Fairbuds weekly · CO detector at ★ · Kindle at ★ only
 COOK        CO detector ON in vestibule · OFF when stove out
-HUT         Charge ALL — bank first · Suunto + 66i + Armor full
+HUT         Charge ALL — bank first · Suunto + Mini 2 + Armor full
 COLD        Warm bank 15 min before USB · one device at a time below −20 °C
 BANK        1× Zolo only · always on body · 2nd stays home
-SOS         66i in PULK TOP (not buried)
+SOS         Mini 2 in PULK TOP (not buried)
 ```
 
 ---

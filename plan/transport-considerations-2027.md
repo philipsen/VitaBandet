@@ -1,6 +1,6 @@
 # Transport — start & return · Vita Bandet 2027
 
-How to get **to Grövelsjön** and **home from Treriksröset**. Trip dates: **15 Feb → ~25 Apr 2027** (see [dag-for-dag-2027.md](./dag-for-dag-2027.md)).
+How to get **to Grövelsjön** and **home from Treriksröset**. Trip dates: **5 Feb → 19 Apr 2027** (see [dag-for-dag-2027.md](./dag-for-dag-2027.md)). Dated examples further down that start **15 February** or park the car in **Mora** are the old alternative.
 
 **Assumptions:** solo after **Storlien** · ski + **pulk** · travel from **NL** · passport/ID for **SE / NO / FI**.  
 **Working plan:** **car via the Copenhagen–Oslo ferry** · leave the car at **Grövelsjön** · companion returns to that car by train and bus after Storlien. All-road, Hirtshals–Larvik, and train via Mora stay as alternatives below.
@@ -13,11 +13,11 @@ How to get **to Grövelsjön** and **home from Treriksröset**. Trip dates: **15
 
 | Leg | Gate | Likely path | Book when |
 |-----|------|-------------|-----------|
-| **Start** | **STF Grövelsjön** | **★ Car · Copenhagen–Oslo ferry** · leave the car at the start | Book the sailing · **Jan 2027** |
-| **Companion exit** | **Storlien** (~D10 · **24 Feb**) | Train and bus back to the car at **Grövelsjön**, then drive home via Oslo–Copenhagen | Train seats when companion confirmed |
-| **Your finish** | **Treriksröset** (~**25 Apr**) | Ski out → **Kilpisjärvi** or **Tromsø** → south (see [From finish](#from-finish--treriksröset--25-apr)) | Flexible tickets · confirm **Apr 2027** |
-| **Home — car already NL** ★ | Companion drove from Mora ~**25–27 Feb** | Finish → **Kiruna / Tromsø** → **train/bus → NL** (no Mora detour) | Book ±1 week around finish |
-| **Home — car still Mora** | Companion failed / no companion / long park | Finish → **Mora** → **drive NL** (or pay retrieval) | Parking must allow **~Feb–end Apr** |
+| **Start** | **STF Grövelsjön** | **★ Car · Copenhagen–Oslo ferry** · leave the car at the start | **No reservation** — ferry or Grövelsjön night |
+| **Companion exit** | **Storlien** (D9 **13 Feb**, train **14 Feb**) | Train to Mora, bus **396** back to the car at **Grövelsjön**, then drive home | **No advance ticket** — buy the Storlien train on the day |
+| **Your finish** | **Treriksröset** (**19 Apr**) | Ski out → **Kilpisjärvi** or **Tromsø** → south | Flexible tickets · confirm **Apr 2027** |
+| **Home — car already NL** ★ | Companion drove it from Grövelsjön **~14–16 Feb** | Finish → **Kiruna / Tromsø** → **train/bus → NL** | Book ±1 week around **19 Apr** |
+| **Home — car still at Grövelsjön** | Companion failed / no companion | Finish → back to the car, then drive NL | Car stays until **end Apr** |
 
 **Hard constraint:** pulk + skis + fuel = awkward on bus Mora→Grövelsjön — car outbound removes most of that pain.
 
@@ -294,7 +294,7 @@ Fjällexpressen is **outbound from a Swedish city** — still need NL → Stockh
 |------|-----|
 | **Pulk** | **Shipped** to STF (~25 kg packed J14) — not on the train |
 | **Alkylate** | Fill in SE before D1 if not carrying from home |
-| **Night before D1** | Sjöstugan / STF — book ahead |
+| **Night before D1** | Sjöstugan / STF — **no reservation** |
 
 ### Costed PT + ship-ahead (researched Aug 2026)
 
@@ -532,7 +532,7 @@ Finish hub (Kiruna / Tromsø / Stockholm)
 |------|-----|
 | **Pulk / skis** | Oversized on FI/NO buses — taxi budget · ski bag for long trains |
 | **Alkylate left** | Use up or leave — awkward on long public hops |
-| **XLite / Ultra** | Abisko ship-home if planned |
+| **Ultra 7R** | Stays in the Sleeper. **XLite** stays home |
 | **Drive-home bag** | If Case 2: clean clothes/shoes either **in Mora car** or soft parcel to Mora hotel |
 
 ---
@@ -542,16 +542,16 @@ Finish hub (Kiruna / Tromsø / Stockholm)
 ### Outbound (Jan–Feb 2027)
 
 - [ ] Confirm **companion** Grövelsjön → Storlien + **drive Mora → NL**
-- [ ] Confirm **Mora parking** for **~10–14 days**: **resecentrum långtid 25011** (or månadsbiljett **200 SEK**) · hotel/guest if offered · insurance / named driver
-- [ ] Plan **drive NL → Mora** (overnights · ferry/bridge)
+- [x] **Mora parking** — **no reservation**. Resecentrum långtid **25011** is pay on arrival
+- [x] **Ferry** — **no reservation**
 - [ ] Book **Dalatrafik 396** Mora → Grövelsjön (**60 SEK**/adult länszon) · confirm **2 pulkor** with **0771-95 95 95**
 - [ ] **Recheck winter 396 timetable** (Dec 2026–Jan 2027) for **Fri 12 Feb** (PT) / **13–14 Feb** (car) · PDF via tidtabeller search **396**
 - [ ] Soft-pack pulks · ski bags · **no alkylate on bus** (leave in car or fill at start)
 - [ ] Quote **Mora Taxi** backup (**0250-15 000**) if hold full
-- [ ] Book **nights Grövelsjön** (Sjöstugan / STF)
+- [x] **Grövelsjön night** — **no reservation**
 - [ ] Fill **alkylate** at Mora/Grövelsjön (not on bus)
-- [ ] Companion: train **Storlien → Mora** options (~24–26 Feb) · watch **Vasalopps** traffic
-- [ ] Register Vita Bandet · contacts know **start + companion exit + your north exit**
+- [x] **Companion A train** Storlien → Mora — **no advance ticket**. Buy it in Storlien · watch **Vasalopps** traffic
+- [x] **Ribbon registered** · contacts know **start + companion exit + your north exit**
 
 ### Return — you (flexible · Apr 2027)
 

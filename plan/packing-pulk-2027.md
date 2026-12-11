@@ -28,8 +28,8 @@ Practical guide for **what goes where**, **how to load**, and **how much food/fu
 - Tent (**Nammatj 3 GT** in **Sled Pack**), stakes, repair
 - Food for the leg, stove, fuel, pot
 - **Spare clothes**, **toiletries**, **first aid**, repair kit
-- **GPSMAP 66i** — bag **top** (not bottom)
-- **Sleeper 200** with bag + **Ultra 7R** inside (**XLite** shipped to Abisko — not in pulk)
+- **inReach Mini 2** — bag **top** (not bottom)
+- **Sleeper 200** with bag + **Ultra 7R** inside (**XLite** stays home)
 
 ### On you while skiing
 
@@ -37,7 +37,7 @@ Practical guide for **what goes where**, **how to load**, and **how much food/fu
 - Snacks + water (or melt plan)
 - **Suunto** on wrist · one **power bank** warm in jacket
 
-**Rule:** if you need it within **30 minutes** (cold, nav, SOS), it is **not at the bottom** of the sled. **66i** is still on the pulk — keep it in the **top** of the bag.
+**Rule:** if you need it within **30 minutes** (cold, nav, SOS), it is **not at the bottom** of the sled. The **Mini 2** stays in the **top** of the bag.
 
 ---
 
@@ -47,7 +47,7 @@ Practical guide for **what goes where**, **how to load**, and **how much food/fu
 |------|---------|-------|
 | **Lowland K2** | Dry bag → **Sleeper** | Vent/fluff at camp; liner in huts |
 | **Exped Ultra 7R** | Dry bag → **Sleeper** (primary) | Pump in main bag |
-| **NeoAir XLite** | **Ship to Abisko** (STF depot) | Pick up D66 · switch into Sleeper if desired |
+| **NeoAir XLite** | Stays home | Not on the trip |
 | **Sirex Everest 10** | Flat **main pulk** bottom / roll | Foam backup · under Ultra 7R or emergency alone |
 | Nammatj 3 GT | **Sled Pack** strapped **on** pulk | Last out at camp · poles half-in · ~4.1 kg + pack **~200 g** · not inside J14 bag |
 | Food (leg) | Main bag **bottom** — **flat clear boxes** | Dense, heavy; repack after every shop |
@@ -55,7 +55,7 @@ Practical guide for **what goes where**, **how to load**, and **how much food/fu
 | Stove + **TOAKS 1600 ml** pot/pan + fuel tools + **CO detector** | Main bag **middle** | OmniLite + silencer · **CO detector ON** in vestibule when cooking · magnetic · face height |
 | Spare clothes | Dry bags, main bag | One dry set packed deep — **on pulk** |
 | Toiletries · first aid | Main bag, reachable | Soap / TP · Compeed — **on pulk** |
-| **GPSMAP 66i** | Main bag **top** | inReach + SOS — unzip top, **not** under food |
+| **inReach Mini 2** | Main bag **top** | inReach + SOS — unzip top, **not** under food · send **10 min** |
 | Phone, spare battery, maps | Main bag top **or** body | Phone / Zolo warm on body |
 | Snow shovel | Main bag / accessible | Vestibule pit · camp · emergency snow shelter |
 | Sleeper 200 (empty shell weight) | **On pulk** | Fjellpulken straps — not inside main cargo |
@@ -92,7 +92,7 @@ Practical guide for **what goes where**, **how to load**, and **how much food/fu
 3. **Main bag bottom** — **food boxes** (dinners flat, lunches, then fuel bottles capped/upright beside or in front — never in same box as fuel).  
 4. **Middle** — stove kit, clothes in dry bags, repair.  
 5. **Harness on** — heavy/low should feel stable; no tall soft peak (tips in side wind).  
-6. **Body kit** — shell accessible, 66i, snacks, one warm power bank.
+6. **Body kit** — shell accessible, Mini 2, snacks, one warm power bank.
 
 At camp (reverse):
 
@@ -128,15 +128,16 @@ Buy on trail — **8–10 days food** typical after Storlien; **§1** is [food-s
 | **Grövelsjön** (D1) | 10 → Storlien | **~6.6 kg** your food from **NL** · [§1](./food-section1-2027.md) | **3 L** alkylate from **NL** (two people) — no canisters |
 | **Storlien** (D10) | 14 → Gäddede | NL box + Storlien shop + companion leftovers · [§2](./food-section2-2027.md) | **Buy 2 L** alkylate |
 | **Gäddede** (D25) | 11 → Hemavan | NL box posted from Grövelsjön · [§3](./food-section3-2027.md) | **Buy 2 L** alkylate **if needed** |
-| **Hemavan** (D37) ★ | to Abisko, split | Freeze-dried, breakfast, lunch · some posted to Kvikkjokk and Ritsem · [Hemavan→Abisko](./food-hemavan-abisko-2027.md) | **Max fill** before long leg |
-| **Kvikkjokk** (D51) ★ | 7–8 → Ritsem | Collect the Hemavan parcel | **Call for alkylate**; else **2× 1 L** full from Hemavan |
-| **Ritsem** (D59) ★ | 7 → Abisko | **Ritsem → Abisko food**, posted from Hemavan | **Very little** alkylate — cooking is in the hut kitchens |
+| **Hemavan** (D37) ★ | ~9 → Jäckvik | Freeze-dried, breakfast, lunch until **Jäckvik** · [Hemavan→Abisko](./food-hemavan-abisko-2027.md) | **Max fill** before the long fuel leg |
+| **Jäckvik** (D47) ★ | ~11 → Ritsem | **ICA** — food until **Ritsem**, carried through Kvikkjokk · **~14–16 kg** | Skip fuel — canisters only |
+| **Kvikkjokk** (D51) | 6–7 left → Ritsem | Food already aboard from **Jäckvik** | **Call for alkylate**; else **2× 1 L** full from Hemavan |
+| **Ritsem** (D58) ★ | 7 → Abisko | Companions shop and bring it, including yours | **Very little** alkylate — cooking is in the hut kitchens |
 | **Abisko** (D66) ★ | 6 → Treriksröset | **7–8 days** | **~2 L liquid alkylate**; **canisters OK from here** if desired · Pältsa is **T** on D73, not a shop |
 | **Pältsa** (D73) | — | **No shop stop** | Closed 18 Apr 2027 · **T** on 20 Apr |
 
-**Heaviest pulk days:** leaving **Storlien**, **Hemavan**, and **Kvikkjokk** (food + fuel together). Lightest: **2–3 days after** a big shop.
+**Heaviest pulk days:** leaving **Storlien**, **Hemavan** (fuel), and **Jäckvik** (~11 days of food). Lightest: **2–3 days after** a big shop.
 
-**§2 box:** posted Grövelsjön → Storlien — [food-section2-2027.md](./food-section2-2027.md). **§3 box:** posted Grövelsjön → Gäddede — [food-section3-2027.md](./food-section3-2027.md). **Hemavan → Abisko** food is bought there, with parcels to Kvikkjokk and Ritsem — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md). **Optional:** [Kolåsen depot](./resupply-2027.md) after Storlien, if you still want food off the sled early.
+**§2 box:** posted Grövelsjön → Storlien — [food-section2-2027.md](./food-section2-2027.md). **§3 box:** posted Grövelsjön → Gäddede — [food-section3-2027.md](./food-section3-2027.md). **Hemavan** food stops at **Jäckvik**. **ICA Jäckvik** covers the trip until **Ritsem**. The companions bring the Ritsem → Abisko food — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md). **Optional:** [Kolåsen depot](./resupply-2027.md) after Storlien, if you still want food off the sled early.
 
 ---
 
@@ -157,7 +158,7 @@ Buy on trail — **8–10 days food** typical after Storlien; **§1** is [food-s
 | **§1 Grövelsjön → Storlien** | [§1 food](./food-section1-2027.md) from **NL** · [D1 pulk weight](./pulk-weight-2027.md) **~29.9 kg** · Hamra backup |
 | **§2 → Gäddede** | Long food carry; depot option |
 | **§3 Lapplandsleden** | Steady rhythm; fuel at Gäddede/Hemavan |
-| **§4 → Kvikkjokk** | Heavy + **fuel critical** |
+| **§4 → Kvikkjokk** | **Fuel critical** at Hemavan · food heavy leaving **Jäckvik** |
 | **§5 Kvikkjokk → Ritsem** | **All fuel** for shop-less days; dense food |
 | **§5b KL → Abisko** | Hut kitchens · **very little** stove fuel |
 | **§6 Abisko → Pältsa** | **Max shop load**; DNT huts = **no food, no fuel** |

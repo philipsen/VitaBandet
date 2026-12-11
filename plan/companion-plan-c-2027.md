@@ -75,7 +75,7 @@ Arrival **Sat 27 Mar** is **påskafton**. Länstrafiken runs **långfredag** and
 | **44** | Sat 20 Mar | 11 | past Vindelåforsen | Tent |
 | **45** | Sun 21 Mar | 21 | past Hobacken | Tent |
 | **46** | Mon 22 Mar | 21 | **Adolfström** · **D** | Handelsbod · phone ahead |
-| **47** | Tue 23 Mar | 21 | **Jäckvik** · **W** | Pass **Pieljekaise** · not a night · ICA food, skip fuel |
+| **47** | Tue 23 Mar | 21 | **Jäckvik** · **D** | **ICA Nära** · food shop · skip fuel |
 | **48** | Wed 24 Mar | 24 | Rapadalen west | Tent |
 | **49** | Thu 25 Mar | 22 | toward Kvikkjokk | Tent |
 | **50** | Fri 26 Mar | 22 | Barkajahka | Tent · långfredag |

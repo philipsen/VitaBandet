@@ -25,11 +25,11 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 
 | Status | Item | Qty | Spec / model | Est. | Where | Notes |
 |--------|------|-----|--------------|------|-------|-------|
-| 🔧 | **Long skins** — reglue | 1 pair | Existing full-length | ~€0–30 | Home | Strip + reglue · [skins](./gear-considerations-2027.md#climbing-skins) |
+| ✅ | **Long skins** | 1 pair | Existing full-length | — | ✓ | No reglue |
 | ✅ | Skin wax | 1 | Pomoca bicolor stick | — | ✓ owned | |
 | ✅ | Skin glue tube | 1 | Small | — | ✓ owned | Field patches only |
 
-**Or** 🔧 replace long pair if fabric worn — budget **~€150–250** new full-length instead of reglue.
+No reglue and no new pair.
 
 ---
 
@@ -49,14 +49,14 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 | ✅ | **Power bank** | 1 | **Anker Zolo 20k · 30 W** (A1689) | — | ✓ owned | On trail only · **2nd at home** · recall SN · [anker.com/rc2506](https://www.anker.com/rc2506) |
 | ✅ | **Wall charger** | 1 | **Anker 100 W · 3 Ports · Smart Display** (B121BGZ1) | — | ✓ owned | Resupply / hut · 1.5 m C–C in box |
 | ✅ | **USB-C cables** | 3 | Braided **30–60 cm** C–C | — | ✓ owned | Armor · bank / wall · Fairbuds |
-| ✅ | **micro-USB cable** | 1 | Short **C→micro** or A→micro | — | ✓ owned | **66i** + **Storm 500-R** (share) |
+| ✅ | **micro-USB cable** | 1 | Short **C→micro** or A→micro | — | ✓ owned | **Storm 500-R** |
 | ✅ | **Phone** | 1 | **Ulefone Power Armor 14 Pro** | — | ✓ owned | OsmAnd backup · **~358 g** · 10k mAh · **18 W** · ★/hut charge only · [power](./power-plan-2027.md) |
 | ✅ | **Suunto Vertical 2** | 1 | Steel **87 g** (or Ti **74 g**) | — | ✓ owned | Primary on-trail nav · [power](./power-plan-2027.md) |
 | ✅ | **Headlamp** | 1 | **BD Storm 500-R** | — | ✓ owned | **120 g** · 500 lm · IP67 · **micro-USB** · [headlamp](./gear-considerations-2027.md#headlamp-usb) |
-| 🛒 | **Garmin inReach plan** | 1 | On **66i** or **Mini 2** | ~€15–50/mo | Garmin | Activate before departure · track-only · [consider Mini 2](./gear-considerations-2027.md#inreach--66i-vs-mini-2--consider-replace) |
+| 🔧 | **inReach Mini 2** | 1 | On loan | — | | The inReach unit. Transfer the subscription. Send **10 min**. **GPSMAP 66i** stays home |
 | ✅ | Suunto Vertical 2 **charge cable** | 1 | Proprietary | incl. | With watch | Comes in box |
 
-**Owned (no buy):** GPSMAP 66i ✓ · **Armor 14 Pro** ✓ · OsmAnd+ ✓ · **Topo GPS** SE+NO ✓ · CO detector ✓ · **1× Anker Zolo 20k** (on trail) ✓ · **Anker 100 W wall** ✓ · **3× USB-C cables** ✓ · Kindle ✓ (charges on existing **USB-C**) · **no Fairphone for 2027**
+**Owned (no buy):** **GPSMAP 66i** ✓ (stays home — not the inReach) · **Armor 14 Pro** ✓ · OsmAnd+ ✓ · **Topo GPS** SE+NO ✓ · CO detector ✓ · **1× Anker Zolo 20k** (on trail) ✓ · **Anker 100 W wall** ✓ · **3× USB-C cables** ✓ · Kindle ✓ (charges on existing **USB-C**) · **no Fairphone for 2027**
 
 **Power plan:** [power-plan-2027.md](./power-plan-2027.md)
 
@@ -66,8 +66,8 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 
 | Status | Item | Qty | Spec / model | Est. | Where | Notes |
 |--------|------|-----|--------------|------|-------|-------|
-| 🛒 | **Ski socks** | 4–5 | Heavy merino · over-calf | ~€60–100 | Bever · Woolpower · Falke | [socks/VBL](./gear-considerations-2027.md#socks--vbl) |
-| 🛒 | Camp socks | 1–2 | Thin merino | ~€15–30 | Same | For booties |
+| ✅ | **Ski socks** | — | Pairs you have | — | ✓ | Not buying more |
+| ✅ | Camp socks | — | Pairs you have | — | ✓ | Not buying more |
 | ✅ | **VBL liners** | 1 | Vapor-barrier sock | — | ✓ owned | trial on shakedown · [VBL](./gear-considerations-2027.md#vbl-liners) |
 | ✅ | **Down booties** | 1 pair | **Rab Down Hut Slipper** | — | ✓ owned | Tent / hut · ~198 g catalog · [booties](./gear-considerations-2027.md#down-booties-camp) |
 | ✅ | **Sunglasses** | 1 | **Julbo Shield** **Reactiv High Contrast 0–4** | — | ✓ owned | Cat **0–4** · goggles still for storm · [sunglasses](./gear-considerations-2027.md#sunglasses--goggles) |
@@ -111,7 +111,7 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 | ✅ | **Norway** Kartverket 1:50k | — | ✓ owned · [Norway](https://www.topo-gps.com/topographic-map-of-norway/) |
 | 🔧 | Offline tiles · Band corridor | — | Download on wifi · import `2027.GPX` to pull tiles · [IG workflow](./gear-considerations-2027.md#instagram--days-track-in-topo-gps) |
 
-**Do not** GPS-record ski days in Topo GPS. Import the **66i** (tent) or **Suunto** (★ wifi) GPX, screenshot, post when you have signal.
+**Do not** GPS-record ski days in Topo GPS. Import the **Mini 2** track (tent, a point every **10 min**) or the **Suunto** GPX (★ wifi), screenshot, post when you have signal.
 
 ### Owned 1:50k (Calazo KL / Padjelanta)
 
@@ -134,9 +134,9 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 | Status | Item | Notes |
 |--------|------|-------|
 | ✅ | **Shell jacket + pants** | Owned — hardshell for wind/precip |
-| ❓ | Mid fleece | Inventory shows ? |
-| ❓ | Softshell / touring pants | Inventory shows ? |
-| ❓ | Sunscreen · **goggles** | Sunglasses = **Shield 0–4** ✓ · goggles still needed for storm |
+| ✅ | Mid fleece | Owned |
+| ✅ | Softshell / touring pants | Owned |
+| ✅ | **Goggles** | Winter pair owned. Sunglasses = **Shield 0–4** ✓ |
 | ✅ | Tent repair kit | Included with **Nammatj** (Nallo kit with spare) |
 | ❓ | Duct tape on pole | ? |
 
@@ -146,7 +146,7 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 
 | Status | Item | Qty | Est. | Notes |
 |--------|------|-----|------|-------|
-| ⏸ | **inReach Mini 2** | 0–1 | ~€300–400 | Consider **replace 66i** — track-only · −140 g · less Wh · [66i vs Mini 2](./gear-considerations-2027.md#inreach--66i-vs-mini-2--consider-replace) |
+| 🔧 | **inReach Mini 2** | 1 | — | On loan. The inReach unit, not the GPSMAP 66i. Transfer the subscription. Send **10 min**. Do not buy one |
 | ⏸ | Long skins **replace** (vs reglue) | 1 pair | ~€150–250 | If fabric worn |
 
 ---
@@ -170,7 +170,7 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 | Fairbuds XL · Kindle | ✅ Own (user) |
 | **Food** | Buy **on trail** · [resupply](./resupply-2027.md) |
 | **Alkylate** | Fill bottles at home · resupply on route |
-| **XLite to Abisko** | Ship to STF Abisko D62 — logistics, not purchase |
+| **XLite** | Stays home. **Ultra 7R** the whole trip. No Abisko parcel |
 
 ---
 
@@ -178,10 +178,10 @@ Consolidated shopping list from [gear-inventory-2027.md](./gear-inventory-2027.m
 
 | When | Do |
 |------|-----|
-| **Now–autumn 2026** | Poles ✓ · spare baskets ✓ · **VBL** ✓ · **Shield 0–4** ✓ · skin reglue (wax/glue ✓) · **Storm 500-R** ✓ · **Calazo** ✓ · **Topo GPS** packs ✓ · OsmAnd on Armor · sync Vertical 2 · **Nammatj** pitch practice |
-| **Autumn 2026** | Merino ski socks · camp socks · **booties** ✓ · **Sirex** ✓ · shakedowns (incl. VBL + Shield + booties) · Suunto route practice |
-| **Jan 2027** | inReach plan live · OsmAnd `2027.GPX` on Armor · **all** Suunto routes loaded **at home** · Topo GPS tiles + **66i → Topo GPS** shakedown |
-| **Feb 2027** | Alkylate fill · last gaps |
+| **Done** | Poles ✓ · baskets ✓ · **VBL** ✓ · **Shield** ✓ · goggles ✓ · fleece ✓ · touring pants ✓ · yellow **Blue Ice** day pack ✓ · skins, no reglue |
+| **Before departure** | Transfer the inReach subscription onto the loaned **Mini 2** (not the GPSMAP 66i) · fill alkylate |
+| **Done** | Ribbon **registered** |
+| **Not doing** | Shakedown · extra sock buy · offline-tile download · alkylate phone calls · cooking board · XLite parcel · spare binding · **IKEA Frakta** · storm face piece |
 
 ---
 

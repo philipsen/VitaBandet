@@ -1,6 +1,6 @@
 # Companion plan A — Grövelsjön → Storlien · Feb 2027
 
-Trip for the **section-1 companion**: ski **~9 days** with you (shared tent + stove), night in **Storlien**, morning train to **Mora**, drive the car home. You continue **solo** north with the shared kit.
+Trip for the **section-1 companion**: ski **~9 days** with you (shared tent + stove), night in **Storlien**, then train and bus back to the car at **Grövelsjön** and drive it home. You continue **solo** north with the shared kit.
 
 **Full day detail:** [dag-for-dag-2027.md](./dag-for-dag-2027.md) §1  
 **Transport / car / bus:** [transport-considerations-2027.md](./transport-considerations-2027.md)  
@@ -19,21 +19,19 @@ Trip for the **section-1 companion**: ski **~9 days** with you (shared tent + st
 |--|--|
 | **Role** | Companion · **not** full Bandet |
 | **Ski** | **Grövelsjön → Storlien** · **~156 km** · **D1–D9** |
-| **Dates** | Arrive **13–14 Feb** · ski **15–23 Feb** · home **~24–26 Feb** |
+| **Dates** | Arrive **3–4 Feb** · ski **5–13 Feb** · train **14 Feb** · home **~14–16 Feb** |
 | **Mode** | Ski + **own pulk** · **one shared tent** · **one shared stove** |
-| **After Storlien** | **Night in Storlien** · morning train → **Mora** → drive car **NL** |
+| **After Storlien** | **Night in Storlien** · morning train to **Mora**, bus **396** to the car at **Grövelsjön**, drive **NL** |
 | **You** | Continue Bandet solo from **D10** (Storlien rest, then north; keep tent + stove) |
 
 ```text
-NL ──(shared drive)──► Mora (park)
+NL ──(shared drive)──► Grövelsjön (leave the car)
                           │
-                          ├── 396 bus ──► Grövelsjön (both)
-                          │                    │
-                          │                    └── ski D1–D9 ──► Storlien (23 Feb)
-                          │                                          │
-                          │                     companion ◄── train ─┘
-                          │                            │
-                          └◄──── drive car to NL ──────┘
+                          └── ski D1–D9 ──► Storlien (13 Feb)
+                                                │
+                           companion ◄── train + 396
+                                │
+                                └── drive the car home
 ```
 
 ---
@@ -42,15 +40,15 @@ NL ──(shared drive)──► Mora (park)
 
 | Date | Companion |
 |------|-----------|
-| **~11–12 Feb** | Drive NL → Mora with you (1–2 overnight stops) |
-| **13 or 14 Feb** | Park car · **396** (or taxi) → Grövelsjön · night Sjöstugan / STF (**no STF restaurant** winter 2027 — eat village) |
-| **15 Feb · D1** | Start Bandet · Hävlingestugorna |
-| **16–22 Feb · D2–D8** | On track with you (see day table) |
-| **23 Feb · D9** | Arrive **Storlien** · shop / shower · **night H** |
-| **24 Feb** (or 25) | **Morning train** → Mora · collect car |
-| **24–26 Feb** | Drive Mora → NL |
+| **~1–2 Feb** | Drive NL → Grövelsjön with you (1–2 overnight stops). **No ferry reservation** |
+| **3 or 4 Feb** | Leave the car at Grövelsjön · night there (**no reservation** · **no STF restaurant** winter 2027 — eat village) |
+| **5 Feb · D1** | Start Bandet · Hävlingestugorna |
+| **6–12 Feb · D2–D8** | On track with you (see day table) |
+| **13 Feb · D9** | Arrive **Storlien** · shop / shower · **night H** |
+| **14 Feb** | **Morning train** → Mora, then bus **396** back to the car. **No advance ticket** |
+| **14–16 Feb** | Drive Grövelsjön → NL |
 
-**Slack:** weather may delay Storlien by **1–2 days** — keep train/car flexible · parking booked **through ~28 Feb**. If you cannot drive the car home, tell the skier ASAP so Mora parking can extend to **late Apr** (see transport **Case 2**).
+**Slack:** weather may delay Storlien by **1–2 days** — buy the train in Storlien. If you cannot drive the car home, tell the skier ASAP so the car can stay at Grövelsjön until **late Apr**.
 
 ---
 
@@ -60,16 +58,16 @@ Same camps as main plan. Distances from [dag-for-dag](./dag-for-dag-2027.md).
 
 | Day | Date | km | Camp / stop | Companion notes |
 |-----|------|-----|-------------|-----------------|
-| — | 13–14 Feb | — | **Grövelsjön** | Unpack · shop · register if needed · early night |
-| **1** | Mon 15 Feb | 11 | Hävlingestugorna | Easy start · **full carry** to Storlien · your food [§1](./food-section1-2027.md) |
-| **2** | Tue 16 Feb | 17 | STF Rogen area | Hut **closed** mid-Feb — **shared tent** |
-| **3** | Wed 17 Feb | 21 | Broktjärnskojan | Raststuga or shared tent · mostly flat |
-| **4** | Thu 18 Feb | 10 | **Trailangel · Tänndalen** | Direct descent · Hamra is off the route |
-| **5** | Fri 19 Feb | 20 | Ramundberget west | Via Svalåtjärn · wild **T** · shared tent |
-| **6** | Sat 20 Feb | 19 | 4 km past Fältjägaren | Shared tent |
-| **7** | Sun 21 Feb | 18 | 10 km past Helags | STF closed — **T** on the track |
-| **8** | Mon 22 Feb | 19 | Enkälen rastskydd | Tent beside the shelter · Sylarna passed, STF closed |
-| **9** | Tue 23 Feb | 21 | **Storlien** · **D** · **H** | Pass Blåhammaren (closed, no camp) · end ski · night in town |
+| — | 3–4 Feb | — | **Grövelsjön** | Unpack · shop · early night. **No reservation** |
+| **1** | Fri 5 Feb | 11 | Hävlingestugorna | Easy start · **full carry** to Storlien · your food [§1](./food-section1-2027.md) |
+| **2** | Sat 6 Feb | 17 | STF Rogen area | Hut **closed** — **shared tent** |
+| **3** | Sun 7 Feb | 21 | Broktjärnskojan | Raststuga or shared tent · mostly flat |
+| **4** | Mon 8 Feb | 10 | **Trailangel · Tänndalen** | Direct descent · Hamra is off the route |
+| **5** | Tue 9 Feb | 20 | Ramundberget west | Via Svalåtjärn · wild **T** · shared tent |
+| **6** | Wed 10 Feb | 19 | 4 km past Fältjägaren | Shared tent |
+| **7** | Thu 11 Feb | 18 | 10 km past Helags | STF closed — **T** on the track |
+| **8** | Fri 12 Feb | 19 | Enkälen rastskydd | Tent beside the shelter · Sylarna passed, STF closed |
+| **9** | Sat 13 Feb | 21 | **Storlien** · **D** · **H** | Pass Blåhammaren (closed, no camp) · end ski · night in town |
 
 **Hard days for companion:** **D5** (climb past Svalåtjärn, ↑555 m) · **D8** (climb) · alpine **D7–D8** (cold / wind — stick together) · **D9** is the long descent into Storlien (↓804 m).
 
@@ -77,7 +75,7 @@ Same camps as main plan. Distances from [dag-for-dag](./dag-for-dag-2027.md).
 |-------|-------|------|
 | Before D1 | Grövelsjön | **STF Grövelsjön** / Sjöstugan |
 | D1 | Hävlingestugorna | **Länsstyrelsen** — 4- and 6-bed cabins · stugvärd mid-Feb–end Apr · sauna · book Länsstyrelsen (not STF) |
-| D2 | Rogen | **STF Rogen closed** 16 Feb (2026 winter from ~27 Feb) — tent |
+| D2 | Rogen | **STF Rogen closed** in early February — tent |
 | D3 | Broktjärnskojan | **Länsstyrelsen** rast/nödstuga — stove and benches, no booking · or tent |
 | D4 | Trailangel · Tänndalen | On the direct line (Rörosvägen, Tänndalsvallen) · Hamra is ~5 km west, off the route |
 | D5–D6 | Band track · 4 km past Fältjägaren | Tent (Fältjägaren is a waypoint, not a staffed stay) |
@@ -124,16 +122,16 @@ Companion does **not** need Abisko-leg fuel. In Storlien, buy **2 L** alkylate f
 
 ---
 
-## Exit — Storlien → Mora → NL
+## Exit — Storlien → Grövelsjön → NL
 
-### Storlien (D9 / 23 Feb)
+### Storlien (D9 / 13 Feb)
 
 Night in Storlien after the ski day. Morning train the next day toward Mora.
 
 - Book **H**: **Högfjällshotell** · STF Storliens fjällgård is the hostel alternative  
 - Shower · dry kit · pack pulk for **train** (soft bag)  
-- Confirm **morning SJ / Norrtåg** Storlien → Östersund → Mora  
-- **Vasalopps** week starts ~**20 Feb** — Mora busy **after** you ski; companion return **24–26 Feb** may hit crowds — book train early
+- **Morning SJ / Norrtåg** Storlien → Östersund → Mora — **no advance ticket**. Buy it in Storlien  
+- **Vasalopps** week starts ~**20 Feb** — Mora can be busy on the drive home
 
 You keep the **shared tent and stove** and continue solo **D10**. Companion leaves with personal kit only.
 
@@ -151,8 +149,8 @@ You keep the **shared tent and stove** and continue solo **D10**. Companion leav
 
 | | Notes |
 |--|-------|
-| Collect | Mora parking spot · keys + insurance as driver |
-| Drive | Mora → NL · winter · **1–2 nights** on road |
+| Collect | The car at **Grövelsjön**, after train to Mora and bus **396**. Keys + insurance as driver |
+| Drive | Grövelsjön → NL · winter · **1–2 nights** on road |
 | Check-in | Message you on inReach / agreed contact when car is moving |
 
 **Bail options (before Storlien):** Funäsdalen / Tänndalen road · bus toward Mora · skip remaining ski days if injured/weather — car still recoverable.
@@ -175,10 +173,10 @@ You keep the **shared tent and stove** and continue solo **D10**. Companion leav
 
 ### Travel (NL → Mora → Grövelsjön)
 
-- [ ] Winter driving kit · ferry/bridge booked if needed  
+- [ ] Winter driving kit · **ferry needs no reservation**  
 - [ ] Ski bag · pulk packed for **396** hold (or taxi)  
 - [ ] **No fuel on bus**  
-- [ ] Night Grövelsjön booked  
+- [x] **Grövelsjön night** — **no reservation**  
 
 ### On trail (D1–D9)
 
@@ -192,7 +190,7 @@ You keep the **shared tent and stove** and continue solo **D10**. Companion leav
 
 - [ ] Drive-home clothes · shoes  
 - [ ] Phone chargers · snacks for long drive  
-- [ ] Morning train ticket Storlien → Mora (or buy in Storlien)  
+- [x] **Train Storlien → Mora** — **no advance ticket**. Buy it in Storlien  
 
 ---
 
