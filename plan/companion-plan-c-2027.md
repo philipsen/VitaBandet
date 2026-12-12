@@ -72,12 +72,12 @@ Arrival **Sat 27 Mar** is **påskafton**. Länstrafiken runs **långfredag** and
 | **41** | Wed 17 Mar | 19 | **STF Tärnasjö** | Hut |
 | **42** | Thu 18 Mar | 11 | **STF Serve** | Hut · open 26 Feb – 2 May |
 | **43** | Fri 19 Mar | 21 | **Ammarnäs** · **D** | **Quit:** STF Wärdshus · bus **341** Sat 20 Mar |
-| **44** | Sat 20 Mar | 11 | past Vindelåforsen | Tent |
-| **45** | Sun 21 Mar | 21 | past Hobacken | Tent |
+| **44** | Sat 20 Mar | 11 | **Höbäcken** | Tent |
+| **45** | Sun 21 Mar | 21 | **Sjnulttjie** | Tent |
 | **46** | Mon 22 Mar | 21 | **Adolfström** · **D** | Handelsbod · phone ahead |
 | **47** | Tue 23 Mar | 21 | **Jäckvik** · **D** | **ICA Nära** · food shop · skip fuel |
-| **48** | Wed 24 Mar | 24 | Rapadalen west | Tent |
-| **49** | Thu 25 Mar | 22 | toward Kvikkjokk | Tent |
+| **48** | Wed 24 Mar | 24 | **Vuonatjviken** | Tent |
+| **49** | Thu 25 Mar | 22 | **Duolbbavárddo** | Tent |
 | **50** | Fri 26 Mar | 22 | Barkajahka | Tent · långfredag |
 | **51** | Sat 27 Mar | 24 | **Kvikkjokk** · **D** | **STF** · påskafton · bus **Tue 30 Mar 05:25** |
 | **52** | Sun 28 Mar | — | **Kvikkjokk** · **R** | Påskdagen |

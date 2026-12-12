@@ -680,9 +680,9 @@
   </wpt>
   <wpt lat="66.03928" lon="16.21013">
     <time>2026-06-02T11:50:48Z</time>
-    <name>D44 · past Vindelåforsen</name>
-    <cmt>Section 4 · 2027-03-20 · cum 727 km · T · 8 km past Vindelåforsen</cmt>
-    <desc>Section 4 · 2027-03-20 · cum 727 km · T · 8 km past Vindelåforsen</desc>
+    <name>D44 · Höbäcken</name>
+    <cmt>Section 4 · 2027-03-20 · cum 727 km · T · Höbäcken</cmt>
+    <desc>Section 4 · 2027-03-20 · cum 727 km · T · Höbäcken</desc>
     <sym>Campground</sym>
     <type>user</type>
     <extensions>
@@ -717,9 +717,9 @@
   </wpt>
   <wpt lat="66.19349003769457" lon="16.379730021581054">
     <time>2026-06-02T11:50:48Z</time>
-    <name>D45 · past Hobacken</name>
-    <cmt>Section 4 · 2027-03-21 · cum 748 km · T · 12 km past Hobacken</cmt>
-    <desc>Section 4 · 2027-03-21 · cum 748 km · T · 12 km past Hobacken</desc>
+    <name>D45 · Sjnulttjie</name>
+    <cmt>Section 4 · 2027-03-21 · cum 748 km · T · Sjnulttjie</cmt>
+    <desc>Section 4 · 2027-03-21 · cum 748 km · T · Sjnulttjie</desc>
     <sym>Campground</sym>
     <type>user</type>
     <extensions>
@@ -774,9 +774,9 @@
   </wpt>
   <wpt lat="66.505975099280477" lon="17.239124374464154">
     <time>2026-06-02T11:50:48Z</time>
-    <name>D48 · Rapadalen west</name>
-    <cmt>Section 4 · 2027-03-24 · cum 814 km · T · Sarek views</cmt>
-    <desc>Section 4 · 2027-03-24 · cum 814 km · T · Sarek views</desc>
+    <name>D48 · Vuonatjviken</name>
+    <cmt>Section 4 · 2027-03-24 · cum 814 km · T · Vuonatjviken</cmt>
+    <desc>Section 4 · 2027-03-24 · cum 814 km · T · Vuonatjviken</desc>
     <sym>Campground</sym>
     <type>user</type>
     <extensions>
@@ -812,7 +812,7 @@
   </wpt>
   <wpt lat="66.623589377850294" lon="17.377637000754476">
     <time>2026-06-02T11:50:48Z</time>
-    <name>D49 · Approach Kvikjock</name>
+    <name>D49 · Duolbbavárddo</name>
     <sym>Campground</sym>
     <type>user</type>
     <extensions>

@@ -39,7 +39,7 @@ Commercial **campings / ställplatser** and **STF tält + serviceavgift** (membe
 | **41** | **STF Tärnasjö** | — | **H** · staffed Kungsleden hut |
 | **42** | **STF Serve** | — | **H** · staffed Kungsleden hut |
 | **43** | **Ammarnäs** · **D** | **[Ammarnäs Fritidscenter](https://www.ammarnasfritidscenter.com/)** — tent **150 kr**/night, pitch **300 kr**/night incl. el + service house | **STF Ammarnäs Wärdshus** |
-| **44** | 8 km past **Vindelåforsen** | — | **T** on the track · 9 km before **Hobacken** |
+| **44** | **Höbäcken** | — | **T** on the track |
 | **46** | **Adolfström** · **D** | **[Adolfström Camping](https://adolfstromcamping.se/)** — phone first | **Handelsbod & Fjällgård** · cabin or tent · call ahead |
 | **51** | **STF Kvikkjokk** · **D** | **No campsite** — wild **T** only | Paid shower **~70 kr**/30 min in external building; restaurant/café/shop |
 | **56** | **Saltoluokta** **W** (east) | Optional **east detour** only: **STF Saltoluokta** tent ≥100 m + service fee; nearest **husvagn** often **Stora Sjöfallet** (STF FAQ) | Plan passes **väster om** — do not need to visit |
@@ -114,12 +114,12 @@ Per [regler](https://www.vitagronabandet.se/infor-turen/regler/) — six places;
 | 41 | 17 Mar | Tärnasjö · H | 19 | 684 | 161 | 132 |
 | 42 | 18 Mar | Serve · H | 11 | 695 | 129 | 167 |
 | 43 | 19 Mar | Ammarnäs · D | 21 | 716 | 44 | 338 |
-| 44 | 20 Mar | past Vindelåforsen | 11 | 727 | 96 | 7 |
-| 45 | 21 Mar | past Hobacken | 21 | 748 | 501 | 263 |
+| 44 | 20 Mar | Höbäcken | 11 | 727 | 96 | 7 |
+| 45 | 21 Mar | Sjnulttjie | 21 | 748 | 501 | 263 |
 | 46 | 22 Mar | Adolfström · D | 21 | 769 | 124 | 384 |
 | 47 | 23 Mar | Jäckvik · D | 21 | 790 | 444 | 475 |
-| 48 | 24 Mar | Rapadalen west | 24 | 814 | 312 | 176 |
-| 49 | 25 Mar | Approach Kvikjock · D | 22 | 836 | 292 | 199 |
+| 48 | 24 Mar | Vuonatjviken | 24 | 814 | 312 | 176 |
+| 49 | 25 Mar | Duolbbavárddo | 22 | 836 | 292 | 199 |
 | 50 | 26 Mar | Barkajahka | 22 | 858 | 233 | 280 |
 | 51 | 27 Mar | Kvikkjokk · D | 24 | 882 | 446 | 756 |
 | 52 | 28 Mar | Kvikkjokk · R | 0 | 882 | 0 | 0 |
@@ -568,21 +568,21 @@ Into **Ammarnäs** (~65.956°N, 16.209°E). **Handlar'n** if you want a top-up. 
 |-----|-------|
 | **H** | **D** · village |
 
-#### Day 44 · Sat 20 Mar · 11 km (cum 727) · ↑96 m ↓7 m · past Vindelåforsen
+#### Day 44 · Sat 20 Mar · 11 km (cum 727) · ↑96 m ↓7 m · Höbäcken
 
-Leave **Ammarnäs**. Pass **Vindelåforsen** and camp **8 km** further on, about **9 km** before **Hobacken** (~66.039°N, 16.210°E). Tent on the track.
-
-| Acc | Notes |
-|-----|-------|
-| **T** | On track · 9 km before Hobacken |
-
-#### Day 45 · Sun 21 Mar · 21 km (cum 748) · ↑501 m ↓263 m · past Hobacken
-
-Pass **Hobacken** and camp **12 km** further, still before the **Hornavan** ice (~66.193°N, 16.380°E).
+Leave **Ammarnäs**. Pass **Vindelåforsen** and camp at **Höbäcken** (~66.039°N, 16.210°E). Tent on the track.
 
 | Acc | Notes |
 |-----|-------|
-| **T** | On track · 12 km past Hobacken |
+| **T** | **Höbäcken** |
+
+#### Day 45 · Sun 21 Mar · 21 km (cum 748) · ↑501 m ↓263 m · Sjnulttjie
+
+Pass **Höbäcken** and camp at **Sjnulttjie**, still before the **Hornavan** ice (~66.193°N, 16.380°E).
+
+| Acc | Notes |
+|-----|-------|
+| **T** | **Sjnulttjie** |
 
 #### Day 46 · Mon 22 Mar · 21 km (cum 769) · ↑124 m ↓384 m · Adolfström · **D**
 
@@ -600,18 +600,18 @@ Pass **Pieljekaisestugan** — day room open, not a night — and continue to **
 |-----|-------|
 | **T** | **D** · ICA until Ritsem · skip fuel |
 
-#### Day 48 · Wed 24 Mar · 24 km (cum 814) · ↑312 m ↓176 m · Rapadalen west
+#### Day 48 · Wed 24 Mar · 24 km (cum 814) · ↑312 m ↓176 m · Vuonatjviken
 
-West side **Rapadalen** — gateway to Sarek views. Exposed sections; respect wind.  
+Camp at **Vuonatjviken**, on the west side of **Rapadalen** — gateway to Sarek views. Exposed sections; respect wind.  
 Pulk weight felt on small climbs.
 
 | Acc | Notes |
 |-----|-------|
 | **T** | |
 
-#### Day 49 · Thu 25 Mar · 22 km (cum 836) · ↑292 m ↓199 m · Approach Kvikjock · **D**
+#### Day 49 · Thu 25 Mar · 22 km (cum 836) · ↑292 m ↓199 m · Duolbbavárddo
 
-**Kaitumjaure** and surrounding lakes. Classic Jokkmokk-Kvikkjokk winter country.  
+Camp at **Duolbbavárddo**. **Kaitumjaure** and the surrounding lakes. Classic Jokkmokk-Kvikkjokk winter country.  
 Near STF network.
 
 | Acc | Notes |
