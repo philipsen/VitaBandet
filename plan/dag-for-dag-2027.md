@@ -151,7 +151,7 @@ Per [regler](https://www.vitagronabandet.se/infor-turen/regler/) — six places;
 ## Section 1 — Grövelsjön → Storlien (156 km · days 1–10)
 
 *Härjedalen → Jämtland alpine (Helags / Sylarna väster om — Band track does not pass STF Vålådalen).*
-**Fri 5 Feb – Sun 14 Feb** · **156 km** · full carry from **NL** to Storlien — [food-section1-2027.md](./food-section1-2027.md) · pulk **~29.9 kg** — [pulk-weight-2027.md](./pulk-weight-2027.md).
+**Fri 5 Feb – Sun 14 Feb** · **156 km** · full carry from **NL** to Storlien — [food-section1-2027.md](./food-section1-2027.md) · pulk **~28.2 kg** — [pulk-weight-2027.md](./pulk-weight-2027.md).
 **Camp waypoints (D1–D9):** pins in [`2027.GPX`](../tracks/2027.GPX). D10 is the Storlien rest, same place as D9.
 
 **Crux:** D3 ends at **Broktjärnskojan** (21 km, ↑181 m). D4 descends into Tänndalen (10 km, ↓443 m). D5 climbs past Svalåtjärn (20 km, ↑555 m). **D7–D8** are alpine. Blåhammaren is passed on **D9** (no camp) and is **closed until 5 Mar**. No kitchen.
@@ -165,7 +165,7 @@ These days are 11–21 km. At about 3.5 km/h they fit February daylight. Exposur
 **D** at **STF Grövelsjön** (Ribbon already registered, final pulk check) — then leave on **Södra Kungsleden** north toward **Långfjället** and **Hävlingen**. **Winter 2027:** station **open**, **restaurant + sauna closed** (renovation) — eat **Sjöstugan / Storsätern**; shop **Fjällbua**. See [stf-openings-2027.md](./stf-openings-2027.md).  
 **Camping (night before / after):** **Sjöstugan** or STF Grövelsjön tent + service fee — see [camping reference](#camping-near-huts--resupply-reference).
 
-Camp near **Hävlingestugorna** (**62.185°N, 12.390°E** · Länsstyrelsen · five 4-bed cabins + one 6-bed · stugvärd mid-Feb–end Apr · sauna · book via Länsstyrelsen). **Your food:** full carry from **NL** to Storlien — [food-section1-2027.md](./food-section1-2027.md) · pulk **~29.9 kg** — [pulk-weight-2027.md](./pulk-weight-2027.md). Companion food is the same breakfast and lunch, plus D3 and D4 cooked for two and four freeze-dried dinners, on their sled.
+Camp near **Hävlingestugorna** (**62.185°N, 12.390°E** · Länsstyrelsen · five 4-bed cabins + one 6-bed · stugvärd mid-Feb–end Apr · sauna · book via Länsstyrelsen). **Your food:** full carry from **NL** to Storlien — [food-section1-2027.md](./food-section1-2027.md) · pulk **~28.2 kg** — [pulk-weight-2027.md](./pulk-weight-2027.md). Companion food is the same breakfast and lunch, plus D3 and D4 cooked for two and four freeze-dried dinners, on their sled.
 
 | Acc | Notes |
 |-----|-------|

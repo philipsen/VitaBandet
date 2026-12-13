@@ -276,7 +276,7 @@ Source of truth is still **screenshot + Notes**, not the IG draft.
 | **Calazo 1:100k** ★ | **Owned** — skip #5–7 (1:50k) · whiteout / battery death |
 | **Gaia / Avenza** | Skip as primary for full route |
 
-**Hierarchy:** **Suunto** (skiing · primary map) → **OsmAnd** (occasional backup · camp) → **Mini 2** (inReach track **10 min** · SOS) → **Calazo + compass**.
+**Hierarchy:** **Suunto** (skiing · primary map) → **Galaxy Tab A11** (evening map + blog · tent) → **OsmAnd** on the Armor (occasional backup) → **Mini 2** (inReach track **10 min** · SOS) → **Calazo + compass**. The Kindle stays home. Tablet charge and the evening session: [power plan](./power-plan-2027.md#galaxy-tab-a11).
 
 ### Paper maps — Calazo 1:100k + owned 1:50k
 
@@ -313,8 +313,9 @@ Source of truth is still **screenshot + Notes**, not the IG draft.
 | Item | Qty | Notes |
 |------|-----|-------|
 | Power bank 20k USB-C PD | **1** ✓ | **Anker Zolo 20k · 30 W** — warm in jacket · **2nd bank stays home** |
-| **Anker 100 W · 3 ports · Smart Display** | 1 ✓ | Resupply — bank + phone overnight |
-| USB-C cables (braided) | **3** ✓ | Armor · bank · Fairbuds / CO / Kindle |
+| **Galaxy Tab A11** · 8.7" | **1** ✓ | Evening map + blog · **335 g** · dry bag · pulk top · ★/hut charge · **not** from the Zolo · replaces Kindle |
+| **Anker 100 W · 3 ports · Smart Display** | 1 ✓ | Resupply — bank + phone + tablet overnight |
+| USB-C cables (braided) | **3** ✓ | Armor · bank · Fairbuds / CO / **Tab A11** |
 | **USB headlamp** | **1** | ✓ **Storm 500-R** — see [headlamp](#headlamp-usb) |
 | **micro-USB cable** | **1** ✓ | **Storm** |
 
@@ -326,7 +327,7 @@ Charge at every **★** resupply; sleep with phone + one bank in bag foot on col
 
 **Status:** **Owned** — **1× Anker Zolo 20k · 30 W** (A1689) on trail ✓ · **2nd Zolo at home** · **Anker 100 W · 3 Ports · Smart Display** (B121BGZ1) ✓ · **3× USB-C cables** ✓ · short **micro-USB** ✓ · **Armor 14 Pro** ✓ · **Storm 500-R** ✓. **Still need:** inReach plan. **No Fairphone for 2027.**
 
-**Job:** Keep the **Mini 2**, **Armor 14 Pro**, and **USB headlamp** alive between shops (**~8–10 days** typical; Padjelanta longer). The Mini 2 sends every **10 min**.
+**Job:** Keep the **Mini 2**, **Armor 14 Pro**, and **USB headlamp** alive between shops (**~8–10 days** typical; Padjelanta longer). The Mini 2 sends every **10 min**. The **Tab A11** charges on the wall with the phone — not from the bank between shops.
 
 **Ops (Wh/day, charge calendar, long legs):** [power-plan-2027.md](./power-plan-2027.md) · weights: [gear-inventory-2027.md](./gear-inventory-2027.md).
 
@@ -334,7 +335,7 @@ Charge at every **★** resupply; sleep with phone + one bank in bag foot on col
 |------|------|-------|
 | **Zolo 20k** | A1689 · **353 g** · **~72 Wh** · 30 W PD | Warm in jacket · recall SN checked · [anker.com/rc2506](https://www.anker.com/rc2506) |
 | **Wall charger** | B121BGZ1 · **100 W** · 3 ports + display | Resupply / hut only · 1.5 m C–C in box |
-| **USB-C cables** | Braided **30–60 cm** ×3 | Armor · phone · bank · optional spare in repair pouch |
+| **USB-C cables** | Braided **30–60 cm** ×3 | Armor · **Tab A11** · bank · optional spare in repair pouch |
 | **micro-USB** | Short C→micro | **Storm** ✓ · Mini 2 is USB-C |
 
 **On trip:** bank warm on body · ★ shops refill bank overnight · legs **>7 days** need mid-leg hut/★ ([power plan](./power-plan-2027.md) — **Ammarnäs D39** on Hemavan→Kvikkjokk).

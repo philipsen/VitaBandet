@@ -29,6 +29,7 @@ Practical guide for **what goes where**, **how to load**, and **how much food/fu
 - Food for the leg, stove, fuel, pot
 - **Spare clothes**, **toiletries**, **first aid**, repair kit
 - **inReach Mini 2** — bag **top** (not bottom)
+- **Galaxy Tab A11** — dry bag, bag **top** (evening map + blog · off while skiing)
 - **Sleeper 200** with bag + **Ultra 7R** inside (**XLite** stays home)
 
 ### On you while skiing
@@ -56,6 +57,7 @@ Practical guide for **what goes where**, **how to load**, and **how much food/fu
 | Spare clothes | Dry bags, main bag | One dry set packed deep — **on pulk** |
 | Toiletries · first aid | Main bag, reachable | Soap / TP · Compeed — **on pulk** |
 | **inReach Mini 2** | Main bag **top** | inReach + SOS — unzip top, **not** under food · send **10 min** |
+| **Galaxy Tab A11** | Dry bag · main bag **top** | Evening map + blog · warm in the bag before use · off while skiing · ★/hut charge |
 | Phone, spare battery, maps | Main bag top **or** body | Phone / Zolo warm on body |
 | Snow shovel | Main bag / accessible | Vestibule pit · camp · emergency snow shelter |
 | Sleeper 200 (empty shell weight) | **On pulk** | Fjellpulken straps — not inside main cargo |
@@ -155,7 +157,7 @@ Buy on trail — **8–10 days food** typical after Storlien; **§1** is [food-s
 
 | Section | Packing focus |
 |---------|----------------|
-| **§1 Grövelsjön → Storlien** | [§1 food](./food-section1-2027.md) from **NL** · [D1 pulk weight](./pulk-weight-2027.md) **~29.9 kg** · Hamra backup |
+| **§1 Grövelsjön → Storlien** | [§1 food](./food-section1-2027.md) from **NL** · [D1 pulk weight](./pulk-weight-2027.md) **~28.2 kg** · Hamra backup |
 | **§2 → Gäddede** | Long food carry; depot option |
 | **§3 Lapplandsleden** | Steady rhythm; fuel at Gäddede/Hemavan |
 | **§4 → Kvikkjokk** | **Fuel critical** at Hemavan · food heavy leaving **Jäckvik** |
@@ -169,7 +171,7 @@ Steep days (Padjelanta, Lappjord): lower profile helps more than a bigger sled �
 
 ## Weight budget (fill on shakedown)
 
-**D1 line items:** [pulk-weight-2027.md](./pulk-weight-2027.md) — spec **24.6 kg** + ~est **5.4 kg** = **~29.9 kg** loaded.
+**D1 line items:** [pulk-weight-2027.md](./pulk-weight-2027.md) — spec **22.9 kg** + ~est **5.3 kg** = **~28.2 kg** loaded.
 
 | Zone | Target | Weighed |
 |------|--------|---------|
@@ -180,7 +182,7 @@ Steep days (Padjelanta, Lappjord): lower profile helps more than a bigger sled �
 | Food §1 (on pulk) | **6.6 kg** | |
 | Fuel 3 L + bottles | **~2.8 kg** | |
 | Clothes + toiletries + first aid + kitchen + misc | ~est in pulk-weight | |
-| **Loaded pulk D1** | **~29.9 kg** | **____ kg** |
+| **Loaded pulk D1** | **~28.2 kg** | **____ kg** |
 | On body (skiing) | electronics **0.95 kg** + lunch 0.35 kg + worn | |
 
 Weigh **loaded pulk + Sleeper** before D1. Later legs (Storlien 10-day shop) will be heavier in **food** — re-weigh there.

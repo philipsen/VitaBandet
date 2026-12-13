@@ -583,7 +583,7 @@ Useful as **storm refuge, emergency resupply, or transport options** if you need
 
 | Leg | Days | Shop at start | Food to **buy** | On pulk leaving shop |
 |-----|------|---------------|-----------------|----------------------|
-| Grövelsjön → Storlien | 9 | **NL** before Day 1 | **[§1 menu](./food-section1-2027.md)** · **~6.6 kg** on pulk (your food only) · Hamra **backup** | [pulk-weight](./pulk-weight-2027.md) **~29.9 kg** loaded |
+| Grövelsjön → Storlien | 9 | **NL** before Day 1 | **[§1 menu](./food-section1-2027.md)** · **~6.6 kg** on pulk (your food only) · Hamra **backup** | [pulk-weight](./pulk-weight-2027.md) **~28.2 kg** loaded |
 | → Gäddede | 14 | NL box + **Storlien** shop + companion leftovers | [§2](./food-section2-2027.md) · box **~7.7 kg** plus the shop | Heaviest early load |
 | → Hemavan | 11 | NL box at **Gäddede** + ICA **5 fresh meals** and extra breakfast and lunch | [§3](./food-section3-2027.md) · companion brings more only if two people need it | |
 | → Jäckvik | ~9 | **Hemavan** ICA | Freeze-dried, breakfast, lunch until **Jäckvik** · [plan](./food-hemavan-abisko-2027.md) | No parcels |

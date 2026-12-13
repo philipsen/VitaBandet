@@ -6,11 +6,11 @@
 
 **§1 split, half the weight on each pulk:** tent, stove (OmniLite + silencer + pot), **3 L** fuel, and the evening meals. The other pulk carries the matching half. After Storlien the full kit is on this pulk.
 
-**On this pulk (named):** spare **clothes**, **toiletries**, **first aid**, **short skins** (on the skis only when in use), and at the bag **top**: **phone**, **Zolo**, **headlamp**, **inReach Mini 2**, **compass**, and **D1 lunch**. Worn shell / mittens / hat stay on you. **Suunto** stays on the wrist.
+**On this pulk (named):** spare **clothes**, **toiletries**, **first aid**, **short skins** (on the skis only when in use), and at the bag **top**: **phone**, **Zolo**, **headlamp**, **inReach Mini 2**, **Tab A11** (dry bag), **compass**, and **D1 lunch**. Worn shell / mittens / hat stay on you. **Suunto** stays on the wrist.
 
 **g** = manufacturer / inventory gram. **g ~est** = typical winter kit, replace on a scale.
 
-**Working total: ~27.8 kg** (22.5 kg spec + 5.3 kg ~est).
+**Working total: ~28.2 kg** (22.9 kg spec + 5.3 kg ~est).
 
 ---
 
@@ -30,6 +30,7 @@
 | Short skins, Åsnes (on the skis only when in use) | ~200 |
 | **inReach Mini 2** (on loan, not the GPSMAP 66i, pulk **top**) | 100 |
 | Phone, Armor 14 Pro (pulk **top**) | 358 |
+| Tablet, Galaxy Tab A11 8.7" (pulk **top**, dry bag) | 335 |
 | Power bank, Zolo (pulk **top**) | 353 |
 | Headlamp, Storm 500-R (pulk **top**) | 120 |
 | Compass (pulk **top**) | 33 |
@@ -38,7 +39,7 @@
 | Calazo maps (pulk) | 400 |
 | **Sirex Everest 10** foam | 275 |
 | Food on pulk ([§1 menu](./food-section1-2027.md), including D1 lunch) | 6,963 |
-| **Spec subtotal** | **22,532** (~22.5 kg) |
+| **Spec subtotal** | **22,867** (~22.9 kg) |
 
 Food pack is **6,963 g**, all on this pulk, including the **350 g** day-1 lunch and my evening meals (**2,160 g**: two cooked meals for two, four freeze-dried, oil). The companion’s two cooked meals for two and four freeze-dried dinners are the same weight. Coffee is **250 g**. Tea bags **~50 g** until weighed. The dried-vegetable pouch is **48 g**. Tent half is **2,050 g** until fly, inner, and poles are weighed apart.
 
@@ -75,9 +76,9 @@ Food pack is **6,963 g**, all on this pulk, including the **350 g** day-1 lunch 
 
 | | kg |
 |--|-----|
-| Spec (incl. **Mini 2** + **Sirex** + pulk-top electronics + short skins + shared half) | **22.5** |
+| Spec (incl. **Mini 2** + **Tab A11** + **Sirex** + pulk-top electronics + short skins + shared half) | **22.9** |
 | ~Est (clothes, toiletries, first aid, rest) | **5.3** |
-| **Loaded pulk** | **~27.8** |
+| **Loaded pulk** | **~28.2** |
 | Weighed on snow (pulk + Sleeper) | |
 | On body (Suunto 87) | 0.09 |
 | Skis / boots / poles / worn clothes | weigh on you — not sled |
