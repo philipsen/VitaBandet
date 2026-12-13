@@ -1,0 +1,8 @@
+{{ define "main" }}
+<h1>{{ with .File }}{{ .ContentBaseName | humanize }}{{ else }}{{ .Title }}{{ end }}</h1>
+<ul>
+  {{ range .Pages }}
+  <li><a href="{{ .RelPermalink }}">{{ with .File }}{{ .ContentBaseName | humanize }}{{ else }}{{ .Title }}{{ end }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}

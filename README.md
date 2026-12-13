@@ -8,7 +8,19 @@ Planning document for a winter expedition on [Fjällfararnas Vita Bandet](https:
 **Party:** **solo**  
 **Status:** day-by-day draft ready
 
-**Public trip blog:** [https://vitabandet.maak-t.com](https://vitabandet.maak-t.com) · source [`philipsen/vitabandet-site`](https://github.com/philipsen/vitabandet-site)  
+**Public trip blog:** [https://vitabandet.maak-t.com](https://vitabandet.maak-t.com) · source [`philipsen/vitabandet-site`](https://github.com/philipsen/vitabandet-site)
+
+**On the tablet:** a separate read-only checkout of this repo. The blog stays in `~/vitabandet-site`. This one is only for reading the plans offline.
+
+```bash
+pkg install git hugo
+cd ~
+git clone --depth 1 https://github.com/philipsen/VitaBandet.git
+cd VitaBandet
+./scripts/browse.sh
+```
+
+Open `browse/public/index.html` in Chrome (Material Files → that file). At a shop with Wi-Fi: `git pull --ff-only` then `./scripts/browse.sh`. Do not push this repo from the tablet.  
 **Day-by-day itinerary:** [dag-for-dag-2027.md](plan/dag-for-dag-2027.md) — the working schedule.  
 **Archived pacing options:** [archive/itinerary-options/](archive/itinerary-options/) (~25 km cruise and ~27 km stitch). Not the working calendar.  
 **Master GPX:** [`2027.GPX`](tracks/2027.GPX) — maintained manually in BaseCamp and used as the route source of truth. Detail/context: [band-tracks-comparison.md](plan/band-tracks-comparison.md).  

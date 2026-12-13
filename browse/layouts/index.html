@@ -1,0 +1,20 @@
+{{ define "main" }}
+<h1>Vita Bandet plans</h1>
+{{ .Content }}
+<h2>Open these</h2>
+<ul>
+  <li><a href="plan/pack-checklist-2027.html">Pack checklist</a></li>
+  <li><a href="plan/dag-for-dag-2027.html">Day by day</a></li>
+  <li><a href="plan/power-plan-2027.html">Power</a></li>
+  <li><a href="plan/resupply-2027.html">Resupply</a></li>
+  <li><a href="plan/food-shopping-2027.html">Food shopping</a></li>
+  <li><a href="plan/gear-inventory-2027.html">Gear inventory</a></li>
+  <li><a href="readme.html">Readme</a></li>
+</ul>
+<h2>All plan notes</h2>
+<ul>
+  {{ range where .Site.RegularPages "Section" "plan" }}
+  <li><a href="{{ .RelPermalink }}">{{ .File.ContentBaseName | humanize }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}

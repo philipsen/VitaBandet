@@ -1,0 +1,8 @@
+{{- $dest := .Destination -}}
+{{- if or (hasPrefix $dest "http://") (hasPrefix $dest "https://") (hasPrefix $dest "mailto:") (hasPrefix $dest "#") -}}
+<a href="{{ $dest | safeURL }}">{{ .Text }}</a>
+{{- else -}}
+{{- $dest = replaceRE `\.md(#|$)` `.html$1` $dest -}}
+{{- $dest = replaceRE `^\./` "" $dest -}}
+<a href="{{ $dest | safeURL }}">{{ .Text }}</a>
+{{- end -}}

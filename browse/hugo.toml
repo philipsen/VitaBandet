@@ -1,0 +1,28 @@
+baseURL = "/"
+title = "Vita Bandet plans"
+relativeURLs = true
+uglyURLs = true
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+ignoreFiles = ["\\.json$"]
+
+[markup.goldmark.extensions]
+taskList = true
+
+[markup.goldmark.renderer]
+unsafe = false
+
+[[module.mounts]]
+source = "content"
+target = "content"
+
+[[module.mounts]]
+source = "../plan"
+target = "content/plan"
+
+[[module.mounts]]
+source = "../README.md"
+target = "content/readme.md"
+
+[[module.mounts]]
+source = "layouts"
+target = "layouts"

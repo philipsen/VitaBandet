@@ -100,6 +100,7 @@ Print this page. **Buy list:** [buy-list-2027.md](./buy-list-2027.md). Details: 
 - [x] **Armor 14 Pro** + **OsmAnd+** maps downloaded — **occasional backup**
 - [x] **Galaxy Tab A11** (8.7") ✓ — evening map + trail blog · dry bag · pulk top · ★/hut charge only · Kindle stays home — [power plan](./power-plan-2027.md#galaxy-tab-a11)
 - [ ] **Tab A11 maps** — offline tiles + `2027.GPX` on the tablet before departure (same corridor as the phone)
+- [ ] **Plans on the Tab A11** — `git clone` this repo, `./scripts/browse.sh`, open `browse/public/index.html` in Chrome — [readme](../README.md)
 - [x] **Topo GPS** — SE + NO packs ✓ · **offline tiles** along Band · day’s GPX screenshot (not live GPS)
 - [x] Compass
 - [x] **Calazo 1:100k** maps — carry **current + next** sheet; rest in map pouch / pulk top
