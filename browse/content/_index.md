@@ -1,1 +1,1 @@
-The planning notes, for the tablet. The blog checkout stays a separate folder. Links to GPX tracks stay in the git folder; this reader is the notes.
+The planning notes, for the tablet. Open this one file. Links jump inside it, so Chrome does not have to open a second file. The blog checkout stays a separate folder. Links to GPX tracks stay in the git folder.

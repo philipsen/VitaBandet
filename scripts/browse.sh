@@ -9,6 +9,7 @@ fi
 cd "$root/browse"
 hugo --minify
 echo ""
-echo "Open in Chrome:"
+echo "Open this one file in Chrome:"
 echo "  $root/browse/public/index.html"
 echo "In Material Files that is VitaBandet/browse/public/index.html"
+echo "Links stay inside that file. Do not open the pages in plan/."

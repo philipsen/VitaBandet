@@ -2,7 +2,21 @@ baseURL = "/"
 title = "Vita Bandet plans"
 relativeURLs = true
 uglyURLs = true
-disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "section"]
+
+[[cascade]]
+[cascade.target]
+path = "/plan/**"
+[cascade.build]
+render = "never"
+list = "always"
+
+[[cascade]]
+[cascade.target]
+path = "/readme"
+[cascade.build]
+render = "never"
+list = "always"
 ignoreFiles = ["\\.json$"]
 
 [markup.goldmark.extensions]

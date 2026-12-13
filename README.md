@@ -20,7 +20,7 @@ cd VitaBandet
 ./scripts/browse.sh
 ```
 
-Open `browse/public/index.html` in Chrome (Material Files → that file). At a shop with Wi-Fi: `git pull --ff-only` then `./scripts/browse.sh`. Do not push this repo from the tablet.  
+Open `browse/public/index.html` in Chrome (Material Files → that one file). Every note is inside it, so the links do not open a second file. At a shop with Wi-Fi: `git pull --ff-only` then `./scripts/browse.sh`. Do not push this repo from the tablet.  
 **Day-by-day itinerary:** [dag-for-dag-2027.md](plan/dag-for-dag-2027.md) — the working schedule.  
 **Archived pacing options:** [archive/itinerary-options/](archive/itinerary-options/) (~25 km cruise and ~27 km stitch). Not the working calendar.  
 **Master GPX:** [`2027.GPX`](tracks/2027.GPX) — maintained manually in BaseCamp and used as the route source of truth. Detail/context: [band-tracks-comparison.md](plan/band-tracks-comparison.md).  

@@ -1,0 +1,3 @@
+{{- $base := "" -}}
+{{- with .Page.File }}{{ $base = .ContentBaseName }}{{ end -}}
+<h{{ .Level }} id="{{ if $base }}{{ $base }}-{{ end }}{{ .Anchor }}">{{ .Text | safeHTML }}</h{{ .Level }}>
