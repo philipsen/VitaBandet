@@ -3,3 +3,4 @@
 *~
 .cursor/
 browse/public/
+.hugo_build.lock
