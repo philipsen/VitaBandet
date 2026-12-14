@@ -12,7 +12,7 @@
     "max_gap_km": 3.0,
     "ritsem_km": 29.21,
     "salto_km": 0.02,
-    "name": "Andr\u00e9 \u00d6berg"
+    "name": "André Öberg"
   },
   {
     "file": "kungsleden__christian-kammer-s-band.gpx",
@@ -27,7 +27,7 @@
     "max_gap_km": 1.7,
     "ritsem_km": 29.21,
     "salto_km": 0.01,
-    "name": "Christian K\u00e4mmer"
+    "name": "Christian Kämmer"
   },
   {
     "file": "kungsleden__christian-och-benni.gpx",
@@ -42,7 +42,7 @@
     "max_gap_km": 2.1,
     "ritsem_km": 29.21,
     "salto_km": 0.0,
-    "name": "Christian K\u00e4mmer"
+    "name": "Christian Kämmer"
   },
   {
     "file": "kungsleden__eriks-band.gpx",
@@ -57,7 +57,7 @@
     "max_gap_km": 2.2,
     "ritsem_km": 29.16,
     "salto_km": 0.1,
-    "name": "Erik H\u00e4gglund"
+    "name": "Erik Hägglund"
   },
   {
     "file": "padjelanta__evelina-silokangas-s-band.gpx",
@@ -87,7 +87,7 @@
     "max_gap_km": 3.1,
     "ritsem_km": 27.18,
     "salto_km": 0.03,
-    "name": "Isabel Sunner\u00f6"
+    "name": "Isabel Sunnerö"
   },
   {
     "file": "kungsleden__kall-pa-tur.gpx",
@@ -177,7 +177,7 @@
     "max_gap_km": 1.9,
     "ritsem_km": 29.21,
     "salto_km": 0.01,
-    "name": "Bj\u00f6rn Rudberg"
+    "name": "Björn Rudberg"
   },
   {
     "file": "kungsleden__martens-band.gpx",
@@ -192,7 +192,7 @@
     "max_gap_km": 8.6,
     "ritsem_km": 29.21,
     "salto_km": 0.02,
-    "name": "M\u00e5rten Thelander"
+    "name": "Mårten Thelander"
   },
   {
     "file": "kungsleden__mette-fosvald-s-band.gpx",
@@ -328,5 +328,15 @@
     "ritsem_km": 0.21,
     "salto_km": 55.79,
     "name": "PLAN Padjelanta-west"
+  },
+  {
+    "file": "padjelanta__lindgren-kvikkjokk-akka.gpx",
+    "slug": "lindgren-kvikkjokk-akka",
+    "corridor": "padjelanta",
+    "seg_km": 13.9,
+    "seg_pts": 6,
+    "max_gap_km": 3.3,
+    "name": "Lindgren",
+    "note": "Lindgren. About 8 km up to 5 km south of the 2027 line, mid way toward Akkastugan."
   }
 ]

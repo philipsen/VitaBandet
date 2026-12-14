@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="VitaBandet">
+  <metadata>
+    <name>Gränssjö → Hemavan</name>
+    <desc>Lindgren. Full line from Gränssjö to Hemavan. Not the 2027 route.</desc>
+  </metadata>
+  <trk>
+    <name>Gränssjö → Hemavan</name>
+    <trkseg>
+      <trkpt lat="65.421099" lon="14.816656" />
+      <trkpt lat="65.422916" lon="14.826959" />
+      <trkpt lat="65.423482" lon="14.841652" />
+      <trkpt lat="65.421888" lon="14.853501" />
+      <trkpt lat="65.425324" lon="14.865773" />
+      <trkpt lat="65.427943" lon="14.920379" />
+      <trkpt lat="65.432805" lon="14.926506" />
+      <trkpt lat="65.444681" lon="14.935904" />
+      <trkpt lat="65.457400" lon="14.916348" />
+      <trkpt lat="65.466730" lon="14.909961" />
+      <trkpt lat="65.477866" lon="14.907956" />
+      <trkpt lat="65.484327" lon="14.904648" />
+      <trkpt lat="65.503562" lon="14.910077" />
+      <trkpt lat="65.516674" lon="14.908724" />
+      <trkpt lat="65.535351" lon="14.904285" />
+      <trkpt lat="65.554886" lon="14.893230" />
+      <trkpt lat="65.561731" lon="14.902642" />
+      <trkpt lat="65.566958" lon="14.911620" />
+      <trkpt lat="65.573440" lon="14.918840" />
+      <trkpt lat="65.583157" lon="14.926928" />
+      <trkpt lat="65.591986" lon="14.940501" />
+      <trkpt lat="65.598291" lon="14.949695" />
+      <trkpt lat="65.603348" lon="14.963499" />
+      <trkpt lat="65.610394" lon="14.984315" />
+      <trkpt lat="65.620663" lon="14.998981" />
+      <trkpt lat="65.627141" lon="15.004446" />
+      <trkpt lat="65.632936" lon="15.006674" />
+      <trkpt lat="65.643314" lon="14.984054" />
+      <trkpt lat="65.656772" lon="14.975462" />
+      <trkpt lat="65.668611" lon="14.965340" />
+      <trkpt lat="65.684426" lon="14.967927" />
+      <trkpt lat="65.704372" lon="14.969407" />
+      <trkpt lat="65.713807" lon="14.969275" />
+      <trkpt lat="65.719751" lon="14.977154" />
+      <trkpt lat="65.729298" lon="14.990287" />
+      <trkpt lat="65.737224" lon="15.001450" />
+      <trkpt lat="65.740115" lon="15.010215" />
+      <trkpt lat="65.737464" lon="15.033472" />
+      <trkpt lat="65.740370" lon="15.049913" />
+      <trkpt lat="65.742881" lon="15.086867" />
+      <trkpt lat="65.749776" lon="15.122817" />
+      <trkpt lat="65.756435" lon="15.129159" />
+      <trkpt lat="65.771138" lon="15.113326" />
+      <trkpt lat="65.784586" lon="15.099471" />
+      <trkpt lat="65.792208" lon="15.090351" />
+      <trkpt lat="65.796127" lon="15.072356" />
+      <trkpt lat="65.810506" lon="15.075386" />
+      <trkpt lat="65.814102" lon="15.077130" />
+      <trkpt lat="65.811249" lon="15.088105" />
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" creator="VitaBandet" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Kvikkjokk-Salka - Padjelanta south bend - Lindgren (picked)</name>
+    <time>2026-12-13T20:23:00Z</time>
+  </metadata>
+  <wpt lat="67.205361" lon="17.123534">
+    <name>ALT Kvikkjokk Akka Lindgren start</name>
+  </wpt>
+  <wpt lat="67.324996" lon="17.207639">
+    <name>ALT Kvikkjokk Akka Lindgren end</name>
+  </wpt>
+  <trk>
+    <name>ALT Kvikkjokk Akka Lindgren</name>
+    <trkseg>
+      <trkpt lat="67.205361" lon="17.123534" />
+      <trkpt lat="67.233261" lon="17.150871" />
+      <trkpt lat="67.255311" lon="17.172742" />
+      <trkpt lat="67.275562" lon="17.193522" />
+      <trkpt lat="67.298488" lon="17.203327" />
+      <trkpt lat="67.324996" lon="17.207639" />
+    </trkseg>
+  </trk>
+</gpx>

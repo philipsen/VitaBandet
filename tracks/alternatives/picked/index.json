@@ -1,5 +1,5 @@
 {
-  "updated": "2026-07-18",
+  "updated": "2026-12-13",
   "note": "Curated alternative route slices for plan comparison / BaseCamp.",
   "picks": [
     {
@@ -61,6 +61,46 @@
       "seg_km": 168.7,
       "seg_pts": 397,
       "file": "abisko-finish__traditional__christian-kammer-2023.gpx"
+    },
+    {
+      "id": "klimpf-hemavan-vapstsjon-lindgren",
+      "span": "Åtnik → Arevattnet",
+      "corridor": "Nedre Vapstsjön, west of the 2027 line",
+      "source": "Lindgren",
+      "file": "klimpf-hemavan__vapstsjon__lindgren.gpx",
+      "why": "Lindgren line via Nedre Vapstsjön. About 12 km, up to 5.5 km west of the 2027 line between Åtnik and Arevattnet.",
+      "seg_km": 11.6,
+      "seg_pts": 10
+    },
+    {
+      "id": "klimpf-hemavan-atostugan-lindgren",
+      "span": "Atostugan → Hemavan",
+      "corridor": "Southeast of the 2027 line after Atostugan",
+      "source": "Lindgren",
+      "file": "klimpf-hemavan__atostugan__lindgren.gpx",
+      "why": "Lindgren jog after Atostugan. About 13 km, up to 3 km southeast of the 2027 line, then it rejoins toward Hemavan.",
+      "seg_km": 13.3,
+      "seg_pts": 11
+    },
+    {
+      "id": "kvikkjokk-salka-padjelanta-lindgren",
+      "span": "Kvikkjokk → Akkastugan",
+      "corridor": "South of the 2027 line, mid Padjelanta",
+      "source": "Lindgren",
+      "file": "kvikkjokk-salka__padjelanta__lindgren.gpx",
+      "why": "Lindgren bend mid-way to Akkastugan. About 14 km, up to 5 km south of the 2027 line.",
+      "seg_km": 13.9,
+      "seg_pts": 6
+    },
+    {
+      "id": "klimpf-hemavan-granssjo-lindgren",
+      "span": "Gränssjö → Hemavan",
+      "corridor": "Gränssjö to Hemavan, not the 2027 line",
+      "source": "Lindgren",
+      "file": "klimpf-hemavan__granssjo__lindgren.gpx",
+      "why": "Lindgren line from Gränssjö to Hemavan, 57 km. It does not follow the 2027 route.",
+      "seg_km": 57.2,
+      "seg_pts": 49
     }
   ]
 }

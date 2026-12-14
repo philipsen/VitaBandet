@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="VitaBandet">
+  <metadata>
+    <name>Kvikkjokk → Akkastugan, south bend</name>
+    <desc>Lindgren. About 8 km up to 5 km south of the 2027 line, mid way toward Akkastugan.</desc>
+  </metadata>
+  <trk>
+    <name>Kvikkjokk → Akkastugan, south bend</name>
+    <trkseg>
+      <trkpt lat="67.205361" lon="17.123534" />
+      <trkpt lat="67.233261" lon="17.150871" />
+      <trkpt lat="67.255311" lon="17.172742" />
+      <trkpt lat="67.275562" lon="17.193522" />
+      <trkpt lat="67.298488" lon="17.203327" />
+      <trkpt lat="67.324996" lon="17.207639" />
+    </trkseg>
+  </trk>
+</gpx>

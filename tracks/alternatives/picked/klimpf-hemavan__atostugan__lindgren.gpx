@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" creator="VitaBandet" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Klimpf-Hemavan - Atostugan jog - Lindgren (picked)</name>
+    <time>2026-12-13T20:23:00Z</time>
+  </metadata>
+  <wpt lat="65.712035" lon="14.612335">
+    <name>ALT Klimpf Atostugan Lindgren start</name>
+  </wpt>
+  <wpt lat="65.770955" lon="14.804480">
+    <name>ALT Klimpf Atostugan Lindgren end</name>
+  </wpt>
+  <trk>
+    <name>ALT Klimpf Atostugan Lindgren</name>
+    <trkseg>
+      <trkpt lat="65.712035" lon="14.612335" />
+      <trkpt lat="65.725061" lon="14.661642" />
+      <trkpt lat="65.727037" lon="14.691125" />
+      <trkpt lat="65.730900" lon="14.694429" />
+      <trkpt lat="65.741679" lon="14.744244" />
+      <trkpt lat="65.747069" lon="14.742973" />
+      <trkpt lat="65.749585" lon="14.755681" />
+      <trkpt lat="65.753088" lon="14.746786" />
+      <trkpt lat="65.754525" lon="14.750852" />
+      <trkpt lat="65.749854" lon="14.786943" />
+      <trkpt lat="65.770955" lon="14.804480" />
+    </trkseg>
+  </trk>
+</gpx>

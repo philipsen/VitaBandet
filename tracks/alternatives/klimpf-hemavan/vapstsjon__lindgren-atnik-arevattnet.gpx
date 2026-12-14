@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="VitaBandet">
+  <metadata>
+    <name>Åtnik → Arevattnet via Nedre Vapstsjön</name>
+    <desc>Lindgren. West of the 2027 line between Åtnik and Arevattnet. Not on the existing alternatives.</desc>
+  </metadata>
+  <trk>
+    <name>Åtnik → Arevattnet via Nedre Vapstsjön</name>
+    <trkseg>
+      <trkpt lat="65.319145" lon="14.621197" />
+      <trkpt lat="65.325163" lon="14.631356" />
+      <trkpt lat="65.329116" lon="14.658381" />
+      <trkpt lat="65.338279" lon="14.654931" />
+      <trkpt lat="65.343219" lon="14.662597" />
+      <trkpt lat="65.355077" lon="14.657614" />
+      <trkpt lat="65.364150" lon="14.661447" />
+      <trkpt lat="65.377265" lon="14.672564" />
+      <trkpt lat="65.389662" lon="14.679464" />
+      <trkpt lat="65.411041" lon="14.693839" />
+    </trkseg>
+  </trk>
+</gpx>

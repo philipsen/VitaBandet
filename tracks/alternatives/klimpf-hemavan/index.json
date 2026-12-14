@@ -12,7 +12,7 @@
     "max_gap_km": 3.5,
     "klimpf_offset_km": 1.12,
     "hemavan_offset_km": 1.09,
-    "name": "Andr\u00e9 \u00d6berg"
+    "name": "André Öberg"
   },
   {
     "file": "village__christian-kammer-s-band.gpx",
@@ -27,7 +27,7 @@
     "max_gap_km": 2.7,
     "klimpf_offset_km": 1.27,
     "hemavan_offset_km": 1.01,
-    "name": "Christian K\u00e4mmer"
+    "name": "Christian Kämmer"
   },
   {
     "file": "village__christian-och-benni.gpx",
@@ -42,7 +42,7 @@
     "max_gap_km": 2.4,
     "klimpf_offset_km": 1.55,
     "hemavan_offset_km": 1.03,
-    "name": "Christian K\u00e4mmer"
+    "name": "Christian Kämmer"
   },
   {
     "file": "village__emils-vita-band.gpx",
@@ -72,7 +72,7 @@
     "max_gap_km": 1.2,
     "klimpf_offset_km": 1.76,
     "hemavan_offset_km": 1.0,
-    "name": "Erik H\u00e4gglund"
+    "name": "Erik Hägglund"
   },
   {
     "file": "village__evelina-silokangas-s-band.gpx",
@@ -117,7 +117,7 @@
     "max_gap_km": 2.5,
     "klimpf_offset_km": 1.13,
     "hemavan_offset_km": 0.97,
-    "name": "Isabel Sunner\u00f6"
+    "name": "Isabel Sunnerö"
   },
   {
     "file": "village__kall-pa-tur.gpx",
@@ -207,7 +207,7 @@
     "max_gap_km": 1.2,
     "klimpf_offset_km": 1.87,
     "hemavan_offset_km": 0.86,
-    "name": "Bj\u00f6rn Rudberg"
+    "name": "Björn Rudberg"
   },
   {
     "file": "village__martens-band.gpx",
@@ -222,7 +222,7 @@
     "max_gap_km": 16.7,
     "klimpf_offset_km": 1.76,
     "hemavan_offset_km": 0.84,
-    "name": "M\u00e5rten Thelander"
+    "name": "Mårten Thelander"
   },
   {
     "file": "village__mette-fosvald-s-band.gpx",
@@ -252,7 +252,7 @@
     "max_gap_km": 3.6,
     "klimpf_offset_km": 1.27,
     "hemavan_offset_km": 0.68,
-    "name": "Michael G\u00fcnther"
+    "name": "Michael Günther"
   },
   {
     "file": "village__mika.gpx",
@@ -358,5 +358,35 @@
     "klimpf_offset_km": 1.75,
     "hemavan_offset_km": 0.96,
     "name": "Viktor Larsson"
+  },
+  {
+    "file": "vapstsjon__lindgren-atnik-arevattnet.gpx",
+    "slug": "lindgren-atnik-arevattnet",
+    "corridor": "vapstsjon",
+    "seg_km": 11.6,
+    "seg_pts": 10,
+    "max_gap_km": 2.5,
+    "name": "Lindgren",
+    "note": "Lindgren. West of the 2027 line between Åtnik and Arevattnet. Not on the existing alternatives."
+  },
+  {
+    "file": "village__lindgren-atostugan-hemavan.gpx",
+    "slug": "lindgren-atostugan-hemavan",
+    "corridor": "village",
+    "seg_km": 13.3,
+    "seg_pts": 11,
+    "max_gap_km": 2.7,
+    "name": "Lindgren",
+    "note": "Lindgren. About 8 km southeast of the 2027 line after Atostugan, then it rejoins."
+  },
+  {
+    "file": "granssjo__lindgren.gpx",
+    "slug": "lindgren-granssjo-hemavan",
+    "corridor": "granssjo",
+    "seg_km": 57.2,
+    "seg_pts": 49,
+    "max_gap_km": 2.5,
+    "name": "Lindgren",
+    "note": "Lindgren. Full line from Gränssjö to Hemavan. Not the 2027 route."
   }
 ]

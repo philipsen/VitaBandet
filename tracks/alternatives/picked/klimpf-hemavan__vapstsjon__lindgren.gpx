@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" creator="VitaBandet" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Klimpf-Hemavan - Nedre Vapstsjon - Lindgren (picked)</name>
+    <time>2026-12-13T20:23:00Z</time>
+  </metadata>
+  <wpt lat="65.319145" lon="14.621197">
+    <name>ALT Klimpf Vapstsjon Lindgren start</name>
+  </wpt>
+  <wpt lat="65.411041" lon="14.693839">
+    <name>ALT Klimpf Vapstsjon Lindgren end</name>
+  </wpt>
+  <trk>
+    <name>ALT Klimpf Vapstsjon Lindgren</name>
+    <trkseg>
+      <trkpt lat="65.319145" lon="14.621197" />
+      <trkpt lat="65.325163" lon="14.631356" />
+      <trkpt lat="65.329116" lon="14.658381" />
+      <trkpt lat="65.338279" lon="14.654931" />
+      <trkpt lat="65.343219" lon="14.662597" />
+      <trkpt lat="65.355077" lon="14.657614" />
+      <trkpt lat="65.364150" lon="14.661447" />
+      <trkpt lat="65.377265" lon="14.672564" />
+      <trkpt lat="65.389662" lon="14.679464" />
+      <trkpt lat="65.411041" lon="14.693839" />
+    </trkseg>
+  </trk>
+</gpx>
