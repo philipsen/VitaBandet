@@ -17,7 +17,7 @@ Shopping totals: [food-shopping-2027.md](./food-shopping-2027.md). This list is 
 | **Nature Valley Crunchy** | **8** bars | Counted as lunch bars. Gram weight not weighed. |
 | **Candy bars** | **5** | Counted as lunch bars. Brand and grams not weighed. |
 | **Vitamin C lemonade tablets** | **1½** tubes | Drink stock. Tablet count and grams not weighed. |
-| **Mjölkpulver** | **200 g** | Against the **~645 g** NL total. |
+| **Mjölkpulver** | **200 g** | Against the **~435 g** NL total. |
 
 ---
 
@@ -25,15 +25,17 @@ Shopping totals: [food-shopping-2027.md](./food-shopping-2027.md). This list is 
 
 | Item | Need | Have | Still to buy |
 |------|------|------|--------------|
-| Ground coffee | 750 g | | 750 g |
-| Tea bags | 60+ | | 60+ |
-| Dried-vegetable pouches | 3 pouches · 144 g | | 3 pouches · 144 g |
-| Cruesli | ~3.1 kg | | ~3.1 kg |
-| Mjölkpulver | ~645 g | **200 g** | **~445 g** |
-| Bars | 132 | **8** Nature Valley Crunchy · **5** candy bars | **119** |
-| Nötter + torkad frukt | ~3.45 kg | | ~3.45 kg |
+| Ground coffee | 500 g | | 500 g |
+| Tea bags | 40+ | | 40+ |
+| Dried-vegetable pouches | 2 pouches · 96 g | | 2 pouches · 96 g |
+| Cruesli | ~2.1 kg | | ~2.1 kg |
+| Mjölkpulver | ~435 g | **200 g** | **~235 g** |
+| Bars | 76 | **8** Nature Valley Crunchy · **5** candy bars | **63** |
+| Nötter + torkad frukt | 1.35 kg | | 1.35 kg |
 | Dried fruit only (§3) | 10 days | | grams not set |
-| Freeze-dried dinners | 14 | **3** Gilde · **1** Firepot · **7** Adventure Food | **3** |
-| Olivolja | 280 g | | 280 g |
-| Pasta (§2 box, plus D1 for two) | 200 g + D1 | | 200 g + D1 |
-| Rice (§2 box, plus D2 for two) | 200 g + D2 | | 200 g + D2 |
+| Freeze-dried dinners | 9 | **3** Gilde · **1** Firepot · **7** Adventure Food | **0** |
+| Olivolja | 180 g | | 180 g |
+| Pasta (D1, for two) | D1 | | D1 |
+| Rice (D2, for two) | D2 | | D2 |
+
+§2 bars, nuts, Cruesli, coffee, and the Storlien freeze-dried dinners are bought in town. They are not in this NL list. Freeze-dried on hand is **11** pouches against an NL need of **9**.

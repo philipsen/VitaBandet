@@ -236,10 +236,10 @@ Northwest from the day-7 pin, past **Sylarna** (**63.043°N, 12.274°E** — STF
 
 #### Day 9 · Sat 13 Feb · 21 km (cum 156) · ↑519 m ↓804 m · Storlien · **D**
 
-North from **Enkälen**, past **Blåhammaren** (**63.189°N, 12.175°E** — STF closed until 5 Mar, no camp), into **Storlien** (**63.287°N, 12.119°E**). Long descent into town (↓804 m), first major resupply. **Coop / Eurocash / Fjellhandeln** (food, pharmacy, outdoor).  
+North from **Enkälen**, past **Blåhammaren** (**63.189°N, 12.175°E** — STF closed until 5 Mar, no camp), into **Storlien** (**63.287°N, 12.119°E**). Long descent into town (↓804 m), first major resupply. **Sportringen** (freeze-dried, Primus bensin). **Coop / Eurocash / Fjellhandeln** (food, pharmacy).  
 **Stay:** **[Storlien Högfjällshotell](https://www.storlienhogfjallshotell.se/)**. **STF Storliens fjällgård** is the hostel alternative. Pitches on the hotel ground if you want a tent (el optional; pre-book winter).  
-**Food:** collect the **NL box** posted from Grövelsjön — [food-section2-2027.md](./food-section2-2027.md). Buy the remaining meals at Coop / Eurocash. Take the companion’s leftovers. If the pulk is too heavy, post the surplus to **Gäddede**.  
-**Fuel:** buy **2 L** alkylate (**alkylbensin / Power Fuel**). No gas canisters until Abisko. Rest tomorrow.
+**Food:** buy the whole §2 load in town — [food-section2-2027.md](./food-section2-2027.md). Nothing is posted here. Take the companion’s leftovers. If the pulk is too heavy, post the surplus to **Gäddede**.  
+**Fuel:** buy **2 L** at **Sportringen** (Primus bensin, the liquid tin). No gas canisters until Abisko. Rest tomorrow.
 
 | Acc | Notes |
 |-----|-------|
@@ -258,7 +258,7 @@ Rest in **Storlien**. The shop is done. Eat, dry gear, sleep. Ski toward **Norde
 
 ## Section 2 — Storlien → Gäddede (253 km · days 11–25)
 
-Food: [food-section2-2027.md](./food-section2-2027.md) — NL box shipped Grövelsjön → Storlien, remaining meals bought here, companion leftovers added.  
+Food: [food-section2-2027.md](./food-section2-2027.md) — bought in Storlien, companion leftovers added.  
 *North via Kolåsen / Hotagen / **Valsjöbyn** — Undersåker is a **wide väster om corridor**, not a camp pin (bridge ~55 km east of track).*  
 **Camp waypoints (D11–D25):** from [`2027.GPX`](../tracks/2027.GPX) (manual BaseCamp track — source of truth). D25 is the Gäddede rest, same place as D24.
 
@@ -268,7 +268,7 @@ Leave Storlien **north** on snowmobile spår past **Norder-Rensjön** — camp *
 
 | Acc | Notes |
 |-----|-------|
-| **T** | On track · north end Norder-Rensjön · §2 food from the Storlien box, shop, and leftovers |
+| **T** | On track · north end Norder-Rensjön · §2 food bought in Storlien, plus leftovers |
 
 #### Day 12 · Tue 16 Feb · 18 km (cum 196) · ↑285 m ↓373 m · Skalstugan
 

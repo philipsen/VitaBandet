@@ -71,7 +71,7 @@ Practical guide for **what goes where**, **how to load**, and **how much food/fu
 | Box | Size / role | Contents |
 |-----|-------------|----------|
 | **1 — dinners** | Largest, **flat** (≈3–6 cm high) | Pasta, rice, couscous, **frozen meat**, tins, freeze-dried, sauce |
-| **2 — lunches + breakfast** | Medium flat | **Bars** (choklad + müsli), **nötter**, **müsli**, **mjölkpulver** · **Polarbröd**, salami, ost (variation days) |
+| **2 — lunches + breakfast** | Medium flat | **Bars** (choklad + müsli), **nötter**, **müsli**, **mjölkpulver** · **Polarbröd**, salami, ost · **lomper**, **potetlefse** (some days) |
 | **3 — today** | Small, shallow — **top of food stack** | **Today’s lunch:** **350 g** (4 bars + mix) · coffee · tea |
 
 **Rules**
@@ -128,7 +128,7 @@ Buy on trail — **8–10 days food** typical after Storlien; **§1** is [food-s
 | Leave | Days to next shop | Food carry | Fuel note |
 |-------|-------------------|------------|-----------|
 | **Grövelsjön** (D1) | 10 → Storlien | **~6.6 kg** your food from **NL** · [§1](./food-section1-2027.md) | **3 L** alkylate from **NL** (two people) — no canisters |
-| **Storlien** (D10) | 14 → Gäddede | NL box + Storlien shop + companion leftovers · [§2](./food-section2-2027.md) | **Buy 2 L** alkylate |
+| **Storlien** (D10) | 14 → Gäddede | Bought in town + companion leftovers · [§2](./food-section2-2027.md) | **Buy 2 L** at Sportringen |
 | **Gäddede** (D25) | 11 → Hemavan | NL box posted from Grövelsjön · [§3](./food-section3-2027.md) | **Buy 2 L** alkylate **if needed** |
 | **Hemavan** (D37) ★ | ~9 → Jäckvik | Freeze-dried, breakfast, lunch until **Jäckvik** · [Hemavan→Abisko](./food-hemavan-abisko-2027.md) | **Max fill** before the long fuel leg |
 | **Jäckvik** (D47) ★ | ~11 → Ritsem | **ICA** — food until **Ritsem**, carried through Kvikkjokk · **~14–16 kg** | Skip fuel — canisters only |
@@ -139,7 +139,7 @@ Buy on trail — **8–10 days food** typical after Storlien; **§1** is [food-s
 
 **Heaviest pulk days:** leaving **Storlien**, **Hemavan** (fuel), and **Jäckvik** (~11 days of food). Lightest: **2–3 days after** a big shop.
 
-**§2 box:** posted Grövelsjön → Storlien — [food-section2-2027.md](./food-section2-2027.md). **§3 box:** posted Grövelsjön → Gäddede — [food-section3-2027.md](./food-section3-2027.md). **Hemavan** food stops at **Jäckvik**. **ICA Jäckvik** covers the trip until **Ritsem**. The companions bring the Ritsem → Abisko food — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md). **Optional:** [Kolåsen depot](./resupply-2027.md) after Storlien, if you still want food off the sled early.
+**§2:** bought in Storlien — [food-section2-2027.md](./food-section2-2027.md). **§3 box:** posted Grövelsjön → Gäddede — [food-section3-2027.md](./food-section3-2027.md). **Hemavan** food stops at **Jäckvik**. **ICA Jäckvik** covers the trip until **Ritsem**. The companions bring the Ritsem → Abisko food — [food-hemavan-abisko-2027.md](./food-hemavan-abisko-2027.md). **Optional:** [Kolåsen depot](./resupply-2027.md) after Storlien, if you still want food off the sled early.
 
 ---
 

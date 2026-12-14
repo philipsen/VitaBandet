@@ -31,7 +31,7 @@ Related: [food-section1-2027.md](./food-section1-2027.md) · [pulk-weight-2027.m
 |----------|---------------------------|
 | Breakfast | **crunchy müsli** / granola, **mjölkpulver** (Nido, Semper), **pannkaksmix**, **havregryn** |
 | Lunch (default) | **chokladbars** (Mars, Snickers, Bounty, Twix …), **müslibars** / **granola bars**, **nötter** (cashew, mandel, mix) |
-| Lunch (variation) | **Polarbröd**, **knäckebröd** + **salami** / skinka / ost |
+| Lunch (variation) | **Polarbröd**, **knäckebröd** + **salami** / skinka / ost · **lomper** + **grillkorv** · **potetlefse** + **brunost** |
 | Carbs | **pasta**, **ris**, **couscous**, **bulgur**, **snabbnudlar** |
 | Protein | **Fryst/färsk** kött (see below) · **grillkorv** / **bacon** / **kyckling** · burk: **corned beef** / **skinka** / **pilsnerkorv** · **kikärtor** / **bönor** · **ägg** · **frystorkat** (STF) · **makrill** om du vill |
 | Flavour | **lök**, **vitlök**, **morot**, **frysta grönsaker**, **tomatsås** / **krossade tomater**, **pesto**, **currypasta**, **soja**, **buljongtärning** |
@@ -113,6 +113,19 @@ Swap bar days for **bröd + pålägg** when you want something savoury — espec
 **Per leg carry (if mixing):** 1 **Polarbröd** bag + **salami** stick (200–400 g) + **ost** block; knäcke pack lasts multiple legs.
 
 **Dinner use:** knäcke for **#19** grilled cheese · **#22** pytt — **#24** pannpizza uses **Polarbröd**; bröd bought for lunch can double for those nights.
+
+### Some days — lomper and potetlefse
+
+Norwegian potato flatbread, bought ready. No stove. The cold pulk keeps a pack soft for the first days after a shop.
+
+| | Amount | With |
+|--|--------|------|
+| **Lompe lunch** | **2 lomper** | **1 grillkorv** — pølse i lompe. Eat while the korv is still frozen, the first days out of a shop |
+| **Lefse breakfast** | **2 potetlefser** | **smör** + **brunost** |
+
+A lompe is about **40 g**, a lefse about **60 g**. The pack label wins if it differs. One shop pack of lomper (about **8–10**) covers **4** lunches.
+
+**Where:** **Storlien** Coop / Eurocash and **Gäddede** ICA. Ask at Hemavan and Jäckvik; skip the day if the shelf is empty. **§1** stays bars and Cruesli. Not a Padjelanta staple.
 
 ---
 

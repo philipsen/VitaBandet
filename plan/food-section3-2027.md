@@ -5,7 +5,7 @@ Days: [dag-for-dag-2027.md](./dag-for-dag-2027.md). Shopping: [food-shopping-202
 
 **Locked**
 
-- The NL box rides in the car to **Grövelsjön**, then is **posted to Gäddede** before the ski. It is not on the §1 pulk, and it is not the §2 surplus.
+- The NL box rides in the car to **Grövelsjön**, then is **posted to Gäddede** before the ski. It is not on the §1 pulk. Nothing is posted to Storlien. A surplus parcel from Storlien, if you send one, is separate.
 - Collect it on **28 Feb–1 Mar**. Same hold as a surplus box: **Pilgrimshotellet** or **ICA Gäddede** (PostNord). Phone before you post.
 - Bars are the §1 portion: **4 bars = 200 g** a day. This box has **bars and dried fruit**, not the nut mix.
 - **Fuel:** buy **2 L** alkylate at Frostvikens **if you need it**. No canisters.
@@ -36,6 +36,7 @@ At **ICA**, on top of the box:
 
 - **5 fresh meals**
 - **Extra breakfast and lunch** — more than the 1 kg Cruesli and the 10 days of bars and dried fruit
+- **One pack of lomper** and **3 grillkorv** for **3** lunches, plus **2 potetlefser** for one breakfast if the shelf has them. Smör and a little brunost with the lefse. Eat the korv in the first days.
 
 **Klimpfjäll Handlar'n** (day 29) can still top up on the way. Buy the rest-day meals there; the next day (**D30**) is 0 km.
 

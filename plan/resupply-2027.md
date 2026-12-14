@@ -18,6 +18,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **Crunchy müsli / granola** | **Yes** — full shops; usually village livs | **Not** Quaker Cruesli (expat shops only) |
 | **Pannkaksmix** | **Yes** — ICA, Coop | Kungsörnen / ICA / Felix |
 | **Polarbröd** | **Yes** — everywhere; Norrland icon | Jubileums, Tunna, Pita — soft lunch bread |
+| **Lomper / potetlefse** | **Storlien** Coop and **Gäddede** ICA. Ask at Hemavan and Jäckvik | Potato flatbread. **2 lomper + 1 grillkorv**, or **2 lefser + smör + brunost**. Some days only — [trail-meals](./trail-meals-2027.md) |
 | **Knäckebröd** | **Yes** — everywhere | Wasa, Leksands — shelf-stable |
 | **Chokladbars** | **Yes** — everywhere | Mars, Snickers, Bounty, Twix, multipacks |
 | **Müsli- / granolabars** | **Yes** — everywhere | Nature Valley, Friskis, ICA/Coop brands |
@@ -58,7 +59,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **1** | **Grövelsjön** | **Ask** | Fjällbua / STF — outdoor section | Often **canisters only** — **ignore**; **3 L from NL** (§1, two people) |
 | **4** | **Tänndalen** (Hamra Livs) | **Unlikely** | Village livs — small selection | Off the route · ~5 km west of Trailangel · backup only |
 | **7–8** | **Helags / Sylarna** (väster om · east detour) | **Rare** | STF butik if you detour to stations — winter **5 Mar – 18 Apr 2027** ([scraped](./stf-openings-2027.md)) | On Band track D7–D8 (13–14 Feb): **closed** — tent only |
-| **9** | **Storlien** (pass Blåhammaren the same day) | **Buy 2 L** | Coop / Fjellhandeln / Sportringen — outdoor | **2 L** alkylate for §2. Liquid only — ask **alkylbensin / Power Fuel**. No canisters. Blåhammaren closed, no camp |
+| **9** | **Storlien** (pass Blåhammaren the same day) | **Buy 2 L** | **Sportringen** — Google images show **Primus bensin** and freeze-dried meals. Coop / Fjellhandeln for the rest | **2 L** liquid for §2. **Primus bensin** is the tin, not a canister. Blåhammaren closed, no camp |
 | **15** | **Ängsnâset** | **No** | — | On track · optional **H** Kolåsen (~10 km detour) |
 | **17** | **Olden** (corridor) | **No** | — | On track only — **not** Valsjöbua |
 | **20** | **Skogberget** ★ | **Maybe** | Lanthandel + Systembolag + post + frystorkad; **"gas" sold** — ask if liquid alkylbensin in stock | Bandet hub · **free Bandare vandrarhem** · jour 072-1933833 |
@@ -123,7 +124,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | Where | Shop | Phone |
 |-------|------|-------|
 | **Storlien** (9) | **Colabitoil / Superpris** · Vintergatan 20 (manned) | **0647-700 54** |
-| **Storlien** | **Sportringen Outlet** · Stalltjärnsvägen 2 — ask Power Fuel | **0647-662 699** |
+| **Storlien** | **Sportringen Outlet** · Stalltjärnsvägen 2 — Google images show **Primus bensin** (the liquid tin) and freeze-dried meals | **0647-662 699** |
 | **Valsjöbyn** (20) | **Valsjöbua** — often canisters · jour if closed | **0645-320 05** · **072-193 38 33** |
 | **Stora Blåsjön** (35 km detour) | **ICA Nära Blåsjöfjäll** — snowmobile pump | **0672-210 27** |
 | **Saxnäs** (~24 km detour) | **Marsfjällshandlarn** — sells petrol | **0940-700 16** |
@@ -203,11 +204,12 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 
 | Where | Food | Fuel | Depot? |
 |-------|------|------|--------|
-| **Coop / Eurocash / Fjellhandeln** | Large supermarket + pharmacy. **Buy the §2 meals the NL box does not cover.** Collect the box at the PostNord ombud | **Buy 2 L** alkylate — **alkylbensin / Power Fuel** (**no canisters**) | **§2 box** posted from Grövelsjön — [food-section2](./food-section2-2027.md) |
+| **Sportringen Outlet** · Stalltjärnsvägen 2 | Freeze-dried meals — Google images show them on the shelf | **Buy 2 L** here — Google images show **Primus bensin** (liquid tin, not a canister) | — |
+| **Coop / Eurocash / Fjellhandeln** | Large supermarket + pharmacy. **Buy the §2 breakfasts, lunches, and the dinners Sportringen does not cover** | Alkylate only if Sportringen has no Primus tins | Nothing posted here — [food-section2](./food-section2-2027.md) |
 | **Storlien Högfjällshotell** ★ | Restaurant | Via shops | **H** — preferred |
 | **STF Storliens fjällgård** | — | — | **H** — hostel alternative |
 
-**Notes:** Much better selection than ICA Undersåker. **No gas canisters** on this plan until Abisko — decant **liquid** tins into bottles only.
+**Notes:** Much better selection than ICA Undersåker. **Sportringen** is the outdoor shop: Google images show freeze-dried meals and **Primus bensin**. Decant the tins into the bottles. **No gas canisters** until Abisko.
 
 ---
 
@@ -290,7 +292,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 |-------|------|------|--------|
 | **ICA Gäddede** | Full village supermarket | **No canisters** — try Frostvikens for **liquid** | PostNord OK — **prefer shop** |
 | **Frostvikens El & Bygghandel** (opposite Gäddede Camping) | Hardware, proviant | **Buy 2 L** alkylbensin **if needed** | — |
-| **Pilgrimshotellet** ★ | Restaurant, can shop via ICA | Via ICA | **H** — preferred · free depot · hold the **§3 box** and any Storlien surplus |
+| **Pilgrimshotellet** ★ | Restaurant, can shop via ICA | Via ICA | **H** — preferred · free depot · hold the **§3 box** and any surplus posted from Storlien |
 
 **Bandet hub** — stock for **Lapplandsleden → Hemavan** (~10 days); next shop day **34** (or split via **Saxnäs / Marsfjällshandlarn** detour d~26 or **Klimpfjäll Handlar'n** d~28).
 
@@ -565,8 +567,7 @@ Useful as **storm refuge, emergency resupply, or transport options** if you need
 
 | Send depot to | Only if you need |
 |---------------|------------------|
-| **Grövelsjön → Storlien** | **§2 food box** from NL — [food-section2-2027.md](./food-section2-2027.md). Post before the ski. Collect 13–14 Feb |
-| Kolåsen (via Storlien leg) | Optional extra depot — not the §2 box |
+| Kolåsen (via Storlien leg) | Optional extra depot |
 | **Storlien → Gäddede** | Surplus **§2 food** if the pulk is too heavy — [food-section2](./food-section2-2027.md). Collect **28 Feb** |
 | **Grövelsjön → Gäddede** | **§3 food box** from NL — [food-section3-2027.md](./food-section3-2027.md). Post before the ski. Collect **28 Feb–1 Mar** |
 | STF Abisko | Catch-up before Norway leg if running low |
@@ -584,7 +585,7 @@ Useful as **storm refuge, emergency resupply, or transport options** if you need
 | Leg | Days | Shop at start | Food to **buy** | On pulk leaving shop |
 |-----|------|---------------|-----------------|----------------------|
 | Grövelsjön → Storlien | 9 | **NL** before Day 1 | **[§1 menu](./food-section1-2027.md)** · **~6.6 kg** on pulk (your food only) · Hamra **backup** | [pulk-weight](./pulk-weight-2027.md) **~28.2 kg** loaded |
-| → Gäddede | 14 | NL box + **Storlien** shop + companion leftovers | [§2](./food-section2-2027.md) · box **~7.7 kg** plus the shop | Heaviest early load |
+| → Gäddede | 14 | **Storlien** shop + companion leftovers | [§2](./food-section2-2027.md) · bought in town · core shop about **7.3 kg**, plus the extra breakfasts and dinners | Heaviest early load |
 | → Hemavan | 11 | NL box at **Gäddede** + ICA **5 fresh meals** and extra breakfast and lunch | [§3](./food-section3-2027.md) · companion brings more only if two people need it | |
 | → Jäckvik | ~9 | **Hemavan** ICA | Freeze-dried, breakfast, lunch until **Jäckvik** · [plan](./food-hemavan-abisko-2027.md) | No parcels |
 | → Ritsem | ~11 | **ICA Jäckvik** ★ | Full shop **23 Mar** — carry through **Kvikkjokk** · **~14–16 kg** | Kvikkjokk is not a food stop |

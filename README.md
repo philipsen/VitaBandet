@@ -150,7 +150,7 @@ Open `browse/public/index.html` in Chrome (Material Files → that one file). Ev
 
 - **Calories per day (target):** ~3,500–4,000 on §1 ([food-section1-2027.md](plan/food-section1-2027.md)) · ~4,000–5,000 later legs  
 - **Water strategy:** snow melt · morning stove = **coffee + warm water** (milk powder mixed **cold**)  
-- **Resupply detail:** [resupply-2027.md](plan/resupply-2027.md) — **§1 all from NL**; **§2** NL box shipped Grövelsjön → Storlien, rest bought there, plus companion leftovers; **§3** NL box shipped Grövelsjön → Gäddede; **Hemavan** buys freeze-dried, breakfast, and lunch until **Jäckvik**; **ICA Jäckvik** covers the trip until **Ritsem**; the companions bring the Ritsem → Abisko food; Hamra backup  
+- **Resupply detail:** [resupply-2027.md](plan/resupply-2027.md) — **§1 all from NL**; **§2** bought in Storlien, plus companion leftovers; **§3** NL box shipped Grövelsjön → Gäddede; **Hemavan** buys freeze-dried, breakfast, and lunch until **Jäckvik**; **ICA Jäckvik** covers the trip until **Ritsem**; the companions bring the Ritsem → Abisko food; Hamra backup  
 - **D1 loaded pulk:** **~28.2 kg** — [pulk-weight-2027.md](plan/pulk-weight-2027.md)  
 - **Fuel:** **3 L** alkylate from **NL** (§1, two people); **buy 2 L in Storlien** for §2; **buy 2 L in Gäddede if needed**; **no canisters** until Abisko  
 

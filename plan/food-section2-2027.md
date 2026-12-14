@@ -5,47 +5,36 @@ Days: [dag-for-dag-2027.md](./dag-for-dag-2027.md). §1 menu: [food-section1-202
 
 **Locked**
 
-- The NL box rides in the car to **Grövelsjön**, then is **posted to Storlien** before the ski. It is not on the §1 pulk.
-- Collect it in Storlien on **13–14 Feb**. Send it to yourself at **Eurocash / Fjellhandel** (PostNord ombud), or to **Högfjällshotell** if they confirm they will hold it. Phone before you post.
-- **Additional meals are bought in Storlien** (Coop / Eurocash).
-- **Companion leftovers** in Storlien go on your pulk: whatever they have not eaten. No fixed weight.
-- **Fuel:** buy **2 L** alkylate in Storlien. No canisters.
+- **No box to Storlien.** The whole §2 load is bought in town on **13–14 Feb**.
+- **Freeze-dried dinners** and **2 L Primus bensin** are at **Sportringen**. Google images show both on the shelf. Primus bensin is the liquid tin, not a canister.
+- Breakfast, lunch, the other dinners, coffee, tea, and oil are at **Coop / Eurocash**. **4** lunches are **lomper + grillkorv**. **2** breakfasts are **potetlefse** with smör and brunost. The other days stay bars, nuts, and Cruesli.
+- **Companion leftovers** go on your pulk: whatever they have not eaten. No fixed weight. Eat those first.
+- **Valsjöbua** (day 21) can still top up. It is not required for leaving Storlien.
 
 ---
 
-## From NL — the box
+## Buy in Storlien
 
-Lunch is the §1 lunch: **4 bars = 200 g** + **150 g** nötter / torkad frukt.
-
-| Item | Amount | Covers |
+| Item | Amount | Where |
 |------|--------|--------|
-| Freeze-dried dinners | **5** | 5 dinners |
-| Pasta | **200 g** | With a Storlien shop meal |
-| Rice | **200 g** | With a Storlien shop meal |
-| Bars | **14 × 200 g** | Lunches D11–D24 |
-| Nötter + torkad frukt | **14 × 150 g** | Lunches D11–D24 |
-| Cruesli | **1 kg** | ~8 breakfasts at 120 g |
-| Mjölkpulver | **~210 g** | §1 mix, 25 g per 120 g Cruesli |
-| Ground coffee | **250 g** | Start of §2 |
-| Tea bags | **20+** | |
-| Dried-vegetable pouch | 1 · **48 g** | |
-| Olivolja | **100 g** | **20 g** on each of the 5 freeze-dried dinners |
+| Freeze-dried dinners | **5** | **Sportringen** |
+| Pasta | **200 g** | Coop / Eurocash · with one shop meal |
+| Rice | **200 g** | Coop / Eurocash · with one shop meal |
+| Bars | **10 × 200 g** | Coop / Eurocash · 10 of the 14 lunches |
+| Nötter + torkad frukt | **10 × 150 g** | Coop / Eurocash · those same 10 lunches |
+| Lomper | **one pack** · about **8–10** | Coop / Eurocash · **4** lunches, **2** lomper each |
+| Grillkorv | **4** | With the lomper · eat in the first days |
+| Potetlefse | **4** | Coop / Eurocash · **2** breakfasts, **2** lefser + smör + brunost |
+| Cruesli | **1 kg** | Coop / Eurocash · ~8 breakfasts at 120 g |
+| Extra breakfasts | **~4** | Coop / Eurocash · past the 1 kg Cruesli and the 2 lefse mornings |
+| Mjölkpulver | **~210 g** | Coop / Eurocash · 25 g per 120 g Cruesli |
+| Ground coffee | **250 g** | Coop / Eurocash |
+| Tea bags | **20+** | Coop / Eurocash |
+| Dried-vegetable pouch | 1 · **48 g** | Coop / Eurocash, if they have one |
+| Olivolja | **20 g per dinner** | Coop / Eurocash |
+| Dinners still missing | the rest of the 14 days | Coop / Eurocash · past the 5 freeze-dried meals and the pasta and rice |
 
-Box is about **7.7 kg** with the coffee, tea, dried-vegetable pouch, and the oil (freeze-dried counted at 140 g a pouch, tea ~50 g, vegetable pouch **48 g**). Fuel stays out of it.
-
----
-
-## Bought in Storlien
-
-The box does not cover every breakfast or every dinner on the 14 days. Buy the rest at **Coop / Eurocash** on 13–14 Feb: the other breakfasts, and the dinners past the 5 freeze-dried meals and the pasta and rice.
-
-**Valsjöbua** (day 21) can still top up food on the way. It is not required for leaving Storlien.
-
----
-
-## Companion leftovers
-
-Handed over in Storlien before they leave on **14 Feb**. Add them to the pulk with the shop food. Typical leftovers are unused Cruesli, bars, nuts, dried fruit, or an uneaten dinner. Eat those first.
+The 5 freeze-dried dinners, the pasta, the rice, the 10 bar lunches, the 1 kg Cruesli, and the drinks are about **6.3 kg**. The 4 lompe lunches and 2 lefse breakfasts add about **1 kg**. The other extra breakfasts and the remaining dinners sit on top of that. Fuel stays out of the food.
 
 ---
 

@@ -104,4 +104,4 @@ Fuel bottles **not** in food boxes. **3 L** shared — see [pulk-weight](./pulk-
 
 ## After Storlien
 
-D9 night **H**. The §2 box is already in Storlien — [food-section2-2027.md](./food-section2-2027.md). Buy the meals it does not cover at Coop / Eurocash, and take whatever the companion has not eaten. Buy **2 L** alkylate for §2. Companion leaves; the fuel stays with you.
+D9 night **H**. Buy the whole §2 load in town — [food-section2-2027.md](./food-section2-2027.md). Nothing is posted here. Freeze-dried dinners and **2 L Primus bensin** are at **Sportringen** (seen in Google images). Breakfast, lunch, and the other dinners are at Coop / Eurocash. Take whatever the companion has not eaten. Companion leaves; the fuel stays with you.
