@@ -90,7 +90,7 @@ Per [regler](https://www.vitagronabandet.se/infor-turen/regler/) — six places;
 | 17 | 21 Feb | Olden | 13 | 282 | 80 | 147 |
 | 18 | 22 Feb | Jänsmässholmen | 16 | 298 | 398 | 96 |
 | 19 | 23 Feb | Flatrun | 19 | 317 | 69 | 86 |
-| 20 | 24 Feb | Skogberget · D · ★ Bandet hero | 17 | 334 | 247 | 391 |
+| 20 | 24 Feb | Valsjöbua · D · ★ Bandet hero | 17 | 334 | 247 | 391 |
 | 21 | 25 Feb | Hotagsfjällen | 20 | 354 | 549 | 214 |
 | 22 | 26 Feb | Munsvattnet | 21 | 375 | 419 | 677 |
 | 23 | 27 Feb | Gäddede väster om | 23 | 398 | 84 | 351 |
@@ -336,7 +336,7 @@ Steady progress toward **Ansättfjällen** / **Valsjöbyn** (~63.948°N, 13.924�
 |-----|-------|
 | **T** | On track · Ansättfjällen ahead |
 
-#### Day 20 · Wed 24 Feb · 17 km (cum 334) · ↑247 m ↓391 m · Skogberget · **D** · ★ Bandet hero
+#### Day 20 · Wed 24 Feb · 17 km (cum 334) · ↑247 m ↓391 m · Valsjöbua · **D** · ★ Bandet hero
 
 **Valsjöbua Lanthandel** (64.068°N, 14.139°E) — Mon–Fri 10–18, Sat 10–14. Full lanthandel + Systembolag + post + frystorkad + café; **free vandrarhem at Valen for Bandare** (book 3 days ahead). **Jourtelefon 072-1933833**. **Primary mid-leg D** between Storlien and Gäddede. See [resupply](./resupply-2027.md).
 
@@ -372,7 +372,7 @@ Camp on the fjäll **west of Gäddede** (~64.507°N, 14.155°E).
 #### Day 24 · Sun 28 Feb · 11 km (cum 409) · ↑276 m ↓260 m · Gäddede · **D**
 
 Short ski into **Gäddede** — **ICA**, **Frostvikens El** (alkylate). Collect the **§3 box** posted from Grövelsjön — [food-section3-2027.md](./food-section3-2027.md). At ICA buy **5 fresh meals** and extra breakfast and lunch. If a companion joins and that is not enough for two, they bring the rest. Buy **2 L** alkylate at Frostvikens **if you need it**. Rest tomorrow.  
-**Stay:** **[Pilgrimshotellet](https://www.pilgrimshotellet.se/)**. **[Gäddede Camping & Stugby](https://www.gaddedecamping.com/)** (year-round) is the pitch alternative.
+**Stay:** **[Pilgrimshotellet](https://www.pilgrimshotellet.se/)**. **[Gäddede Camping & Stugby](https://www.gaddedecamping.com/)** (year-round) is the pitch alternative. **Emailed 16 Dec 2026.**
 
 | Acc | Notes |
 |-----|-------|
@@ -562,7 +562,7 @@ Along **Tärnasjön** west shore — iconic KL views. Ice travel on lake section
 
 #### Day 43 · Fri 19 Mar · 21 km (cum 716) · ↑44 m ↓338 m · Ammarnäs · **D**
 
-Into **Ammarnäs** (~65.956°N, 16.209°E). **Handlar'n** if you want a top-up. **STF Ammarnäs Wärdshus**. **Fritidscenter** camping if you tent (tent **150 kr**, pitch **300 kr** incl. el). See [resupply](./resupply-2027.md).
+Into **Ammarnäs** (~65.956°N, 16.209°E). **Ammarnäs Livs** if you want a top-up — shelf photo shows **Primus Power Fuel** and **Adventure Food**. **STF Ammarnäs Wärdshus**. **Fritidscenter** camping if you tent (tent **150 kr**, pitch **300 kr** incl. el). See [resupply](./resupply-2027.md).
 
 | Acc | Notes |
 |-----|-------|
