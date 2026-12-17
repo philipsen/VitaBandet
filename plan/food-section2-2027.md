@@ -9,7 +9,7 @@ Days: [dag-for-dag-2027.md](./dag-for-dag-2027.md). §1 menu: [food-section1-202
 - **Freeze-dried dinners** and **2 L Primus bensin** are at **Sportringen**. Google images show both on the shelf. Primus bensin is the liquid tin, not a canister.
 - Breakfast, lunch, the other dinners, coffee, tea, and oil are at **Coop / Eurocash**. **4** lunches are **lomper + grillkorv**. **2** breakfasts are **potetlefse** with smör and brunost. The other days stay bars, nuts, and Cruesli.
 - **Companion leftovers** go on your pulk: whatever they have not eaten. No fixed weight. Eat those first.
-- **Valsjöbua** (day 21) can still top up. It is not required for leaving Storlien.
+- **Valsjöbua** (day 21) has **bensin** and **Adventure Food** if you want a top-up. It is not required for leaving Storlien.
 
 ---
 

@@ -48,22 +48,19 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 
 ### Alkylaatbenzine — resupply list (S → N)
 
-| Stop | Alkylate? | Where |
-|------|-----------|-------|
-| **Before Day 1** | **3 L from NL** | 2× 1 L bottles + 1 L tin (**alkylaatbenzine**) |
-| **Storlien** (pass Blåhammaren the same day) | **Buy 2 L** | **Sportringen** — Google images show **Primus bensin** and freeze-dried meals. Coop / Fjellhandeln for the rest |
-| **Valsjöbua** ★ | **Maybe** | Lanthandel + Systembolag + post + frystorkad; **"gas" sold**. **Send email to ask about bensin** |
-| **Gäddede väster om / Gäddede** | **Buy 2 L if needed** | **Send email to ask about bensin** |
-| **Klimpfjäll** (Handlar'n) | **Likely** | Heard in the call there is likely fuel |
-| **Hemavan / Tärnaby** ★ | **Maybe** | ICA + **Sportringen / Cykel & Fiske**. **Max fill** before Kvikkjokk |
-| **Ammarnäs Livs** | **Yes** | Shelf photo: **Primus Power Fuel** and **Adventure Food**. **Wall / el** |
-| **Jäckvik** ★ (väster om · shop detour) | **Unlikely** | **ICA Nära** — canisters only. **Food until Ritsem** |
-| **Kvikkjokk** | **Confirm** | Else Padjelanta on the Hemavan fill only |
-| **Ritsem** ★ | **Yes** | **Bensin** and **Adventure Food** |
-| **KL huts** | **Rare** | Sometimes **gas cans** |
-| **Abisko** ★ | **Yes** | **STF Fjällboden** — **Power Fuel** tins. **Canisters OK from here**. Last liquid fill |
-| **DNT huts** | **None** | Cook on bottles from Abisko |
-| **Pältsa** | **No** | Hut season ends **18 Apr** — that day is a **tent** |
+| Stop                                         | Alkylate?             | Where                                                                                                           |
+| -------------------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------- |
+| **Before Day 1**                             | **3 L from NL**       | 2× 1 L bottles + 1 L tin (**alkylaatbenzine**)                                                                  |
+| **Storlien** (pass Blåhammaren the same day) | **Buy 2 L**           | **Sportringen** — Google images show **Primus bensin** and freeze-dried meals. Coop / Fjellhandeln for the rest |
+| **Valsjöbua** ★                              | **Yes**               | **Bensin** and **Adventure Food**                                                                               |
+| **Gäddede väster om / Gäddede**              | **Buy 2 L if needed** | **Send email to ask about bensin**                                                                              |
+| **Klimpfjäll** (Handlar'n)                   | **Likely**            | Heard in the call there is likely fuel                                                                          |
+| **Hemavan / Tärnaby** ★                      | **Maybe**             | ICA + **Sportringen / Cykel & Fiske**. **Max fill** before Kvikkjokk                                            |
+| **Ammarnäs Livs**                            | **Yes**               | Shelf photo: **Primus Power Fuel** and **Adventure Food**. **Wall / el**                                        |
+| **Jäckvik** ★                                | **Unlikely**          | **ICA Nära** — canisters only. **Food until Ritsem**                                                            |
+| **Kvikkjokk**                                | **Confirm**           | Else Padjelanta on the Hemavan fill only                                                                        |
+| **Ritsem** ★                                 | **Yes**               | **Bensin** and **Adventure Food**                                                                               |
+| **Abisko** ★                                 | **Yes**               | **STF Fjällboden** — **Power Fuel** tins. **Canisters OK from here**. Last liquid fill                          |
 
 **Practical plan**
 
@@ -71,10 +68,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 - [x] **No gas canisters** before Abisko — liquid bottles only  
 - [ ] At Abisko: optional **gas jet** + canister for Norway (Apr); or stay on liquid tins  
 - [x] Bottles: **2× 1 L** (no 0.3 L) — max carry **~2 L** liquid alkylate
-- [x] Shakedown — **not doing one**
 - [x] **1 L alkylate phones** — **not calling ahead**. The list below is only if a shop is closed or empty when you arrive  
-- [ ] **T-sprit** = emergency only (swap jet, no silencer) — not your main fuel  
-- [ ] **DNT huts:** no fuel — carry from Abisko  
 
 ### 1 L alkylate — who to call
 
@@ -96,9 +90,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 |-------|------|-------|
 | **Storlien** (9) | **Colabitoil / Superpris** · Vintergatan 20 (manned) | **0647-700 54** |
 | **Storlien** | **Sportringen Outlet** · Stalltjärnsvägen 2 — Google images show **Primus bensin** (the liquid tin) and freeze-dried meals | **0647-662 699** |
-| **Valsjöbyn** (20) | **Valsjöbua** — often canisters · jour if closed | **0645-320 05** · **072-193 38 33** |
-| **Stora Blåsjön** (35 km detour) | **ICA Nära Blåsjöfjäll** — snowmobile pump | **0672-210 27** |
-| **Saxnäs** (~24 km detour) | **Marsfjällshandlarn** — sells petrol | **0940-700 16** |
+| **Valsjöbyn** (20) | **Valsjöbua** — **bensin** and **Adventure Food** · jour if closed | **0645-320 05** · **072-193 38 33** |
 | **Klimpfjäll** (29) | **Handlar'n** · Kultsjövägen 2 — shop lists fuel | **0940-710 90** |
 | **Hemavan** | **Sportringen Outlet** · Blåvägen 35 | **0954-400 450** |
 | **Hemavan** | **Cykel- och fiskecenter** | **0954-400 511** |
@@ -108,7 +100,6 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **Ritsem** (58) | **STF Ritsem** — shop has **bensin** and **Adventure Food** | **010-190 24 50** |
 | **Abisko** (65) | **STF Fjällboden** — ask Power Fuel 1 L | **010-190 23 09** |
 
-**Pumps only — no bottles:** OKQ8 Gäddede and OKQ8 Hemavan (**020-65 65 65**) · INGO Tärnaby (**020-78 80 08**) · Skelleftebränslen Ammarnäs (**0910-375 77**) · Skoogs Abisko (**0911-745 00**).
 
 ---
 
@@ -213,11 +204,11 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 
 | Where | Food | Fuel | Sleep / Depot? |
 |-------|------|------|----------------|
-| **Valsjöbua Lanthandel** (Tobbe & team) ★ | **Fullsortimentslanthandel** + Systembolag + apotek + post + Bussgods + café + korvgrill + **frystorkad mat**, friluft, fiskekort | **"Gas" sold** — typically canisters; ask if liquid alkylbensin in stock | **Free vandrarhem at Valen for Bandare** (book min 3 days ahead) · depot accepted free |
+| **Valsjöbua Lanthandel** (Tobbe & team) ★ | **Fullsortimentslanthandel** + Systembolag + apotek + post + Bussgods + café + korvgrill + **Adventure Food**, friluft, fiskekort | **Bensin** | **Free vandrarhem at Valen for Bandare** (book min 3 days ahead) · depot accepted free |
 
 **Contact:** Valsjön 4720, 835 67 Valsjöbyn · 0645-320 05 · 070-514 75 78 · valsjobua@valsjobua.se · [valsjobua.se](https://www.valsjobua.se). **If closed:** jourtelefon **072-1933833** — they will open for Bandare.
 
-**Hours:** Mon–Fri 10:00–18:00 · Sat 10:00–14:00 · Sun closed (summertime open). **Café-del** + ready sandwiches + frystorkad + outdoor.
+**Hours:** Mon–Fri 10:00–18:00 · Sat 10:00–14:00 · Sun closed (summertime open). **Café-del** + ready sandwiches + **Adventure Food** + **bensin**.
 
 **Use it as:** **Primary mid-leg D** between Storlien (D10) and Gäddede (D25) — splits the Storlien→Gäddede leg (~5 days → Valsjöbua + ~3 days → Gäddede). Stay free at **Valen Vandrarhem** (permanently leased by Valsjöbua, free for Bandare when rooms free). "Årets Fjällfararvän 2023" — these people *want* you to stop. Phone 1–2 days ahead.
 

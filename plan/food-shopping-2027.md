@@ -69,7 +69,7 @@ Nothing is posted here. Buy the whole §2 load:
 - **Olivolja, 20 g per dinner** on this leg
 - Companion leftovers, if any — not a shop
 
-**Valsjöbua** (day 21) can top up. It is not required for leaving Storlien.
+**Valsjöbua** (day 21) has **bensin** and **Adventure Food** if you want a top-up. It is not required for leaving Storlien.
 
 ### Gäddede — ICA (28 Feb–1 Mar)
 

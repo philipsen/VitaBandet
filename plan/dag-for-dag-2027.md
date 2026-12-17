@@ -338,7 +338,7 @@ Steady progress toward **Ansättfjällen** / **Valsjöbyn** (~63.948°N, 13.924�
 
 #### Day 20 · Wed 24 Feb · 17 km (cum 334) · ↑247 m ↓391 m · Valsjöbua · **D** · ★ Bandet hero
 
-**Valsjöbua Lanthandel** (64.068°N, 14.139°E) — Mon–Fri 10–18, Sat 10–14. Full lanthandel + Systembolag + post + frystorkad + café; **free vandrarhem at Valen for Bandare** (book 3 days ahead). **Jourtelefon 072-1933833**. **Primary mid-leg D** between Storlien and Gäddede. See [resupply](./resupply-2027.md).
+**Valsjöbua Lanthandel** (64.068°N, 14.139°E) — Mon–Fri 10–18, Sat 10–14. Full lanthandel + Systembolag + post + **Adventure Food** + **bensin** + café; **free vandrarhem at Valen for Bandare** (book 3 days ahead). **Jourtelefon 072-1933833**. **Primary mid-leg D** between Storlien and Gäddede. See [resupply](./resupply-2027.md).
 
 | Acc | Notes |
 |-----|-------|
