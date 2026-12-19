@@ -2,6 +2,8 @@
 
 **Draft.** Your food. Companion food on §1 is theirs. Fuel is not on this list — [resupply](./resupply-2027.md).
 
+**Still to finish:** planning the freeze-dried meal resupply. Bensin planning is also unfinished — [resupply](./resupply-2027.md).
+
 Menus: [§1](./food-section1-2027.md) · [§2](./food-section2-2027.md) · [§3](./food-section3-2027.md) · [Hemavan → Abisko](./food-hemavan-abisko-2027.md). Recipes: [trail-meals](./trail-meals-2027.md). Already at home: [food-on-hand-2027.md](./food-on-hand-2027.md).
 
 **At the start of every section:** **250 g** ground coffee · **20+** tea bags · **one** dried-vegetable pouch. Coffee goes through the reusable filter (gear, already owned). The pouch is [Adventure Food Groentemix](https://adventurefood.com/nl/products/18/mixed_vegetables.html), **48 g** (carrot, green beans, onion, sweetcorn). Tea stays **~50 g** until the bags are weighed.

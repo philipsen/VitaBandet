@@ -191,8 +191,8 @@ Open `browse/public/index.html` in Chrome (Material Files → that one file). Ev
 
 ## Open questions
 
-1.  
-2.  
+1. Finish **bensin** planning — [resupply](plan/resupply-2027.md)
+2. Finish planning the **freeze-dried meal** resupply — [food shopping](plan/food-shopping-2027.md)
 3.  
 
 ---
@@ -224,3 +224,4 @@ Open `browse/public/index.html` in Chrome (Material Files → that one file). Ev
 | 2026-06-03 | **Target year moved to 2027** — all plan dates shifted; practice trip dropped |
 | 2026-07-15 | **XLite:** not in pulk — ship to Abisko; **Ultra 7R** only until optional D62 switch |
 | 2026-07-14 | **Exped Ultra 7R** ✓ bought |
+| 2026-12-19 | Still to finish: **bensin** planning, and planning the **freeze-dried meal** resupply |

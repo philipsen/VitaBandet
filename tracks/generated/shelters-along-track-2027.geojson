@@ -1,0 +1,4548 @@
+{
+  "type": "FeatureCollection",
+  "name": "Shelters within 3 km — 2027",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30734,
+          62.07897
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 0",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 1,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 0.0,
+        "km_off": 2.18,
+        "osm_id": "node/12595277905"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.27582,
+          62.08618
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 0",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 2,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 0.0,
+        "km_off": 2.44,
+        "osm_id": "node/4986921275"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.26635,
+          62.09174
+        ]
+      },
+      "properties": {
+        "name": "Olåns Raststuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 3,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 0.0,
+        "km_off": 2.64,
+        "osm_id": "node/4986921289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.26564,
+          62.09293
+        ]
+      },
+      "properties": {
+        "name": "Olåns Vindskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 4,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked (map tag)",
+        "sleep": "Not stated",
+        "along_km": 0.0,
+        "km_off": 2.64,
+        "osm_id": "node/4986921276"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.29656,
+          62.09519
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 0",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 5,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 0.0,
+        "km_off": 1.02,
+        "osm_id": "node/3616199260"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30245,
+          62.0969
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 0",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 6,
+        "kind": "Vindskydd",
+        "open": "Not stated",
+        "locked": "Private",
+        "sleep": "No",
+        "along_km": 0.0,
+        "km_off": 0.67,
+        "osm_id": "node/8568788440"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.31205,
+          62.09852
+        ]
+      },
+      "properties": {
+        "name": "Grövelsjöns Fjällstation",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 7,
+        "kind": "STF station",
+        "open": "14 Jan – 18 Apr 2027 · station open, restaurant closed",
+        "locked": "No safety room at this station.",
+        "sleep": "Yes, pay, while the station is open. No safety room when it is closed.",
+        "along_km": 0.0,
+        "km_off": 0.16,
+        "osm_id": "way/249593904",
+        "operator": "STF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.31361,
+          62.10085
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 0",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 8,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 0.0,
+        "km_off": 0.3,
+        "osm_id": "node/3915183173"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.29269,
+          62.10636
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 0",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 9,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 0.0,
+        "km_off": 1.47,
+        "osm_id": "node/2600196279"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.37388,
+          62.15784
+        ]
+      },
+      "properties": {
+        "name": "Särsjöbäcken",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 10,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked (map tag)",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 7.6,
+        "km_off": 0.12,
+        "osm_id": "node/501819719",
+        "operator": "Länsstyrelsen Dalarnas Län"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43438,
+          62.15867
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 9",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 11,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 8.6,
+        "km_off": 2.91,
+        "osm_id": "node/1440553965"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43489,
+          62.15891
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 9",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 12,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 8.6,
+        "km_off": 2.92,
+        "osm_id": "node/7141513541"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41636,
+          62.16695
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 9",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 13,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 8.6,
+        "km_off": 1.87,
+        "osm_id": "node/7141513540"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4159,
+          62.16808
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 9",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 14,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 8.6,
+        "km_off": 1.86,
+        "osm_id": "way/764437612"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41091,
+          62.18327
+        ]
+      },
+      "properties": {
+        "name": "Hävlingen",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 15,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked (map tag)",
+        "sleep": "Not stated",
+        "along_km": 11.0,
+        "km_off": 1.13,
+        "osm_id": "node/501819717"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39115,
+          62.18569
+        ]
+      },
+      "properties": {
+        "name": "Raststuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 16,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 11.0,
+        "km_off": 0.1,
+        "osm_id": "node/4077358390"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39044,
+          62.18616
+        ]
+      },
+      "properties": {
+        "name": "Vandrarstugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 17,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 11.0,
+        "km_off": 0.04,
+        "osm_id": "node/4077358411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39081,
+          62.18618
+        ]
+      },
+      "properties": {
+        "name": "Hävlingestugorna",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 18,
+        "kind": "County cabin",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Yes. Dalarna’s unlocked cabins here are 100–200 kr a bed",
+        "along_km": 11.0,
+        "km_off": 0.04,
+        "osm_id": "node/1440521355"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35166,
+          62.21422
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 15",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 19,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 15.0,
+        "km_off": 0.31,
+        "osm_id": "node/7141533295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35846,
+          62.21752
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 15",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 20,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 15.0,
+        "km_off": 0.26,
+        "osm_id": "node/7141533296"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35026,
+          62.22299
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 16",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 21,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 15.8,
+        "km_off": 0.09,
+        "osm_id": "node/7141533294"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35243,
+          62.23624
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 17",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 22,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 17.1,
+        "km_off": 0.15,
+        "osm_id": "node/7141533289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3442,
+          62.24337
+        ]
+      },
+      "properties": {
+        "name": "Våndsjöstugorna",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 23,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 17.8,
+        "km_off": 0.35,
+        "osm_id": "node/7141533288"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39702,
+          62.28037
+        ]
+      },
+      "properties": {
+        "name": "Bredåsjön",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 24,
+        "kind": "Wilderness hut",
+        "open": "Not stated",
+        "locked": "Unlocked (map tag)",
+        "sleep": "Not stated",
+        "along_km": 23.6,
+        "km_off": 0.03,
+        "osm_id": "node/7141533287"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4145,
+          62.29809
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 26",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 25,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 25.5,
+        "km_off": 0.62,
+        "osm_id": "node/1911133674"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45269,
+          62.31484
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 28",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 26,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 28.4,
+        "km_off": 0.44,
+        "osm_id": "node/1609215012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45036,
+          62.31689
+        ]
+      },
+      "properties": {
+        "name": "Rogenstugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 27,
+        "kind": "STF hut",
+        "open": "19 Feb – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 28.4,
+        "km_off": 0.38,
+        "osm_id": "node/501125368",
+        "operator": "STF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48395,
+          62.3213
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 28",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 28,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 28.4,
+        "km_off": 2.17,
+        "osm_id": "node/1911133711"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4183,
+          62.35188
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 32",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 29,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 31.5,
+        "km_off": 2.39,
+        "osm_id": "node/1911259369"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35086,
+          62.35525
+        ]
+      },
+      "properties": {
+        "name": "Rödviken",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 30,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 35.3,
+        "km_off": 0.27,
+        "osm_id": "node/501132554"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.28823,
+          62.38792
+        ]
+      },
+      "properties": {
+        "name": "Fjällstuga Skedbro",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 31,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 40.1,
+        "km_off": 0.08,
+        "osm_id": "node/339314761",
+        "operator": "STF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.28439,
+          62.46755
+        ]
+      },
+      "properties": {
+        "name": "Broktjärnskojan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 32,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked (map tag)",
+        "sleep": "Not stated",
+        "along_km": 49.8,
+        "km_off": 0.02,
+        "osm_id": "node/1493270445"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.29958,
+          62.53359
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 58",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 33,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 58.3,
+        "km_off": 0.58,
+        "osm_id": "way/1546991202"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30131,
+          62.53478
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 58",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 34,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 58.3,
+        "km_off": 0.5,
+        "osm_id": "way/1546901456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.34544,
+          62.55598
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 64",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 35,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 63.6,
+        "km_off": 0.12,
+        "osm_id": "node/6616667442"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.32613,
+          62.61439
+        ]
+      },
+      "properties": {
+        "name": "Svalåtjärn",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 36,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 70.4,
+        "km_off": 0.01,
+        "osm_id": "way/1319571975"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.32728,
+          62.7217
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 85",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 37,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 84.9,
+        "km_off": 0.26,
+        "osm_id": "node/7151582348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.30186,
+          62.72193
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 84",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 38,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 83.7,
+        "km_off": 0.01,
+        "osm_id": "node/6434296563"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36924,
+          62.72461
+        ]
+      },
+      "properties": {
+        "name": "Sveån",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 39,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 84.9,
+        "km_off": 2.3,
+        "osm_id": "node/1885624483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35174,
+          62.76655
+        ]
+      },
+      "properties": {
+        "name": "Svaletjakke",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 40,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 90.0,
+        "km_off": 0.03,
+        "osm_id": "node/500856407"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.44596,
+          62.81817
+        ]
+      },
+      "properties": {
+        "name": "Fjällstuga Fältjägaren",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 41,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 97.6,
+        "km_off": 0.02,
+        "osm_id": "node/339314753",
+        "operator": "STF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50594,
+          62.91706
+        ]
+      },
+      "properties": {
+        "name": "Helags Fjällstation",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 42,
+        "kind": "STF station",
+        "open": "5 Mar – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 109.3,
+        "km_off": 0.01,
+        "osm_id": "node/1356401891",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36165,
+          62.98372
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 120",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 43,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 120.2,
+        "km_off": 0.01,
+        "osm_id": "node/500434445",
+        "operator": "Länsstyrelsen in Jämtlands Län"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.27356,
+          63.04264
+        ]
+      },
+      "properties": {
+        "name": "Sylarnas Fjällstation",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 44,
+        "kind": "STF station",
+        "open": "5 Mar – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 129.4,
+        "km_off": 0.09,
+        "osm_id": "node/12846813984",
+        "operator": "Svenska Turistföreningen (STF)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.27777,
+          63.05983
+        ]
+      },
+      "properties": {
+        "name": "Gamla Sylen",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 45,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 130.8,
+        "km_off": 0.47,
+        "osm_id": "way/1192500692",
+        "operator": "Länsstyrelsen Jämtlands Län"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.32218,
+          63.10551
+        ]
+      },
+      "properties": {
+        "name": "Spåime",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 46,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 135.9,
+        "km_off": 2.89,
+        "osm_id": "way/360406163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.24189,
+          63.12203
+        ]
+      },
+      "properties": {
+        "name": "Enkälen Rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 47,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 138.6,
+        "km_off": 0.08,
+        "osm_id": "node/500382674"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.17484,
+          63.18568
+        ]
+      },
+      "properties": {
+        "name": "Blåhammarens Fjällstation",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 48,
+        "kind": "STF station",
+        "open": "5 Mar – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 146.4,
+        "km_off": 0.22,
+        "osm_id": "node/1356401342",
+        "operator": "Svenska Turistföreningen (STF)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.16392,
+          63.20695
+        ]
+      },
+      "properties": {
+        "name": "Gräslidfjället",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 49,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 149.0,
+        "km_off": 0.11,
+        "osm_id": "node/500018090"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.16075,
+          63.2326
+        ]
+      },
+      "properties": {
+        "name": "Vindskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 50,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 151.9,
+        "km_off": 0.11,
+        "osm_id": "node/500018027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.12294,
+          63.27163
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 157",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 51,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 156.9,
+        "km_off": 0.02,
+        "osm_id": "node/12149991697"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.08158,
+          63.31114
+        ]
+      },
+      "properties": {
+        "name": "Sönner-Sandtjärnen",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 52,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 161.2,
+        "km_off": 1.21,
+        "osm_id": "node/7125723361"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.10599,
+          63.31701
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 164",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 53,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 163.9,
+        "km_off": 0.37,
+        "osm_id": "node/12682390080"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.10228,
+          63.32245
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 165",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 54,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 164.8,
+        "km_off": 0.53,
+        "osm_id": "node/13128973823"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.14856,
+          63.32306
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 166",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 55,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 165.7,
+        "km_off": 1.71,
+        "osm_id": "node/12682390086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.07639,
+          63.32738
+        ]
+      },
+      "properties": {
+        "name": "Ernstkumlet",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 56,
+        "kind": "Shelter",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 164.8,
+        "km_off": 1.92,
+        "osm_id": "node/821049387"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0945,
+          63.33685
+        ]
+      },
+      "properties": {
+        "name": "Vindarnas tempel",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 57,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 165.7,
+        "km_off": 1.4,
+        "osm_id": "node/821049596"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.08417,
+          63.35631
+        ]
+      },
+      "properties": {
+        "name": "Skurdalsporten",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 58,
+        "kind": "Alpine hut",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 167.4,
+        "km_off": 2.9,
+        "osm_id": "node/12797363217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.98945,
+          63.96834
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 330",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 59,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 330.4,
+        "km_off": 1.49,
+        "osm_id": "node/12147667655"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.09778,
+          64.02322
+        ]
+      },
+      "properties": {
+        "name": "vindskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 60,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 340.4,
+        "km_off": 0.96,
+        "osm_id": "node/2737974514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.11698,
+          64.04168
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 342",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 61,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 342.5,
+        "km_off": 0.95,
+        "osm_id": "node/12182831114"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.11602,
+          64.0612
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 344",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 62,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 344.2,
+        "km_off": 0.87,
+        "osm_id": "node/12145931284"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.11672,
+          64.06211
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 344",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 63,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 344.2,
+        "km_off": 0.91,
+        "osm_id": "node/12145952221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.11379,
+          64.06445
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 345",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 64,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 345.0,
+        "km_off": 1.12,
+        "osm_id": "node/12182831395"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.11312,
+          64.0648
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 345",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 65,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 345.0,
+        "km_off": 1.16,
+        "osm_id": "node/12182831394"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.38232,
+          64.34878
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 386",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 66,
+        "kind": "Wilderness hut",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 386.3,
+        "km_off": 0.88,
+        "osm_id": "node/11164501544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.38015,
+          64.3493
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 386",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 67,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 386.3,
+        "km_off": 1.0,
+        "osm_id": "node/12739036613"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.37953,
+          64.36324
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 389",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 68,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 388.6,
+        "km_off": 0.82,
+        "osm_id": "way/1193779022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.14177,
+          64.64565
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 430",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 69,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 430.3,
+        "km_off": 0.42,
+        "osm_id": "node/8995727504"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.16516,
+          64.68079
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 434",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 70,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 433.7,
+        "km_off": 1.04,
+        "osm_id": "node/13358249055"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.13089,
+          64.69974
+        ]
+      },
+      "properties": {
+        "name": "Klumplidklumpen",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 71,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 439.1,
+        "km_off": 2.88,
+        "osm_id": "node/1905865883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.23502,
+          64.81861
+        ]
+      },
+      "properties": {
+        "name": "Vindskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 72,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 453.2,
+        "km_off": 0.01,
+        "osm_id": "node/1899098471"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.71797,
+          64.984
+        ]
+      },
+      "properties": {
+        "name": "Slipsikstugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 73,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 488.2,
+        "km_off": 0.0,
+        "osm_id": "node/1855802314",
+        "operator": "Länsstyrelsen Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.72112,
+          65.11847
+        ]
+      },
+      "properties": {
+        "name": "Durrenstugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 74,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 508.8,
+        "km_off": 0.03,
+        "osm_id": "way/967475052",
+        "operator": "Länsstyrelsen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.56701,
+          65.18248
+        ]
+      },
+      "properties": {
+        "name": "Tjåkkelestugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 75,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 520.1,
+        "km_off": 0.02,
+        "osm_id": "node/2973805193",
+        "operator": "Länsstyrelsen Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.56643,
+          65.18273
+        ]
+      },
+      "properties": {
+        "name": "Tjåkkelestugan - barn house",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 76,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 520.1,
+        "km_off": 0.02,
+        "osm_id": "node/10781987842",
+        "operator": "Länsstyrelsen Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.60705,
+          65.30594
+        ]
+      },
+      "properties": {
+        "name": "Åtnikstugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 77,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 537.6,
+        "km_off": 0.04,
+        "osm_id": "node/6342986487",
+        "operator": "Länsstyrelsen i Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5528,
+          65.51669
+        ]
+      },
+      "properties": {
+        "name": "Arevattnet",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 78,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 586.6,
+        "km_off": 0.01,
+        "osm_id": "way/696150229",
+        "operator": "Länsstyrelsen Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.60445,
+          65.58564
+        ]
+      },
+      "properties": {
+        "name": "Deavna rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 79,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 595.5,
+        "km_off": 0.1,
+        "osm_id": "node/12109063994",
+        "operator": "Länsstyrelsen Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.59321,
+          65.6802
+        ]
+      },
+      "properties": {
+        "name": "Atostugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 80,
+        "kind": "Wilderness hut",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 606.8,
+        "km_off": 0.02,
+        "osm_id": "node/923512333"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6132,
+          65.72638
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 612",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 81,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 612.5,
+        "km_off": 0.1,
+        "osm_id": "node/12106479776"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.98995,
+          65.76906
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 637",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 82,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 637.2,
+        "km_off": 0.04,
+        "osm_id": "node/7125728290"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.11313,
+          65.78123
+        ]
+      },
+      "properties": {
+        "name": "Portbron",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 83,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 644.0,
+        "km_off": 2.73,
+        "osm_id": "node/7133836505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.11256,
+          65.82159
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 650",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 84,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 649.5,
+        "km_off": 0.26,
+        "osm_id": "way/1205576571",
+        "operator": "Friluftsfrämjandet Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2892,
+          65.87376
+        ]
+      },
+      "properties": {
+        "name": "Syterskal Rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 85,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 664.3,
+        "km_off": 0.01,
+        "osm_id": "node/1919777682",
+        "operator": "Länsstyrelsen Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.15855,
+          65.885
+        ]
+      },
+      "properties": {
+        "name": "Viterskalet Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 86,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 657.8,
+        "km_off": 0.14,
+        "osm_id": "node/12772144393",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.39667,
+          65.89278
+        ]
+      },
+      "properties": {
+        "name": "Syter Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 87,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 669.9,
+        "km_off": 0.0,
+        "osm_id": "node/339309788",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.46873,
+          65.91318
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 673",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 88,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 673.3,
+        "km_off": 0.91,
+        "osm_id": "node/12100215136"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.23825,
+          65.93807
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 722",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 89,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 721.8,
+        "km_off": 2.38,
+        "osm_id": "node/7707545728"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.09472,
+          65.94136
+        ]
+      },
+      "properties": {
+        "name": "Aigert Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 90,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 716.1,
+        "km_off": 2.41,
+        "osm_id": "node/12772144390",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.89126,
+          65.95491
+        ]
+      },
+      "properties": {
+        "name": "Vuometjakke Rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 91,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 706.6,
+        "km_off": 1.28,
+        "osm_id": "node/1919809749",
+        "operator": "Länsstyrelsen Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.14132,
+          65.95778
+        ]
+      },
+      "properties": {
+        "name": "Tjulån Vindskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 92,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 718.1,
+        "km_off": 0.07,
+        "osm_id": "node/7125241099"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.11386,
+          65.96324
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 717",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 93,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 717.1,
+        "km_off": 0.44,
+        "osm_id": "node/7707575175"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.04567,
+          65.96461
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 713",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 94,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 713.3,
+        "km_off": 0.36,
+        "osm_id": "node/12093547170"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.17523,
+          65.96929
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 720",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 95,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 719.8,
+        "km_off": 1.59,
+        "osm_id": "node/7185668830"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.76432,
+          65.97234
+        ]
+      },
+      "properties": {
+        "name": "Serve Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 96,
+        "kind": "STF hut",
+        "open": "26 Feb – 2 May 2027 (day plan)",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 699.9,
+        "km_off": 0.08,
+        "osm_id": "node/12772144391",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.15762,
+          65.98125
+        ]
+      },
+      "properties": {
+        "name": "Näsbergtjärn",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 97,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 725.7,
+        "km_off": 2.14,
+        "osm_id": "node/1922432837"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.49726,
+          65.98882
+        ]
+      },
+      "properties": {
+        "name": "Tärnasjö Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 98,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 682.5,
+        "km_off": 0.04,
+        "osm_id": "node/12772144392",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.19135,
+          65.99707
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 727",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 99,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 726.8,
+        "km_off": 0.2,
+        "osm_id": "way/729674710"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.19025,
+          66.02639
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 730",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 100,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 729.7,
+        "km_off": 0.34,
+        "osm_id": "node/7709662850"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.37716,
+          66.20995
+        ]
+      },
+      "properties": {
+        "name": "Sjnultje Rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 101,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 754.7,
+        "km_off": 0.08,
+        "osm_id": "node/1931912654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4893,
+          66.28067
+        ]
+      },
+      "properties": {
+        "name": "Badasjåkkå Rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 102,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 766.3,
+        "km_off": 0.38,
+        "osm_id": "node/1931923493"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.65735,
+          66.28264
+        ]
+      },
+      "properties": {
+        "name": "Vindskydd Lomtjärn",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 103,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 775.0,
+        "km_off": 0.33,
+        "osm_id": "node/12783957573"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.53851,
+          66.28384
+        ]
+      },
+      "properties": {
+        "name": "Vindskydd Bäverholmen",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 104,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 768.2,
+        "km_off": 0.18,
+        "osm_id": "node/12783870283"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6004,
+          66.29391
+        ]
+      },
+      "properties": {
+        "name": "Vindskydd Yraf",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 105,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 771.0,
+        "km_off": 0.76,
+        "osm_id": "node/12783880850"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.83405,
+          66.35104
+        ]
+      },
+      "properties": {
+        "name": "Pieljekaisestugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 106,
+        "kind": "County cabin",
+        "open": "Day room open year-round",
+        "locked": "Day room unlocked. The 4-bed room is locked.",
+        "sleep": "Yes, if you take the key at Handlar'n in Jäckvik or Handelsboden in Adolfström",
+        "along_km": 786.5,
+        "km_off": 0.2,
+        "osm_id": "node/1931961879",
+        "operator": "Länsstyrelsen Norrbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.91835,
+          66.36722
+        ]
+      },
+      "properties": {
+        "name": "Raststuga Pieljekaise",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 107,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 790.6,
+        "km_off": 0.94,
+        "osm_id": "node/1967191335"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.92934,
+          66.37858
+        ]
+      },
+      "properties": {
+        "name": "Vindskydd Jäckvik",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 108,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 790.6,
+        "km_off": 2.15,
+        "osm_id": "node/12784004268"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.58924,
+          66.84494
+        ]
+      },
+      "properties": {
+        "name": "Tsielejåkkastuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 109,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 871.1,
+        "km_off": 0.0,
+        "osm_id": "node/1750214495",
+        "operator": "STF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.71894,
+          66.92532
+        ]
+      },
+      "properties": {
+        "name": "Mallenjarka Rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 110,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 884.5,
+        "km_off": 0.29,
+        "osm_id": "node/1750213660",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.71961,
+          66.95373
+        ]
+      },
+      "properties": {
+        "name": "Kvikkjokk Fjällstation",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 111,
+        "kind": "STF station",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 887.5,
+        "km_off": 0.02,
+        "osm_id": "node/1356458317",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.78643,
+          66.95377
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 888",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 112,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 887.7,
+        "km_off": 2.9,
+        "osm_id": "node/4383875097"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.75495,
+          66.95518
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 888",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 113,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 887.5,
+        "km_off": 1.53,
+        "osm_id": "node/4383870670"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.41137,
+          66.96029
+        ]
+      },
+      "properties": {
+        "name": "Njunjes Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 114,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 903.0,
+        "km_off": 0.06,
+        "osm_id": "way/291141562"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.29156,
+          66.99025
+        ]
+      },
+      "properties": {
+        "name": "Tarrekaise Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 115,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 910.6,
+        "km_off": 0.01,
+        "osm_id": "node/1356403665",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.15814,
+          67.06797
+        ]
+      },
+      "properties": {
+        "name": "Såmmarlappa fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 116,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 922.4,
+        "km_off": 0.02,
+        "osm_id": "way/754817948",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.12209,
+          67.19287
+        ]
+      },
+      "properties": {
+        "name": "Darreluoppal Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 117,
+        "kind": "Laponia cabin",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated — see laponia.nu for this cabin",
+        "along_km": 937.5,
+        "km_off": 0.1,
+        "osm_id": "node/1896395800",
+        "operator": "Badjelánnda Laponia Turism ek. för."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.03354,
+          67.26838
+        ]
+      },
+      "properties": {
+        "name": "Duottar Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 118,
+        "kind": "Laponia cabin",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated — see laponia.nu for this cabin",
+        "along_km": 947.1,
+        "km_off": 0.09,
+        "osm_id": "way/622411605",
+        "operator": "Badjelánnda Laponia Turism ek. för."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.03281,
+          67.26928
+        ]
+      },
+      "properties": {
+        "name": "Shelter · km 947",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 119,
+        "kind": "Laponia cabin",
+        "open": "Jun 30-Sep 07",
+        "locked": "Not stated",
+        "sleep": "Not stated — see laponia.nu for this cabin",
+        "along_km": 947.1,
+        "km_off": 0.09,
+        "osm_id": "way/622411598",
+        "operator": "Badjelánnda Laponia Turism"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.19921,
+          67.55959
+        ]
+      },
+      "properties": {
+        "name": "Kisuris Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 120,
+        "kind": "Laponia cabin",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated — see laponia.nu for this cabin",
+        "along_km": 987.3,
+        "km_off": 0.12,
+        "osm_id": "node/1356458236",
+        "operator": "Badjelánnda Laponia Turism ek. för."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3608,
+          67.63464
+        ]
+      },
+      "properties": {
+        "name": "Akka Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 121,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1002.0,
+        "km_off": 0.06,
+        "osm_id": "node/339299835",
+        "operator": "Svenska Turistförening"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.62491,
+          67.85778
+        ]
+      },
+      "properties": {
+        "name": "Sitasjaure Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 122,
+        "kind": "STF hut",
+        "open": "26 Feb – 25 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1037.2,
+        "km_off": 0.03,
+        "osm_id": "node/1356403016",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.80681,
+          67.86519
+        ]
+      },
+      "properties": {
+        "name": "Renvaktarstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 123,
+        "kind": "Shelter",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 1046.5,
+        "km_off": 2.21,
+        "osm_id": "node/13661387918"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.32287,
+          67.89178
+        ]
+      },
+      "properties": {
+        "name": "Kuoperjåkka Rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 124,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 1074.8,
+        "km_off": 2.59,
+        "osm_id": "node/342300361",
+        "operator": "Länsstyrelsen Norrbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.96764,
+          67.9356
+        ]
+      },
+      "properties": {
+        "name": "Hukejaure Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 125,
+        "kind": "STF hut",
+        "open": "26 Feb – 25 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1056.7,
+        "km_off": 0.0,
+        "osm_id": "node/1356401961",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.28205,
+          67.94616
+        ]
+      },
+      "properties": {
+        "name": "Sälka Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 126,
+        "kind": "STF hut",
+        "open": "19 Feb – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1078.9,
+        "km_off": 0.01,
+        "osm_id": "node/1356403616",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.24713,
+          68.01968
+        ]
+      },
+      "properties": {
+        "name": "Tjäktapasset Rastskydd",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 127,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 1088.0,
+        "km_off": 0.01,
+        "osm_id": "way/840320845",
+        "operator": "Länsstyrelsen Norbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.24161,
+          68.05155
+        ]
+      },
+      "properties": {
+        "name": "Tjäktja Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 128,
+        "kind": "STF hut",
+        "open": "19 Feb – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1092.6,
+        "km_off": 0.01,
+        "osm_id": "node/1356403681",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.41547,
+          68.13649
+        ]
+      },
+      "properties": {
+        "name": "Alesjaure Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 129,
+        "kind": "STF hut",
+        "open": "19 Feb – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1105.0,
+        "km_off": 0.05,
+        "osm_id": "node/289257081",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.50558,
+          68.19434
+        ]
+      },
+      "properties": {
+        "name": "Rádunjárga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 130,
+        "kind": "Basic hut",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 1120.8,
+        "km_off": 0.11,
+        "osm_id": "node/2399590109"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.59127,
+          68.28601
+        ]
+      },
+      "properties": {
+        "name": "Abiskojaure Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 131,
+        "kind": "STF hut",
+        "open": "19 Feb – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1134.4,
+        "km_off": 0.03,
+        "osm_id": "node/289406212",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.75334,
+          68.32749
+        ]
+      },
+      "properties": {
+        "name": "Nissonjokk",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 132,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 1143.0,
+        "km_off": 0.63,
+        "osm_id": "node/4085352857"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.77791,
+          68.35958
+        ]
+      },
+      "properties": {
+        "name": "Abiskojåkka Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 133,
+        "kind": "STF hut",
+        "open": "Year-round",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1150.9,
+        "km_off": 0.21,
+        "osm_id": "way/150741216",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.78459,
+          68.36469
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 1152",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 134,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 1151.5,
+        "km_off": 0.31,
+        "osm_id": "node/564239031"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.61436,
+          68.49318
+        ]
+      },
+      "properties": {
+        "name": "Pålnostugan",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 135,
+        "kind": "Alpine hut",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 1167.0,
+        "km_off": 0.41,
+        "osm_id": "node/5981708157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.63165,
+          68.51387
+        ]
+      },
+      "properties": {
+        "name": "Lappjordhytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 136,
+        "kind": "Norway hut",
+        "open": "Not stated",
+        "locked": "Not stated — check ut.no",
+        "sleep": "Yes, pay, if it is a DNT hut. Confirm the lock on ut.no",
+        "along_km": 1170.2,
+        "km_off": 0.0,
+        "osm_id": "node/12801189405",
+        "operator": "DNT Oslo og Omegn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.12035,
+          68.65888
+        ]
+      },
+      "properties": {
+        "name": "Gaskashytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 137,
+        "kind": "Norway hut",
+        "open": "Not stated",
+        "locked": "Not stated — check ut.no",
+        "sleep": "Yes, pay, if it is a DNT hut. Confirm the lock on ut.no",
+        "along_km": 1206.5,
+        "km_off": 0.02,
+        "osm_id": "node/12801189403",
+        "operator": "DNT Oslo og Omegn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.89075,
+          68.66334
+        ]
+      },
+      "properties": {
+        "name": "Altevasshytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 138,
+        "kind": "Norway hut",
+        "open": "Not stated",
+        "locked": "Code lock. The code comes with a prebooking. Not the standard DNT key.",
+        "sleep": "Yes, pay",
+        "along_km": 1195.6,
+        "km_off": 0.0,
+        "osm_id": "node/12801189404",
+        "operator": "Troms Turlag"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.48633,
+          68.67231
+        ]
+      },
+      "properties": {
+        "name": "Vuomahytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 139,
+        "kind": "Norway hut",
+        "open": "Not stated",
+        "locked": "Not stated — check ut.no",
+        "sleep": "Yes, pay, if it is a DNT hut. Confirm the lock on ut.no",
+        "along_km": 1225.6,
+        "km_off": 0.02,
+        "osm_id": "node/12801170420",
+        "operator": "DNT Oslo og Omegn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.82334,
+          68.67517
+        ]
+      },
+      "properties": {
+        "name": "Dividalshytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 140,
+        "kind": "Norway hut",
+        "open": "Open all year",
+        "locked": "Locked, DNT key. Open all year. Pay. A Troms Turlag member has to be in the party.",
+        "sleep": "Yes, pay",
+        "along_km": 1247.5,
+        "km_off": 0.09,
+        "osm_id": "node/12801170419",
+        "operator": "DNT Oslo og Omegn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.77184,
+          68.68799
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 1243",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 141,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 1243.4,
+        "km_off": 0.08,
+        "osm_id": "node/11662966729"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7718,
+          68.68922
+        ]
+      },
+      "properties": {
+        "name": "Anjavasshytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 142,
+        "kind": "Statskog hut",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Short stay. Confirm the cabin on ut.no",
+        "along_km": 1243.4,
+        "km_off": 0.2,
+        "osm_id": "node/1356699440",
+        "operator": "Statskog"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.76697,
+          68.69251
+        ]
+      },
+      "properties": {
+        "name": "Ole Nergårdbua",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 143,
+        "kind": "Statskog hut",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Short stay. Confirm the cabin on ut.no",
+        "along_km": 1243.4,
+        "km_off": 0.58,
+        "osm_id": "node/11662946979",
+        "operator": "Statskog"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.10903,
+          68.81939
+        ]
+      },
+      "properties": {
+        "name": "Dærtahytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 144,
+        "kind": "Norway hut",
+        "open": "Not stated",
+        "locked": "Troms Turlag. DNT key (not on their code-lock list).",
+        "sleep": "Yes, pay",
+        "along_km": 1276.4,
+        "km_off": 0.03,
+        "osm_id": "node/12801170418",
+        "operator": "Troms Turlag"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.18556,
+          68.92593
+        ]
+      },
+      "properties": {
+        "name": "Moskanhytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 145,
+        "kind": "Norway hut",
+        "open": "Not stated",
+        "locked": "Not stated — check ut.no",
+        "sleep": "Yes, pay, if it is a DNT hut. Confirm the lock on ut.no",
+        "along_km": 1293.7,
+        "km_off": 1.37,
+        "osm_id": "node/9812364221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.36848,
+          68.97421
+        ]
+      },
+      "properties": {
+        "name": "Pältsa Fjällstuga",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 146,
+        "kind": "STF hut",
+        "open": "19 Mar – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 1305.8,
+        "km_off": 0.11,
+        "osm_id": "node/1356402669",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.55701,
+          69.06031
+        ]
+      },
+      "properties": {
+        "name": "Kuohkimajärven autiotupa",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 147,
+        "kind": "Finnish open hut",
+        "open": "Year-round",
+        "locked": "Unlocked",
+        "sleep": "Yes, free, one or two nights. No booking",
+        "along_km": 1318.6,
+        "km_off": 0.5,
+        "osm_id": "way/355321726",
+        "operator": "Metsähallitus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.55743,
+          69.06077
+        ]
+      },
+      "properties": {
+        "name": "Kuohkimajärvi varaustupa",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 148,
+        "kind": "Finnish reservation hut",
+        "open": "Year-round",
+        "locked": "Locked without a booking",
+        "sleep": "Yes, paid bed, booked ahead",
+        "along_km": 1318.6,
+        "km_off": 0.52,
+        "osm_id": "way/355321727",
+        "operator": "Metsähallitus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.50144,
+          69.07344
+        ]
+      },
+      "properties": {
+        "name": "Goldahytta",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 149,
+        "kind": "Norway hut",
+        "open": "Not stated",
+        "locked": "Not stated — check ut.no",
+        "sleep": "Yes, pay, if it is a DNT hut. Confirm the lock on ut.no",
+        "along_km": 1318.4,
+        "km_off": 2.15,
+        "osm_id": "node/9810716499",
+        "operator": "Troms Turlag"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.50144,
+          69.07344
+        ]
+      },
+      "properties": {
+        "name": "Goldahytta nye",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 150,
+        "kind": "Wilderness hut",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 1318.4,
+        "km_off": 2.15,
+        "osm_id": "way/686006472"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.50182,
+          69.07376
+        ]
+      },
+      "properties": {
+        "name": "Goldahytta gamle",
+        "track": "plan",
+        "track_label": "plan",
+        "order": 151,
+        "kind": "Wilderness hut",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 1318.4,
+        "km_off": 2.16,
+        "osm_id": "way/686006470"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50594,
+          62.91706
+        ]
+      },
+      "properties": {
+        "name": "Helags Fjällstation",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 1,
+        "kind": "STF station",
+        "open": "5 Mar – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 0.0,
+        "km_off": 1.61,
+        "osm_id": "node/1356401891",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.65688,
+          62.97573
+        ]
+      },
+      "properties": {
+        "name": "Ljungan",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 2,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 12.0,
+        "km_off": 0.02,
+        "osm_id": "node/1855702351",
+        "operator": "Länsstyrelsen Jämtlands Län"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.79952,
+          63.04035
+        ]
+      },
+      "properties": {
+        "name": "Vålåstugorna",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 3,
+        "kind": "STF hut",
+        "open": "Feb-Apr,Jun-Sep",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 22.6,
+        "km_off": 0.01,
+        "osm_id": "node/339314751",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.95793,
+          63.13933
+        ]
+      },
+      "properties": {
+        "name": "Nipan",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 4,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 39.8,
+        "km_off": 0.94,
+        "osm_id": "node/2396224903"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.90541,
+          63.15485
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 38",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 5,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 37.6,
+        "km_off": 1.03,
+        "osm_id": "node/13111004673"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.0211,
+          63.15529
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 42",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 6,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 42.2,
+        "km_off": 0.66,
+        "osm_id": "node/14103614522"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.05724,
+          63.20947
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 49",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 7,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 49.1,
+        "km_off": 0.89,
+        "osm_id": "node/13274431823"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.19194,
+          63.40019
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 83",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 8,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 83.4,
+        "km_off": 0.01,
+        "osm_id": "node/8871119515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.21239,
+          63.40442
+        ]
+      },
+      "properties": {
+        "name": "Emils-Ors Torpet",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 9,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 84.7,
+        "km_off": 0.19,
+        "osm_id": "way/186237536"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.18637,
+          63.41518
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 83",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 10,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 83.1,
+        "km_off": 1.6,
+        "osm_id": "way/898459576"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.25208,
+          63.5291
+        ]
+      },
+      "properties": {
+        "name": "Gärstjärnen",
+        "track": "undersaker",
+        "track_label": "Undersåker",
+        "order": 11,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 100.3,
+        "km_off": 2.24,
+        "osm_id": "node/7125723368"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.07607,
+          65.17406
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 29",
+        "track": "hemavan-village",
+        "track_label": "Hemavan village",
+        "order": 1,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 29.0,
+        "km_off": 0.07,
+        "osm_id": "node/7719670455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0814,
+          65.707
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 102",
+        "track": "hemavan-village",
+        "track_label": "Hemavan village",
+        "order": 2,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 101.9,
+        "km_off": 0.91,
+        "osm_id": "node/7125728295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.09657,
+          65.74028
+        ]
+      },
+      "properties": {
+        "name": "Västansjö",
+        "track": "hemavan-village",
+        "track_label": "Hemavan village",
+        "order": 3,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 104.8,
+        "km_off": 1.01,
+        "osm_id": "node/7125728294"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.11313,
+          65.78123
+        ]
+      },
+      "properties": {
+        "name": "Portbron",
+        "track": "hemavan-village",
+        "track_label": "Hemavan village",
+        "order": 4,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 110.2,
+        "km_off": 0.42,
+        "osm_id": "node/7133836505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.11256,
+          65.82159
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 117",
+        "track": "hemavan-village",
+        "track_label": "Hemavan village",
+        "order": 5,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 117.4,
+        "km_off": 0.2,
+        "osm_id": "way/1205576571",
+        "operator": "Friluftsfrämjandet Västerbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.71894,
+          66.92532
+        ]
+      },
+      "properties": {
+        "name": "Mallenjarka Rastskydd",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 1,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 0.0,
+        "km_off": 2.84,
+        "osm_id": "node/1750213660",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.71961,
+          66.95373
+        ]
+      },
+      "properties": {
+        "name": "Kvikkjokk Fjällstation",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 2,
+        "kind": "STF station",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 0.3,
+        "km_off": 0.02,
+        "osm_id": "node/1356458317",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.78643,
+          66.95377
+        ]
+      },
+      "properties": {
+        "name": "Lean-to · km 2",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 3,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 2.2,
+        "km_off": 2.42,
+        "osm_id": "node/4383875097"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.75495,
+          66.95518
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 2",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 4,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 1.7,
+        "km_off": 1.32,
+        "osm_id": "node/4383870670"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.94315,
+          67.04245
+        ]
+      },
+      "properties": {
+        "name": "Pårte Fjällstuga",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 5,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 16.3,
+        "km_off": 0.01,
+        "osm_id": "node/1669071479",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.28866,
+          67.11703
+        ]
+      },
+      "properties": {
+        "name": "Raststuga Laitaure",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 6,
+        "kind": "Laponia cabin",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated — see laponia.nu for this cabin",
+        "along_km": 36.6,
+        "km_off": 0.02,
+        "osm_id": "node/5148530666",
+        "operator": "Laponiatjuottjudus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.30591,
+          67.14858
+        ]
+      },
+      "properties": {
+        "name": "Aktse Fjällstuga",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 7,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 40.2,
+        "km_off": 0.37,
+        "osm_id": "node/339303441",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.42212,
+          67.20399
+        ]
+      },
+      "properties": {
+        "name": "Basic hut · km 50",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 8,
+        "kind": "County cabin",
+        "open": "Not stated",
+        "locked": "Unlocked",
+        "sleep": "Often a paid night — the fee is posted in the cabin. Confirm it is not a rest shelter.",
+        "along_km": 49.8,
+        "km_off": 0.41,
+        "osm_id": "node/5148544509",
+        "operator": "Länsstyrelsen i Norrbottens län"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.44078,
+          67.23228
+        ]
+      },
+      "properties": {
+        "name": "Sitojaure Fjällstuga",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 9,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 52.8,
+        "km_off": 0.1,
+        "osm_id": "node/4786913022",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.50009,
+          67.32318
+        ]
+      },
+      "properties": {
+        "name": "Autsutjvagge Rastskydd",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 10,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 63.8,
+        "km_off": 0.11,
+        "osm_id": "node/1693633288",
+        "operator": "Länsstyrelsen Norbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.52045,
+          67.394
+        ]
+      },
+      "properties": {
+        "name": "Saltoluokta Fjällstation",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 11,
+        "kind": "STF station",
+        "open": "26 Feb – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 72.3,
+        "km_off": 0.03,
+        "osm_id": "node/1356402863",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.14058,
+          67.6888
+        ]
+      },
+      "properties": {
+        "name": "Raststuga Dievssajávri",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 12,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 116.6,
+        "km_off": 0.93,
+        "osm_id": "node/7125728827"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.15606,
+          67.6949
+        ]
+      },
+      "properties": {
+        "name": "Teusajaure Fjällstuga",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 13,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 117.1,
+        "km_off": 0.03,
+        "osm_id": "node/339299832",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.29538,
+          67.74657
+        ]
+      },
+      "properties": {
+        "name": "Kaitumjaure Fjällstuga",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 14,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 125.6,
+        "km_off": 0.01,
+        "osm_id": "node/4786913023",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.31656,
+          67.8511
+        ]
+      },
+      "properties": {
+        "name": "Singi Fjällstuga",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 15,
+        "kind": "STF hut",
+        "open": "Seasonal — winter dates not in the openings file",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 137.8,
+        "km_off": 0.23,
+        "osm_id": "node/289250952",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.32287,
+          67.89178
+        ]
+      },
+      "properties": {
+        "name": "Kuoperjåkka Rastskydd",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 16,
+        "kind": "Rastskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Emergency only",
+        "along_km": 142.3,
+        "km_off": 0.9,
+        "osm_id": "node/342300361",
+        "operator": "Länsstyrelsen Norrbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.28205,
+          67.94616
+        ]
+      },
+      "properties": {
+        "name": "Sälka Fjällstuga",
+        "track": "kungsleden",
+        "track_label": "Kungsleden",
+        "order": 17,
+        "kind": "STF hut",
+        "open": "19 Feb – 18 Apr 2027",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 148.4,
+        "km_off": 0.02,
+        "osm_id": "node/1356403616",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.77791,
+          68.35958
+        ]
+      },
+      "properties": {
+        "name": "Abiskojåkka Fjällstuga",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 1,
+        "kind": "STF hut",
+        "open": "Year-round",
+        "locked": "Staffed rooms while open. Safety room stays unlocked when the hut is closed.",
+        "sleep": "Yes, pay, while staffed. Outside the season the safety room is for an emergency, not a planned night.",
+        "along_km": 0.0,
+        "km_off": 2.43,
+        "osm_id": "way/150741216",
+        "operator": "Svenska Turistföreningen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.78459,
+          68.36469
+        ]
+      },
+      "properties": {
+        "name": "Weather shelter · km 0",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 2,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 0.0,
+        "km_off": 2.5,
+        "osm_id": "node/564239031"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.22988,
+          68.47554
+        ]
+      },
+      "properties": {
+        "name": "Kamasjaure",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 3,
+        "kind": "Shelter",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 74.0,
+        "km_off": 0.01,
+        "osm_id": "node/1693120667"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.86198,
+          69.01223
+        ]
+      },
+      "properties": {
+        "name": "Laavu",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 4,
+        "kind": "Vindskydd",
+        "open": "Year-round building",
+        "locked": "Unlocked",
+        "sleep": "Not stated",
+        "along_km": 155.8,
+        "km_off": 2.06,
+        "osm_id": "node/2995663760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.60915,
+          69.0459
+        ]
+      },
+      "properties": {
+        "name": "Golddaluokta",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 5,
+        "kind": "Weather shelter",
+        "open": "Year-round building",
+        "locked": "Unlocked (map tag)",
+        "sleep": "Not stated",
+        "along_km": 165.8,
+        "km_off": 0.06,
+        "osm_id": "way/1243330565",
+        "operator": "Länsstyrelsen Norrbotten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.55701,
+          69.06031
+        ]
+      },
+      "properties": {
+        "name": "Kuohkimajärven autiotupa",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 6,
+        "kind": "Finnish open hut",
+        "open": "Year-round",
+        "locked": "Unlocked",
+        "sleep": "Yes, free, one or two nights. No booking",
+        "along_km": 168.7,
+        "km_off": 0.33,
+        "osm_id": "way/355321726",
+        "operator": "Metsähallitus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.55743,
+          69.06077
+        ]
+      },
+      "properties": {
+        "name": "Kuohkimajärvi varaustupa",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 7,
+        "kind": "Finnish reservation hut",
+        "open": "Year-round",
+        "locked": "Locked without a booking",
+        "sleep": "Yes, paid bed, booked ahead",
+        "along_km": 168.7,
+        "km_off": 0.36,
+        "osm_id": "way/355321727",
+        "operator": "Metsähallitus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.50144,
+          69.07344
+        ]
+      },
+      "properties": {
+        "name": "Goldahytta",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 8,
+        "kind": "Norway hut",
+        "open": "Not stated",
+        "locked": "Not stated — check ut.no",
+        "sleep": "Yes, pay, if it is a DNT hut. Confirm the lock on ut.no",
+        "along_km": 168.7,
+        "km_off": 2.41,
+        "osm_id": "node/9810716499",
+        "operator": "Troms Turlag"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.50144,
+          69.07344
+        ]
+      },
+      "properties": {
+        "name": "Goldahytta nye",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 9,
+        "kind": "Wilderness hut",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 168.7,
+        "km_off": 2.41,
+        "osm_id": "way/686006472"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.50182,
+          69.07376
+        ]
+      },
+      "properties": {
+        "name": "Goldahytta gamle",
+        "track": "finish-traditional",
+        "track_label": "traditional finish",
+        "order": 10,
+        "kind": "Wilderness hut",
+        "open": "Not stated",
+        "locked": "Not stated",
+        "sleep": "Not stated",
+        "along_km": 168.7,
+        "km_off": 2.42,
+        "osm_id": "way/686006470"
+      }
+    }
+  ]
+}

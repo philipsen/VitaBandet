@@ -34,6 +34,8 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 
 ## Fuel — **Alkylaatbenzine** (alkylate / white gas)
 
+**Still to finish:** bensin planning. Freeze-dried meal resupply is also unfinished — [food shopping](./food-shopping-2027.md).
+
 **Your stove:** **Optimus OmniLite Ti** + **silencer** — **white-gasoline jet only** with silencer.
 
 **Your fuel:** **Alkylaatbenzine** (NL) = **alkylbensin / alkylatbensin** (SE) = **chemically clean gasoline** = same class as **Coleman Fuel** / **Primus Power Fuel**. Decant from shop **1 L tins** into your **2× 1 L** bottles.
@@ -55,7 +57,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | **Valsjöbua** ★                              | **Yes**               | **Bensin** and **Adventure Food**                                                                               |
 | **Gäddede väster om / Gäddede**              | **Buy 2 L if needed** | **Send email to ask about bensin**                                                                              |
 | **Klimpfjäll** (Handlar'n)                   | **Likely**            | Heard in the call there is likely fuel                                                                          |
-| **Hemavan / Tärnaby** ★                      | **Maybe**             | ICA + **Sportringen / Cykel & Fiske**. **Max fill** before Kvikkjokk                                            |
+| **Hemavan / Tärnaby** ★                      | **Maybe**             | Liquid: **Sportringen / Cykel & Fiske / Berglunds**. STF shop lists **gas** (canisters), not bensin. **Max fill** before Kvikkjokk |
 | **Ammarnäs Livs**                            | **Yes**               | Shelf photo: **Primus Power Fuel** and **Adventure Food**. **Wall / el**                                        |
 | **Jäckvik** ★                                | **Unlikely**          | **ICA Nära** — canisters only. **Food until Ritsem**                                                            |
 | **Kvikkjokk**                                | **Confirm**           | Else Padjelanta on the Hemavan fill only                                                                        |
@@ -340,7 +342,7 @@ Linked to [dag-for-dag-2027.md](./dag-for-dag-2027.md) resupply days. Meals: [tr
 | Where | Food | Fuel | Depot? |
 |-------|------|------|--------|
 | **ICA Nära Fjällboden Hemavan** · Blå Vägen 35 · 0954 30003 | **Freeze-dried, breakfast, and lunch** for Hemavan → **Jäckvik** only — [food-hemavan-abisko](./food-hemavan-abisko-2027.md). **250 g** coffee on the pulk | **Liquid alkylate** — Sportringen / Cykel & Fiske (call ahead); **no canisters** | **No food parcels.** Next food shop is **ICA Jäckvik** |
-| **STF Hemavan** shop | Basics: maps, Compeed, myggmedel | **Liquid only** if stocked (small shop) | Depot accepted free |
+| **STF Hemavan** shop | Basics: maps, compass, Compeed, myggmedel. ICA is 400 m away | **Gas** (canisters) — their own note on [Vita Bandet](https://www.vitagronabandet.se/infor-turen/service-depaer/). Not bensin. STF’s page only says proviant and some outdoor gear | Depot accepted free |
 | **Anders Bistro** (Hemavan centrum) | French classics; vinter + sommar | — | Sit-down dinner |
 | **Barobro** (centrumbacken Hemavan) | Grilled mackor + warm food; vintersäsong | — | Lighter food |
 | **Tärnaby Fjällhotell — Restaurang Mat&Vänner** · 0954-10420 | Mon–Sun 17–21; pub open same hours | — | Best **H** + middag in cluster (~15 km west) |

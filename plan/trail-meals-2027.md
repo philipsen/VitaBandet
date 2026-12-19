@@ -52,13 +52,11 @@ Default **daily** breakfast; **pannkakor** as a treat **1–2 mornings per resup
 | **Fuel** | Morning stove = **coffee + warm water** — not a milk boil on §1 |
 | **Shop** | **Mjölkpulver** + **müsli** at ICA, Coop, Handlar'n. **§1:** **Cruesli from NL** (Quaker) — not a Swedish shop item |
 
-**Ingredients (§1):** **Cruesli 120 g** · **mjölkpulver** ~25 g · cold water from last night’s melt / bottle.
+**Ingredients:** **cereal 120 g** · **mjölkpulver** ~25 g · water from last night’s melt / bottle. Same portion every leg. **§1:** Quaker **Cruesli**. **Later:** crunchy **müsli** from the shop.
 
-**Method (§1):** Mix powder **cold** into the cereal. Stove is for **coffee** and a mug of **warm water** only.
+**Method:** Mix powder **cold** into the cereal. On §1 the stove is **coffee** and a mug of **warm water** only. Later legs can use hot water ~400 ml if you want it warm.
 
-**Later legs:** crunchy **müsli** 60–80 g · **mjölkpulver** ~15 g · hot water ~400 ml if you want it warm.
-
-**Pack:** cereal + mjölkpulver in **Box 2**; keep powder dry. One **480 g Semper** or **400 g Nido** pack lasts several legs after §1.
+**Pack:** cereal + mjölkpulver in **Box 2**; keep powder dry. **25 g** powder per breakfast. A **400 g Nido** pack is **16** breakfasts; **480 g Semper** is **19**.
 
 **Per §1:** **9 × 120 g Cruesli** + **225 g** powder, from **NL**, each person — [food-section1](./food-section1-2027.md).
 
@@ -555,7 +553,7 @@ See [resupply-2027.md](./resupply-2027.md) for shop details.
 
 | Situation | Suggestion |
 |-----------|------------|
-| **Daily breakfast** | **Müsli + mjölkpulver** — zero fuss; pack in Box 2 |
+| **Daily breakfast** | **120 g** cereal + **~25 g** mjölkpulver — zero fuss; pack in Box 2 |
 | **Daily lunch (skiing)** | **4 bars = 200 g** + **150 g** nötter/torkad frukt (Box 3) · [§1](./food-section1-2027.md) |
 | **Treat breakfast** | **Pannkakor** 1–2× per leg after big shop (complete mix + smör, no fresh ägg) — skip Padjelanta |
 | **First half of leg (cold)** | **Frozen/fresh meat** — korv, bacon, kyckling, köttfärs (7, 11, 13, 20–24, 26–27) |
@@ -574,7 +572,7 @@ Rotate **protein** (**frozen/fresh meat** / meat tin / beans / egg / frystorkat 
 
 | Item | Weight |
 |------|--------|
-| Breakfast §1 (Cruesli + powder) | **145 g** |
+| Breakfast (120 g cereal + powder) | **145 g** |
 | Lunch — 4 bars + nuts + dried fruit | **350 g** |
 | Dinner — cooked | ~350–400 g |
 | Dinner — freeze-dried + 20 g oil | ~160 g |
